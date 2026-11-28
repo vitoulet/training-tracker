@@ -1,0 +1,53 @@
+{
+  "name": "Exemple — circuit du parc",
+  "blocks": [
+    {
+      "type": "reps",
+      "name": "Échauffement",
+      "duration": 480,
+      "exercises": [
+        { "name": "Genoux hauts", "reps": 30 },
+        { "name": "Talons-fesses", "reps": 30 },
+        { "name": "Squats", "reps": 15 },
+        { "name": "Pompes", "reps": 10 }
+      ]
+    },
+    {
+      "type": "timed",
+      "name": "Circuit 30/20 + course",
+      "duration": 900,
+      "work": 30,
+      "rest": 20,
+      "exercises": [
+        "Burpees",
+        "Fentes + développé militaire élastique",
+        "Planche face à face",
+        { "run": "1 tour de parc" },
+        "Jump squats",
+        "Bicycle crunch"
+      ]
+    },
+    {
+      "type": "timed",
+      "name": "Abdos 20/30/40/50",
+      "duration": 600,
+      "rest": 10,
+      "exercises": [
+        { "name": "Diamond push-ups", "work": 20 },
+        { "name": "Heel touch side crunch", "work": 30 },
+        { "name": "Pallof press", "work": 40 },
+        { "name": "Planche", "work": 50 }
+      ]
+    },
+    {
+      "type": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "exercises": [
+        { "name": "Étirements quadriceps" },
+        { "name": "Étirements ischios" },
+        { "name": "Respiration" }
+      ]
+    }
+  ]
+}

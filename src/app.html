@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moov</title>
+<meta name="theme-color" content="#111418">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root {
+  --bg: #f4f5f7; --fg: #15181d; --muted: #5b6370; --card: #ffffff; --line: #dde1e6;
+  --work: #e8572a; --rest: #1f9d74; --run: #2f6fe0; --idle: #6b7380;
+  --btn: #15181d; --btn-fg: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111418; --fg: #f1f3f5; --muted: #9aa3ae; --card: #1b1f25; --line: #2a3038;
+    --btn: #f1f3f5; --btn-fg: #111418; }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: var(--bg); color: var(--fg); font: 17px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-tap-highlight-color: transparent; overflow-x: hidden; }
+.hidden { display: none !important; }
+button, .btn { font: inherit; font-weight: 650; border: 0; border-radius: 14px; min-height: 56px; padding: 0 18px;
+  background: var(--btn); color: var(--btn-fg); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+button.ghost { background: transparent; color: var(--fg); border: 2px solid var(--line); }
+button:active, .btn:active { transform: scale(.98); }
+
+/* Load screen */
+#load { max-width: 560px; margin: 0 auto; padding: 24px 16px 40px; }
+h1 { font-size: 34px; margin: 8px 0 4px; letter-spacing: -.02em; }
+.sub { color: var(--muted); margin: 0 0 20px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; margin: 16px 0; }
+.card h2 { margin: 0 0 8px; font-size: 22px; }
+.blocks { list-style: none; padding: 0; margin: 0; }
+.blocks li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+.blocks li:first-child { border-top: 0; }
+.tag { font-size: 13px; color: var(--muted); }
+.err { color: #d33; white-space: pre-wrap; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; }
+.row > * { flex: 1 1 0; }
+input[type=file] { display: none; }
+
+/* Run screen */
+#run { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; padding: 12px 16px calc(16px + env(safe-area-inset-bottom));
+  --accent: var(--idle); transition: background-color .3s; }
+#run.work { --accent: var(--work); } #run.rest { --accent: var(--rest); } #run.runstep { --accent: var(--run); }
+#run.work, #run.rest, #run.runstep { background: color-mix(in srgb, var(--accent) 14%, var(--bg)); }
+.top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.top b { color: var(--fg); }
+.blockbar { margin-top: 8px; }
+.blockname { font-size: 20px; font-weight: 700; }
+.progress { height: 8px; border-radius: 8px; background: var(--line); overflow: hidden; margin-top: 8px; }
+.progress > div { height: 100%; width: 0; background: var(--accent); }
+.center { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 16px 0; min-height: 0; }
+.kind { font-size: 16px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.stepname { font-size: clamp(30px, 9vw, 56px); font-weight: 800; line-height: 1.1; margin: 6px 0; overflow-wrap: anywhere; }
+.big { font-size: clamp(72px, 26vw, 150px); font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: -.03em; }
+.big.small { font-size: clamp(56px, 18vw, 110px); }
+.next { color: var(--muted); margin-top: 10px; font-size: 18px; }
+.replist { list-style: none; padding: 0; margin: 12px 0 0; width: 100%; max-width: 480px; text-align: left; overflow-y: auto; }
+.replist li { display: flex; justify-content: space-between; gap: 12px; font-size: 22px; font-weight: 650; padding: 10px 4px; border-top: 1px solid var(--line); }
+.replist li span:last-child { color: var(--accent); font-variant-numeric: tabular-nums; }
+.controls { display: grid; gap: 10px; }
+#primary { min-height: 76px; font-size: 22px; background: var(--accent); color: #fff; }
+.secondary { display: flex; gap: 10px; }
+.secondary button { flex: 1; min-height: 52px; font-size: 16px; padding: 0 8px; white-space: nowrap; }
+.blockbar .blockname { color: var(--fg); }
+.hint { text-align: center; font-weight: 650; padding: 10px; margin-bottom: 10px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); }
+.secondary button.armed { background: #d33; border-color: #d33; color: #fff; }
+</style>
+</head>
+<body>
+
+<section id="load">
+  <h1>Moov</h1>
+  <p class="sub">Training session timer</p>
+  <div id="sessionCard" class="card hidden">
+    <h2 id="sessionName"></h2>
+    <ul id="blockList" class="blocks"></ul>
+  </div>
+  <p id="loadError" class="err hidden"></p>
+  <div class="row">
+    <label class="btn ghost" id="pickLabel" for="file" style="background:transparent;color:var(--fg);border:2px solid var(--line)">Load session</label>
+    <button id="startBtn" class="hidden">Start</button>
+  </div>
+  <input type="file" id="file">
+</section>
+
+<section id="run" class="hidden">
+  <div class="top">
+    <span>Session <b id="elapsed">0:00</b></span>
+    <span id="blockCounter"></span>
+  </div>
+  <div class="blockbar">
+    <div class="top"><span class="blockname" id="blockName"></span><b id="blockRemaining"></b></div>
+    <div class="progress"><div id="blockProgress"></div></div>
+  </div>
+  <div class="center">
+    <div class="kind" id="kind"></div>
+    <div class="stepname" id="stepName"></div>
+    <div class="big" id="stepTime"></div>
+    <ul class="replist hidden" id="repList"></ul>
+    <div class="next" id="next"></div>
+  </div>
+  <div class="hint hidden" id="soundHint">🔇 Tap anywhere to enable sound</div>
+  <div class="controls">
+    <button id="primary"></button>
+    <div class="secondary">
+      <button class="ghost hidden" id="pauseBtn">Pause</button>
+      <button class="ghost" id="skipBtn">Skip block</button>
+      <button class="ghost" id="endBtn">End</button>
+    </div>
+  </div>
+</section>
+
+<script>
+/*ENGINE*/
+/*UI*/
+</script>
+</body>
+</html>
