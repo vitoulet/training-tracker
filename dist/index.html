@@ -1,0 +1,932 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moov</title>
+<meta name="theme-color" content="#111418">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root {
+  --bg: #f4f5f7; --fg: #15181d; --muted: #5b6370; --card: #ffffff; --line: #dde1e6;
+  --work: #e8572a; --rest: #1f9d74; --run: #2f6fe0; --idle: #6b7380;
+  --btn: #15181d; --btn-fg: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111418; --fg: #f1f3f5; --muted: #9aa3ae; --card: #1b1f25; --line: #2a3038;
+    --btn: #f1f3f5; --btn-fg: #111418; }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: var(--bg); color: var(--fg); font: 17px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-tap-highlight-color: transparent; overflow-x: hidden; }
+.hidden { display: none !important; }
+button, .btn { font: inherit; font-weight: 650; border: 0; border-radius: 14px; min-height: 56px; padding: 0 18px;
+  background: var(--btn); color: var(--btn-fg); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+button.ghost { background: transparent; color: var(--fg); border: 2px solid var(--line); }
+button:active, .btn:active { transform: scale(.98); }
+
+/* Load screen */
+#load { max-width: 560px; margin: 0 auto; padding: 24px 16px 40px; }
+h1 { font-size: 34px; margin: 8px 0 4px; letter-spacing: -.02em; }
+.sub { color: var(--muted); margin: 0 0 20px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; margin: 16px 0; }
+.card h2 { margin: 0 0 8px; font-size: 22px; }
+.blocks { list-style: none; padding: 0; margin: 0; }
+.blocks li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+.blocks li:first-child { border-top: 0; }
+.tag { font-size: 13px; color: var(--muted); }
+.err { color: #d33; white-space: pre-wrap; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; }
+.row > * { flex: 1 1 0; }
+input[type=file] { display: none; }
+
+/* Run screen */
+#run { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; padding: 12px 16px calc(16px + env(safe-area-inset-bottom));
+  --accent: var(--idle); transition: background-color .3s; }
+#run.work { --accent: var(--work); } #run.rest { --accent: var(--rest); } #run.runstep { --accent: var(--run); }
+#run.work, #run.rest, #run.runstep { background: color-mix(in srgb, var(--accent) 14%, var(--bg)); }
+.top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.top b { color: var(--fg); }
+.blockbar { margin-top: 8px; }
+.blockname { font-size: 20px; font-weight: 700; }
+.progress { height: 8px; border-radius: 8px; background: var(--line); overflow: hidden; margin-top: 8px; }
+.progress > div { height: 100%; width: 0; background: var(--accent); }
+.center { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 16px 0; min-height: 0; }
+.kind { font-size: 16px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.stepname { font-size: clamp(30px, 9vw, 56px); font-weight: 800; line-height: 1.1; margin: 6px 0; overflow-wrap: anywhere; }
+.big { font-size: clamp(72px, 26vw, 150px); font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: -.03em; }
+.big.small { font-size: clamp(56px, 18vw, 110px); }
+.next { color: var(--muted); margin-top: 10px; font-size: 18px; }
+.replist { list-style: none; padding: 0; margin: 12px 0 0; width: 100%; max-width: 480px; text-align: left; overflow-y: auto; }
+.replist li { display: flex; justify-content: space-between; gap: 12px; font-size: 22px; font-weight: 650; padding: 10px 4px; border-top: 1px solid var(--line); }
+.replist li span:last-child { color: var(--accent); font-variant-numeric: tabular-nums; }
+.replist li.sub { font-size: 20px; }
+.replist li.subtotal { font-size: 15px; color: var(--muted); border-top: 0; padding-top: 0; }
+.replist li.subtotal span:last-child { color: var(--muted); }
+.replist li.grp { display: block; padding: 12px 4px; }
+.ghead { display: flex; gap: 8px; align-items: baseline; font-size: 18px; }
+.ghead b { color: var(--accent); }
+.gnow { font-size: 28px; font-weight: 800; line-height: 1.15; }
+.gnow:empty, .gnext:empty { display: none; }
+.gex { font-size: 16px; color: var(--muted); font-weight: 500; }
+.gnext { font-size: 14px; color: var(--muted); font-weight: 500; margin-top: 2px; }
+.notes { white-space: pre-wrap; font-size: 18px; max-width: 480px; margin-top: 10px; padding: 12px 14px; border-radius: 12px;
+  background: var(--card); border: 1px solid var(--line); text-align: left; }
+.controls { display: grid; gap: 10px; }
+#primary { min-height: 76px; font-size: 22px; background: var(--accent); color: #fff; }
+.secondary { display: flex; gap: 10px; }
+.secondary button { flex: 1; min-height: 52px; font-size: 16px; padding: 0 8px; white-space: nowrap; }
+.blockbar .blockname { color: var(--fg); }
+.hint { text-align: center; font-weight: 650; padding: 10px; margin-bottom: 10px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); }
+.secondary button.armed { background: #d33; border-color: #d33; color: #fff; }
+</style>
+</head>
+<body>
+
+<section id="load">
+  <h1>Moov</h1>
+  <p class="sub">Training session timer</p>
+  <div id="sessionCard" class="card hidden">
+    <h2 id="sessionName"></h2>
+    <ul id="blockList" class="blocks"></ul>
+  </div>
+  <p id="loadError" class="err hidden"></p>
+  <div class="row">
+    <label class="btn ghost" id="pickLabel" for="file" style="background:transparent;color:var(--fg);border:2px solid var(--line)">Load session</label>
+    <button id="startBtn" class="hidden">Start</button>
+  </div>
+  <input type="file" id="file">
+</section>
+
+<section id="run" class="hidden">
+  <div class="top">
+    <span>Session <b id="elapsed">0:00</b></span>
+    <span id="blockCounter"></span>
+  </div>
+  <div class="blockbar">
+    <div class="top"><span class="blockname" id="blockName"></span><b id="blockRemaining"></b></div>
+    <div class="progress"><div id="blockProgress"></div></div>
+  </div>
+  <div class="center">
+    <div class="kind" id="kind"></div>
+    <div class="stepname" id="stepName"></div>
+    <div class="big" id="stepTime"></div>
+    <div class="notes hidden" id="notes"></div>
+    <ul class="replist hidden" id="repList"></ul>
+    <div class="next" id="next"></div>
+  </div>
+  <div class="hint hidden" id="soundHint">🔇 Tap anywhere to enable sound</div>
+  <div class="controls">
+    <button id="primary"></button>
+    <div class="secondary">
+      <button class="ghost hidden" id="pauseBtn">Pause</button>
+      <button class="ghost" id="skipBtn">Skip block</button>
+      <button class="ghost" id="endBtn">End</button>
+    </div>
+  </div>
+</section>
+
+<script>
+// Moov timing engine — pure, no DOM. Times in ms. Session format: docs/session-format.md
+
+const S = 1000;
+
+function isPos(v) { return typeof v === 'number' && v > 0; }
+function isNonNeg(v) { return typeof v === 'number' && v >= 0; }
+
+function parseSession(text) {
+  let raw;
+  try { raw = JSON.parse(text); } catch (e) {
+    return { ok: false, error: 'Invalid JSON: ' + e.message };
+  }
+  if (!raw || typeof raw !== 'object') return { ok: false, error: 'Session must be a JSON object' };
+  if (!Array.isArray(raw.blocks) || raw.blocks.length === 0) return { ok: false, error: 'Session has no blocks' };
+  const blocks = [];
+  for (let i = 0; i < raw.blocks.length; i++) {
+    const label = 'Block ' + (i + 1);
+    const r = parseBlock(raw.blocks[i] || {}, label);
+    if (r.error) return { ok: false, error: label + ': ' + r.error };
+    blocks.push(r.block);
+  }
+  return { ok: true, session: { name: typeof raw.name === 'string' ? raw.name : 'Session', blocks } };
+}
+
+function exName(e) {
+  const ex = typeof e === 'string' ? { name: e } : e;
+  if (!ex || typeof ex !== 'object' || typeof ex.name !== 'string' || !ex.name.trim()) return null;
+  return ex;
+}
+
+function parseBlock(b, label) {
+  const name = typeof b.name === 'string' && b.name.trim() ? b.name : label;
+  if (b.duration !== undefined && !isPos(b.duration)) return { error: '"duration" must be a positive number of seconds' };
+  if (b.rounds !== undefined && !(Number.isInteger(b.rounds) && b.rounds > 0)) return { error: '"rounds" must be a whole number above 0' };
+  if (b.notes !== undefined && typeof b.notes !== 'string') return { error: '"notes" must be text' };
+  const extra = {};
+  if (b.rounds !== undefined) extra.rounds = b.rounds;
+  if (b.notes) extra.notes = b.notes;
+
+  if (b.type === 'reps') {
+    if (!isPos(b.duration)) return { error: '"duration" must be a positive number of seconds' };
+    const list = b.exercises === undefined ? [] : b.exercises;
+    if (!Array.isArray(list)) return { error: '"exercises" must be a list' };
+    if (list.length === 0 && !b.notes) return { error: 'needs "exercises" or "notes"' };
+    const exercises = [];
+    for (const e of list) {
+      const ex = exName(e);
+      if (!ex) return { error: 'each exercise needs a "name"' };
+      const out = { name: ex.name };
+      if (ex.reps !== undefined) out.reps = ex.reps;
+      exercises.push(out);
+    }
+    return { block: { type: 'reps', name, durationMs: b.duration * S, exercises, ...extra } };
+  }
+
+  if (b.type === 'timed') {
+    if (!Array.isArray(b.exercises) || b.exercises.length === 0) return { error: '"exercises" must be a non-empty list' };
+    if (b.work !== undefined && !isPos(b.work)) return { error: '"work" must be a positive number of seconds' };
+    if (b.rest !== undefined && !isNonNeg(b.rest)) return { error: '"rest" must be 0 or more seconds' };
+    if (b.repsTime !== undefined && !isPos(b.repsTime)) return { error: '"repsTime" must be a positive number of seconds' };
+    const workMs = b.work !== undefined ? b.work * S : null;
+    const restMs = (b.rest || 0) * S;
+    const exercises = [];
+    let group = null; // current run of contiguous reps exercises
+    for (const e of b.exercises) {
+      if (e && typeof e === 'object' && 'run' in e) {
+        group = null;
+        exercises.push({ kind: 'run', label: String(e.run || 'Run') });
+        continue;
+      }
+      const ex = exName(e);
+      if (!ex) return { error: 'each exercise needs a "name"' };
+      if (ex.rest !== undefined && !isNonNeg(ex.rest)) return { error: `"${ex.name}": "rest" must be 0 or more` };
+      const exRest = ex.rest !== undefined ? ex.rest * S : restMs;
+      if (ex.reps !== undefined) {
+        if (ex.time !== undefined && !isPos(ex.time)) return { error: `"${ex.name}": "time" must be positive` };
+        const t = ex.time !== undefined ? ex.time * S : (b.repsTime ? b.repsTime * S : null);
+        if (t === null) return { error: `"${ex.name}" has reps: give it an estimated "time" (or set "repsTime" on the block)` };
+        if (!group) { group = { kind: 'reps', items: [], workMs: 0, restMs: exRest }; exercises.push(group); }
+        group.items.push({ name: ex.name, reps: ex.reps });
+        group.workMs += t;
+        group.restMs = exRest;
+        continue;
+      }
+      group = null;
+      if (ex.work !== undefined && !isPos(ex.work)) return { error: `"${ex.name}": "work" must be positive` };
+      const w = ex.work !== undefined ? ex.work * S : workMs;
+      if (w === null) return { error: '"work" is required (on the block or on each exercise)' };
+      exercises.push({ kind: 'exercise', name: ex.name, workMs: w, restMs: exRest });
+    }
+    let durationMs;
+    if (b.duration !== undefined) durationMs = b.duration * S;
+    else if (b.rounds !== undefined) {
+      if (exercises.some((e) => e.kind === 'run')) return { error: '"duration" is required when the block has a run' };
+      const cycle = exercises.reduce((t, e) => t + e.workMs + e.restMs, 0);
+      durationMs = b.rounds * cycle - exercises[exercises.length - 1].restMs;
+    } else return { error: '"duration" is required (or "rounds" to compute it)' };
+    return { block: { type: 'timed', name, durationMs, workMs, restMs, exercises, ...extra } };
+  }
+
+  if (b.type === 'groups') {
+    if (!isPos(b.duration)) return { error: '"duration" must be a positive number of seconds' };
+    if (!Array.isArray(b.stations) || b.stations.length < 2) return { error: 'needs at least 2 stations in "stations"' };
+    const timed = b.work !== undefined;
+    if (timed && !isPos(b.work)) return { error: '"work" must be a positive number of seconds' };
+    if (b.rest !== undefined && !isNonNeg(b.rest)) return { error: '"rest" must be 0 or more seconds' };
+    const n = b.stations.length;
+    const switchMs = b.switch !== undefined ? b.switch * S : Math.round(b.duration * S / n);
+    if (!isPos(switchMs) || switchMs > b.duration * S) return { error: '"switch" must be positive and not longer than "duration"' };
+    const stations = [];
+    for (let k = 0; k < n; k++) {
+      const st = b.stations[k] || {};
+      const sName = typeof st.name === 'string' && st.name.trim() ? st.name : 'Station ' + String.fromCharCode(65 + k);
+      if (!Array.isArray(st.exercises) || st.exercises.length === 0) return { error: `station "${sName}" needs "exercises"` };
+      const exercises = [];
+      for (const e of st.exercises) {
+        const ex = exName(e);
+        if (!ex) return { error: `station "${sName}": each exercise needs a "name"` };
+        if (ex.work !== undefined || ex.rest !== undefined) return { error: `"${ex.name}": "work"/"rest" go on the block so all groups stay in sync` };
+        if (timed && ex.reps !== undefined) return { error: `"${ex.name}": no "reps" in a timed groups block (all exercises must be the same type)` };
+        const out = { name: ex.name };
+        if (!timed && ex.reps !== undefined) out.reps = ex.reps;
+        exercises.push(out);
+      }
+      stations.push({ name: sName, exercises });
+    }
+    let groupNames = Array.isArray(b.groupNames) ? b.groupNames.map(String) : [];
+    for (let k = groupNames.length; k < n; k++) groupNames.push('Groupe ' + (k + 1));
+    groupNames = groupNames.slice(0, n);
+    return { block: { type: 'groups', name, durationMs: b.duration * S, switchMs,
+      mode: timed ? 'timed' : 'reps', workMs: timed ? b.work * S : null, restMs: (b.rest || 0) * S,
+      stations, groupNames, ...extra } };
+  }
+
+  return { error: 'unknown "type" ' + JSON.stringify(b.type) + ' (use "reps", "timed" or "groups")' };
+}
+
+// ---- Timing engine ----
+// State is a plain object; every function returns a new one.
+// blockMs: block-clock ms accumulated up to `anchor` (wall ms) while running.
+
+function createState(session) {
+  return {
+    session, blockIndex: 0, status: 'ready',
+    blockMs: 0, anchor: null,
+    step: null, groupKey: null, changeId: 0,
+    startedAt: null, endedAt: null, pausedAt: null, pausedTotal: 0,
+  };
+}
+
+function blockClock(s, now) {
+  return s.blockMs + (s.status === 'running' && s.anchor !== null ? now - s.anchor : 0);
+}
+
+function stepAt(block, exIdx, round, startMs) {
+  const ex = block.exercises[exIdx];
+  if (ex.kind === 'run') return { kind: 'run', exIdx, round, startMs, runStartMs: null };
+  return { kind: ex.kind === 'reps' ? 'reps' : 'work', exIdx, round, startMs };
+}
+
+function nextStep(block, step, at) {
+  let idx = step.exIdx + 1, round = step.round;
+  if (idx >= block.exercises.length) { idx = 0; round++; }
+  return stepAt(block, idx, round, at);
+}
+
+function isLastOfRounds(block, step) {
+  return block.rounds !== undefined && step.round === block.rounds - 1 && step.exIdx === block.exercises.length - 1;
+}
+
+// Advance timed steps up to block-clock time b. Returns { s, endB } (endB: block time the rounds ran out).
+function advanceSteps(s, b) {
+  const block = s.session.blocks[s.blockIndex];
+  if (block.type !== 'timed' || !s.step) return { s, endB: null };
+  let step = s.step, changes = 0, endB = null;
+  for (;;) {
+    if (step.kind === 'run') break;
+    const ex = block.exercises[step.exIdx];
+    if (step.kind === 'rest') {
+      const end = step.startMs + ex.restMs;
+      if (b < end) break;
+      step = nextStep(block, step, end);
+    } else { // work or reps
+      const end = step.startMs + ex.workMs;
+      if (b < end) break;
+      if (isLastOfRounds(block, step)) { endB = end; break; }
+      step = ex.restMs > 0 ? { kind: 'rest', exIdx: step.exIdx, round: step.round, startMs: end } : nextStep(block, step, end);
+    }
+    changes++;
+  }
+  return { s: changes ? { ...s, step, changeId: s.changeId + changes } : s, endB };
+}
+
+function groupsAt(block, b) {
+  const rot = Math.min(Math.floor(b / block.switchMs), Math.ceil(block.durationMs / block.switchMs) - 1);
+  const t = b - rot * block.switchMs;
+  const switchEnd = Math.min((rot + 1) * block.switchMs, block.durationMs);
+  let k = 0, phase = null, phaseEnd = switchEnd;
+  if (block.mode === 'timed') {
+    const len = block.workMs + block.restMs;
+    k = Math.floor(t / len);
+    const inLen = t - k * len;
+    phase = inLen < block.workMs ? 'work' : 'rest';
+    phaseEnd = Math.min(rot * block.switchMs + k * len + (phase === 'work' ? block.workMs : len), switchEnd);
+  }
+  return { rot, k, phase, phaseEnd, switchEnd, key: rot + ':' + k + ':' + phase };
+}
+
+function endBlock(s, now, blockMs) {
+  const block = s.session.blocks[s.blockIndex];
+  const last = s.blockIndex >= s.session.blocks.length - 1;
+  const pausedTotal = s.status === 'paused' ? s.pausedTotal + (now - s.pausedAt) : s.pausedTotal;
+  return {
+    ...s, status: last ? 'finished' : 'blockDone',
+    blockMs: blockMs !== undefined ? blockMs : block.durationMs, anchor: null, step: null, groupKey: null,
+    changeId: s.changeId + 1, pausedAt: null, pausedTotal,
+    endedAt: last ? now : null,
+  };
+}
+
+function tick(s, now) {
+  if (s.status !== 'running') return s;
+  const block = s.session.blocks[s.blockIndex];
+  const b = blockClock(s, now);
+  const cap = Math.min(b, block.durationMs);
+  const r = advanceSteps(s, cap);
+  s = r.s;
+  // end at the exact wall time the block ran out
+  if (r.endB !== null) return endBlock(s, now - (b - r.endB), r.endB);
+  if (b >= block.durationMs) return endBlock(s, now - (b - block.durationMs));
+  if (block.type === 'groups') {
+    const key = groupsAt(block, cap).key;
+    if (key !== s.groupKey) s = { ...s, groupKey: key, changeId: s.changeId + 1 };
+  }
+  return s;
+}
+
+function beginBlock(s, index, now) {
+  const block = s.session.blocks[index];
+  return {
+    ...s, blockIndex: index, status: 'running', blockMs: 0, anchor: now,
+    step: block.type === 'timed' ? stepAt(block, 0, 0, 0) : null,
+    groupKey: block.type === 'groups' ? groupsAt(block, 0).key : null,
+    changeId: s.changeId + 1,
+    startedAt: s.startedAt === null ? now : s.startedAt,
+  };
+}
+
+function dispatch(s, event, now) {
+  s = tick(s, now);
+  switch (event.type) {
+    case 'start':
+      if (s.status === 'ready') return beginBlock(s, 0, now);
+      if (s.status === 'blockDone') return beginBlock(s, s.blockIndex + 1, now);
+      if (s.status === 'paused') return { ...s, status: 'running', anchor: now, pausedTotal: s.pausedTotal + (now - s.pausedAt), pausedAt: null };
+      return s;
+    case 'pause':
+      if (s.status !== 'running') return s;
+      return { ...s, status: 'paused', blockMs: blockClock(s, now), anchor: null, pausedAt: now };
+    case 'skipBlock':
+      if (s.status !== 'running' && s.status !== 'paused') return s;
+      return endBlock(s, now);
+    case 'restart':
+      return createState(s.session);
+    case 'runStart':
+      if (s.status !== 'running' || !s.step || s.step.kind !== 'run' || s.step.runStartMs !== null) return s;
+      return { ...s, step: { ...s.step, runStartMs: blockClock(s, now) } };
+    case 'runBack': {
+      if (s.status !== 'running' || !s.step || s.step.kind !== 'run') return s;
+      const block = s.session.blocks[s.blockIndex];
+      const b = blockClock(s, now);
+      if (isLastOfRounds(block, s.step)) return endBlock(s, now, b);
+      return { ...s, step: nextStep(block, s.step, b), changeId: s.changeId + 1 };
+    }
+    default:
+      return s;
+  }
+}
+
+function entryLabel(ex) {
+  if (ex.kind === 'run') return 'Run: ' + ex.label;
+  if (ex.kind === 'reps') return ex.items.map((i) => i.name + (i.reps !== undefined ? ' ×' + i.reps : '')).join(', ');
+  return ex.name;
+}
+
+function view(s, now) {
+  const blocks = s.session.blocks;
+  const block = blocks[s.blockIndex];
+  const b = blockClock(s, now);
+  let sessionElapsedMs = 0;
+  if (s.startedAt !== null) {
+    const end = s.endedAt !== null ? s.endedAt : now;
+    sessionElapsedMs = end - s.startedAt - s.pausedTotal - (s.pausedAt !== null ? now - s.pausedAt : 0);
+  }
+  const blockRemainingMs = Math.max(0, block.durationMs - b);
+  const nextBlockName = s.blockIndex < blocks.length - 1 ? blocks[s.blockIndex + 1].name : null;
+  let step = null, next = null, groups = null;
+  if (s.step) {
+    const ex = block.exercises[s.step.exIdx];
+    const round = s.step.round + 1, rounds = block.rounds !== undefined ? block.rounds : null;
+    if (s.step.kind === 'run') {
+      step = { kind: 'run', name: ex.label, round, rounds, runStarted: s.step.runStartMs !== null,
+        runElapsedMs: s.step.runStartMs !== null ? b - s.step.runStartMs : 0 };
+    } else {
+      const len = s.step.kind === 'rest' ? ex.restMs : ex.workMs;
+      step = { kind: s.step.kind, name: s.step.kind === 'rest' ? 'Rest' : entryLabel(ex), round, rounds,
+        remainingMs: Math.min(s.step.startMs + len - b, blockRemainingMs), durationMs: len };
+      if (s.step.kind === 'reps') step.items = ex.items;
+    }
+    next = isLastOfRounds(block, s.step) ? null : entryLabel(block.exercises[(s.step.exIdx + 1) % block.exercises.length]);
+  } else if (s.status === 'ready') {
+    next = blocks[0].name;
+  } else if (s.status !== 'finished') {
+    next = nextBlockName;
+  }
+  if (block.type === 'groups' && (s.status === 'running' || s.status === 'paused')) {
+    const g = groupsAt(block, Math.min(b, block.durationMs));
+    const n = block.stations.length, rotationCount = Math.ceil(block.durationMs / block.switchMs);
+    groups = {
+      mode: block.mode, rotation: g.rot + 1, rotationCount,
+      switchRemainingMs: Math.max(0, g.switchEnd - b),
+      phase: g.phase, phaseRemainingMs: g.phase ? Math.max(0, g.phaseEnd - b) : null,
+      assignments: block.groupNames.map((group, i) => {
+        const st = block.stations[(i + g.rot) % n];
+        return {
+          group, station: st.name, exercises: st.exercises,
+          exercise: block.mode === 'timed' ? st.exercises[g.k % st.exercises.length].name : null,
+          nextStation: g.rot + 1 < rotationCount ? block.stations[(i + g.rot + 1) % n].name : null,
+        };
+      }),
+    };
+  }
+  return {
+    status: s.status, sessionElapsedMs,
+    blockIndex: s.blockIndex, blockCount: blocks.length,
+    blockName: block.name, blockType: block.type,
+    blockRemainingMs, blockDurationMs: block.durationMs,
+    exercises: block.exercises, rounds: block.rounds !== undefined ? block.rounds : null,
+    notes: block.notes || null,
+    step, groups, next, changeId: s.changeId,
+    upcoming: s.status === 'ready' ? blocks[0]
+      : s.status === 'blockDone' ? blocks[s.blockIndex + 1] : null,
+  };
+}
+
+
+// Moov UI — uses parseSession, createState, dispatch, tick, view from engine.js (inlined before this).
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} },
+    del(k) { try { localStorage.removeItem(k); } catch (e) {} },
+  };
+
+  let session = null;   // parsed session
+  let state = null;     // engine state while a session is in progress
+  let lastChange = -1, lastBeepSec = null;
+
+  // ---------- formatting ----------
+  function fmt(ms, up) {
+    const total = Math.max(0, up ? Math.floor(ms / 1000) : Math.ceil(ms / 1000));
+    const m = Math.floor(total / 60), s = total % 60;
+    return m + ':' + String(s).padStart(2, '0');
+  }
+  function fmtDur(ms) {
+    const s = Math.round(ms / 1000);
+    if (s < 60) return s + ' s';
+    return (s % 60) ? fmt(ms, true) + ' min' : (s / 60) + ' min';
+  }
+
+  // ---------- load screen ----------
+  function showSession() {
+    $('sessionCard').classList.toggle('hidden', !session);
+    $('startBtn').classList.toggle('hidden', !session);
+    $('pickLabel').textContent = session ? 'Load another' : 'Load session';
+    if (!session) return;
+    $('sessionName').textContent = session.name;
+    const list = $('blockList');
+    list.innerHTML = '';
+    let total = 0;
+    session.blocks.forEach((b, i) => {
+      total += b.durationMs;
+      const li = document.createElement('li');
+      const desc = blockDesc(b);
+      li.innerHTML = '<div><div></div><div class="tag"></div></div><b></b>';
+      li.querySelector('div > div').textContent = (i + 1) + '. ' + b.name;
+      li.querySelector('.tag').textContent = desc;
+      li.querySelector('b').textContent = fmtDur(b.durationMs);
+      list.appendChild(li);
+    });
+    const li = document.createElement('li');
+    li.innerHTML = '<span class="tag">Total</span><b></b>';
+    li.querySelector('b').textContent = fmtDur(total);
+    list.appendChild(li);
+  }
+
+  function blockDesc(b) {
+    const p = [];
+    if (b.type === 'reps') {
+      p.push(b.exercises.length ? b.exercises.length + ' exercises · reps' : 'free');
+    } else if (b.type === 'timed') {
+      const n = b.exercises.reduce((t, e) => t + (e.kind === 'exercise' ? 1 : e.kind === 'reps' ? e.items.length : 0), 0);
+      p.push(n + ' exercises');
+      if (b.workMs) p.push(b.workMs / 1000 + 's/' + b.restMs / 1000 + 's');
+      if (b.exercises.some((e) => e.kind === 'reps')) p.push('timed + reps');
+      if (b.exercises.some((e) => e.kind === 'run')) p.push('run');
+    } else {
+      p.push(b.stations.length + ' groups · switch every ' + fmtDur(b.switchMs));
+      p.push(b.mode === 'timed' ? b.workMs / 1000 + 's/' + b.restMs / 1000 + 's' : 'reps');
+    }
+    if (b.rounds) p.push(b.rounds + ' rounds');
+    return p.join(' · ');
+  }
+
+  function loadText(text, fromFile) {
+    const r = parseSession(text);
+    const err = $('loadError');
+    if (!r.ok) {
+      err.textContent = 'Could not load session — ' + r.error;
+      err.classList.remove('hidden');
+      return false;
+    }
+    err.classList.add('hidden');
+    session = r.session;
+    if (fromFile) { store.set('moov.session', text); store.del('moov.state'); }
+    showSession();
+    return true;
+  }
+
+  $('file').addEventListener('change', (e) => {
+    const f = e.target.files && e.target.files[0];
+    if (!f) return;
+    const reader = new FileReader();
+    reader.onload = () => loadText(String(reader.result), true);
+    reader.onerror = () => { $('loadError').textContent = 'Could not read the file.'; $('loadError').classList.remove('hidden'); };
+    reader.readAsText(f);
+    e.target.value = '';
+  });
+
+  // ---------- sound / vibration ----------
+  let audio = null;
+  function unlockAudio() {
+    try {
+      if (!audio) audio = new (window.AudioContext || window.webkitAudioContext)();
+      if (audio.state === 'suspended') audio.resume();
+    } catch (e) {}
+  }
+  // Output chain: compressor + makeup gain, so cues are as loud as the phone speaker allows without clipping.
+  let out = null;
+  function output() {
+    if (!out) {
+      const comp = audio.createDynamicsCompressor();
+      comp.threshold.value = -24; comp.knee.value = 6; comp.ratio.value = 12;
+      comp.attack.value = 0.002; comp.release.value = 0.1;
+      const makeup = audio.createGain(); makeup.gain.value = 2.5;
+      comp.connect(makeup).connect(audio.destination);
+      out = comp;
+    }
+    return out;
+  }
+  // loud: square wave, full level, held (switch / end cues). Otherwise a softer countdown tick.
+  function beep(freq, dur, when, loud) {
+    if (!audio) return;
+    try {
+      const t = audio.currentTime + (when || 0);
+      const o = audio.createOscillator(), g = audio.createGain();
+      const peak = loud ? 1 : 0.6;
+      o.frequency.value = freq; o.type = loud ? 'square' : 'triangle';
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(peak, t + 0.01);
+      g.gain.setValueAtTime(peak, t + dur * 0.7);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+      o.connect(g).connect(output());
+      o.start(t); o.stop(t + dur + 0.02);
+    } catch (e) {}
+  }
+  function buzz(p) { try { navigator.vibrate && navigator.vibrate(p); } catch (e) {} }
+
+  // ---------- wake lock ----------
+  let wakeLock = null, wakePending = false, wakeBlocked = false, wantAwake = false;
+  async function keepAwake(on) {
+    wantAwake = on;
+    if (wakePending) return;
+    if (on && !wakeLock && !wakeBlocked && 'wakeLock' in navigator && document.visibilityState === 'visible') {
+      wakePending = true;
+      try {
+        const lock = await navigator.wakeLock.request('screen');
+        lock.addEventListener('release', () => { if (wakeLock === lock) wakeLock = null; });
+        wakeLock = lock;
+      } catch (e) {
+        wakeBlocked = true; // e.g. battery saver: retry on next visibility change, not every render
+      } finally {
+        wakePending = false;
+      }
+      if (!wantAwake) keepAwake(false); // session ended while the request was pending
+    } else if (!on && wakeLock) {
+      const w = wakeLock; wakeLock = null;
+      try { await w.release(); } catch (e) {}
+    }
+  }
+
+  // ---------- session run ----------
+  function save() { if (state) store.set('moov.state', JSON.stringify(state)); }
+  function act(type) {
+    unlockAudio();
+    state = dispatch(state, { type }, Date.now());
+    save();
+    render();
+  }
+
+  function showRun(on) {
+    $('load').classList.toggle('hidden', on);
+    $('run').classList.toggle('hidden', !on);
+  }
+
+  function cues(v) {
+    if (v.changeId !== lastChange) {
+      if (lastChange !== -1) {
+        if (v.status === 'blockDone' || v.status === 'finished') {
+          beep(1760, .3, 0, true); beep(1760, .3, .4, true); beep(2350, .8, .8, true); buzz([300, 120, 300, 120, 500]);
+        } else if ((v.step && v.step.kind === 'rest') || (v.groups && v.groups.phase === 'rest')) {
+          beep(1320, .6, 0, true); buzz(250);
+        } else if (v.step || v.groups) {
+          beep(2350, .25, 0, true); beep(2350, .45, .3, true); buzz([200, 80, 200]);
+        }
+      }
+      lastChange = v.changeId;
+      lastBeepSec = null;
+    }
+    let left = null;
+    if (v.status === 'running' && v.step && v.step.remainingMs !== undefined && v.step.durationMs >= 3000) left = v.step.remainingMs;
+    if (v.status === 'running' && v.groups) left = v.groups.phase ? v.groups.phaseRemainingMs : v.groups.switchRemainingMs;
+    if (left !== null) {
+      const sec = Math.ceil(left / 1000);
+      if (sec >= 1 && sec <= 3 && sec !== lastBeepSec) { lastBeepSec = sec; beep(1760, .15); buzz(60); }
+    }
+  }
+
+  function secs(ms) { return fmtDur(ms); }
+
+  function previewSummary(b) {
+    const parts = [fmtDur(b.durationMs)];
+    if (b.type === 'reps') {
+      parts.push(b.rounds ? b.rounds + ' rounds' : 'reps');
+    } else if (b.type === 'groups') {
+      parts.push('switch every ' + fmtDur(b.switchMs));
+      if (b.mode === 'timed') parts.push('work ' + secs(b.workMs) + (b.restMs ? ' · rest ' + secs(b.restMs) : ''));
+    } else {
+      if (b.workMs) parts.push('work ' + secs(b.workMs));
+      if (b.restMs) parts.push('rest ' + secs(b.restMs));
+      const round = b.exercises.reduce((t, e) => t + (e.kind === 'run' ? 0 : e.workMs + e.restMs), 0);
+      if (b.rounds) parts.push(b.rounds + ' rounds');
+      else if (b.exercises.some((e) => e.kind === 'run')) parts.push('repeat until time is up');
+      else if (round > 0) parts.push('≈ ' + Math.round(b.durationMs / round * 10) / 10 + ' rounds');
+    }
+    return parts.join(' · ');
+  }
+
+  function li2(list, left, right, cls) {
+    const li = document.createElement('li');
+    li.innerHTML = '<span></span><span></span>';
+    li.firstChild.textContent = left;
+    li.lastChild.textContent = right || '';
+    if (cls) li.className = cls;
+    list.appendChild(li);
+    return li;
+  }
+  const repsText = (e) => (e.reps !== undefined ? '× ' + e.reps : '');
+
+  function renderGroupsList(b, list, assignments) {
+    // assignments: from view while running; in preview, derive the first rotation.
+    const rows = assignments || b.groupNames.map((group, i) => ({
+      group, station: b.stations[i].name, exercises: b.stations[i].exercises, exercise: null,
+      nextStation: null,
+    }));
+    rows.forEach((a) => {
+      const li = document.createElement('li');
+      li.className = 'grp';
+      li.innerHTML = '<div class="ghead"><b></b><span></span></div><div class="gnow"></div><div class="gex"></div><div class="gnext"></div>';
+      li.querySelector('b').textContent = a.group;
+      li.querySelector('.ghead span').textContent = '→ ' + a.station;
+      li.querySelector('.gnow').textContent = a.exercise || '';
+      li.querySelector('.gex').textContent = a.exercises.map((e) => e.name + (e.reps !== undefined ? ' ×' + e.reps : '')).join(' · ');
+      li.querySelector('.gnext').textContent = a.nextStation ? 'Then → ' + a.nextStation : '';
+      list.appendChild(li);
+    });
+  }
+
+  function renderPreview(b, list) {
+    list.innerHTML = '';
+    if (b.type === 'groups') {
+      renderGroupsList(b, list, null);
+    } else {
+      b.exercises.forEach((e) => {
+        if (b.type === 'reps') li2(list, e.name, repsText(e));
+        else if (e.kind === 'run') li2(list, '🏃 Run: ' + e.label, 'until back');
+        else if (e.kind === 'reps') {
+          e.items.forEach((it) => li2(list, it.name, repsText(it), 'sub'));
+          li2(list, '↳ reps above', '≈ ' + secs(e.workMs) + (e.restMs ? ' + ' + secs(e.restMs) + ' rest' : ''), 'subtotal');
+        } else {
+          let t = secs(e.workMs);
+          if (e.restMs !== b.restMs || !b.workMs) t += e.restMs ? ' + ' + secs(e.restMs) + ' rest' : '';
+          li2(list, e.name, t);
+        }
+      });
+    }
+    list.classList.toggle('hidden', !list.children.length);
+  }
+
+  function showNotes(text) {
+    $('notes').textContent = text || '';
+    $('notes').classList.toggle('hidden', !text);
+  }
+
+  function render() {
+    if (!state) return;
+    const now = Date.now();
+    const s2 = tick(state, now);
+    if (s2 !== state) { state = s2; save(); }
+    const v = view(state, now);
+    cues(v);
+
+    const run = $('run');
+    const active = v.status === 'running' || v.status === 'paused';
+    let kindClass = '';
+    if (v.step) kindClass = v.step.kind === 'run' ? 'runstep' : v.step.kind === 'rest' ? 'rest' : 'work';
+    else if (v.groups) kindClass = v.groups.phase === 'rest' ? 'rest' : 'work';
+    else if (v.blockType === 'reps' && active) kindClass = 'work';
+    run.className = kindClass;
+    showNotes(null);
+
+    $('elapsed').textContent = fmt(v.sessionElapsedMs, true);
+    $('blockCounter').textContent = 'Block ' + (v.blockIndex + 1) + '/' + v.blockCount;
+    $('blockName').textContent = v.blockName;
+    $('blockRemaining').textContent = fmt(v.blockRemainingMs);
+    $('blockProgress').style.width = (100 * (1 - v.blockRemainingMs / v.blockDurationMs)) + '%';
+
+    const kind = $('kind'), name = $('stepName'), time = $('stepTime'), reps = $('repList'), next = $('next');
+    reps.classList.add('hidden');
+    time.classList.remove('small');
+    time.classList.remove('hidden');
+    let primary = '', showPause = false;
+
+    if (v.status === 'finished') {
+      kind.textContent = 'Finished';
+      name.textContent = 'Well done!';
+      time.textContent = fmt(v.sessionElapsedMs, true);
+      next.textContent = 'Total session time';
+      primary = 'Back to session';
+      $('blockRemaining').textContent = '';
+    } else if (v.upcoming) {
+      const b = v.upcoming, idx = v.status === 'ready' ? 0 : v.blockIndex + 1;
+      $('blockCounter').textContent = 'Block ' + (idx + 1) + '/' + v.blockCount;
+      $('blockName').textContent = b.name;
+      $('blockRemaining').textContent = fmt(b.durationMs);
+      $('blockProgress').style.width = '0%';
+      kind.textContent = v.status === 'ready' ? 'Coming up' : 'Block done · Coming up';
+      name.textContent = b.name;
+      time.classList.add('hidden');
+      renderPreview(b, reps);
+      showNotes(b.notes);
+      next.textContent = previewSummary(b);
+      primary = 'Start ' + b.name;
+    } else {
+      const paused = v.status === 'paused';
+      const roundTag = v.step && v.step.rounds ? ' · Round ' + v.step.round + '/' + v.step.rounds : '';
+      if (v.blockType === 'reps') {
+        kind.textContent = (paused ? 'Paused · ' : '') + (v.rounds ? v.rounds + ' rounds' : 'Reps');
+        name.textContent = '';
+        time.textContent = fmt(v.blockRemainingMs);
+        time.classList.add('small');
+        reps.innerHTML = '';
+        v.exercises.forEach((e) => li2(reps, e.name, repsText(e)));
+        reps.classList.toggle('hidden', !v.exercises.length);
+        showNotes(v.notes);
+        next.textContent = v.next ? 'Then: ' + v.next : '';
+        primary = paused ? 'Resume' : 'Pause';
+      } else if (v.groups) {
+        const g = v.groups, timedG = g.mode === 'timed';
+        kind.textContent = (paused ? 'Paused · ' : '') + (timedG ? (g.phase === 'work' ? 'Work' : 'Rest') : 'Groups') +
+          ' · Rotation ' + g.rotation + '/' + g.rotationCount;
+        name.textContent = '';
+        time.textContent = fmt(timedG ? g.phaseRemainingMs : g.switchRemainingMs);
+        time.classList.add('small');
+        reps.innerHTML = '';
+        renderGroupsList(null, reps, g.assignments);
+        reps.classList.remove('hidden');
+        showNotes(v.notes);
+        next.textContent = g.rotation < g.rotationCount ? 'Switch in ' + fmt(g.switchRemainingMs) : 'Last rotation';
+        primary = paused ? 'Resume' : 'Pause';
+      } else if (v.step.kind === 'reps') {
+        kind.textContent = (paused ? 'Paused · ' : '') + 'Reps' + roundTag;
+        name.textContent = '';
+        time.textContent = fmt(v.step.remainingMs);
+        time.classList.add('small');
+        reps.innerHTML = '';
+        v.step.items.forEach((e) => li2(reps, e.name, repsText(e)));
+        reps.classList.remove('hidden');
+        next.textContent = v.next ? 'Next: ' + v.next : 'Last one!';
+        primary = paused ? 'Resume' : 'Pause';
+      } else if (v.step.kind === 'run') {
+        kind.textContent = (paused ? 'Paused · ' : '') + 'Run' + roundTag;
+        name.textContent = v.step.name;
+        time.textContent = fmt(v.step.runElapsedMs, true);
+        time.classList.toggle('hidden', !v.step.runStarted);
+        next.textContent = (v.step.runStarted ? '' : 'Tap Start run when you leave · ') + (v.next ? 'Then: ' + v.next : 'Last one!');
+        primary = paused ? 'Resume' : (v.step.runStarted ? "I'm back" : 'Start run');
+        showPause = !paused;
+      } else {
+        kind.textContent = (paused ? 'Paused · ' : '') + (v.step.kind === 'work' ? 'Work' : 'Rest') + roundTag;
+        name.textContent = v.step.name;
+        time.textContent = fmt(v.step.remainingMs);
+        next.textContent = v.next ? 'Next: ' + v.next : 'Last one!';
+        primary = paused ? 'Resume' : 'Pause';
+      }
+    }
+    const soundOff = !audio || audio.state !== 'running';
+    $('soundHint').classList.toggle('hidden', !soundOff || v.status === 'finished');
+    $('primary').textContent = primary;
+    $('pauseBtn').classList.toggle('hidden', !showPause);
+    $('skipBtn').classList.toggle('hidden', !(v.status === 'running' || v.status === 'paused'));
+    keepAwake(v.status !== 'finished');
+  }
+
+  $('primary').addEventListener('click', () => {
+    const v = view(tick(state, Date.now()), Date.now());
+    if (v.status === 'finished') return endSession();
+    if (v.status === 'running' && v.step && v.step.kind === 'run') return act(v.step.runStarted ? 'runBack' : 'runStart');
+    if (v.status === 'running') return act('pause');
+    act('start');
+  });
+  $('pauseBtn').addEventListener('click', () => act('pause'));
+  // Two-tap confirmation (native confirm() is blocked in some web views / installed apps).
+  function armable(btn, label, armedLabel, run) {
+    let timer = null;
+    const disarm = () => { clearTimeout(timer); timer = null; btn.textContent = label; btn.classList.remove('armed'); };
+    btn.addEventListener('click', () => {
+      if (timer) { disarm(); run(); return; }
+      btn.textContent = armedLabel; btn.classList.add('armed');
+      timer = setTimeout(disarm, 3000);
+    });
+    return disarm;
+  }
+  const disarmSkip = armable($('skipBtn'), 'Skip block', 'Tap to skip', () => act('skipBlock'));
+  const disarmEnd = armable($('endBtn'), 'End', 'Tap to end', () => endSession());
+
+  $('startBtn').addEventListener('click', () => {
+    unlockAudio();
+    state = createState(session); // shows the first block's preview; its Start begins the session
+    lastChange = -1;
+    save();
+    showRun(true);
+    render();
+  });
+
+  function endSession() {
+    disarmSkip(); disarmEnd();
+    state = null;
+    store.del('moov.state');
+    keepAwake(false);
+    showRun(false);
+    showSession();
+  }
+
+  // ---------- loop ----------
+  setInterval(() => { if (state) render(); }, 200);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') {
+      wakeBlocked = false;
+      try { audio && audio.state === 'suspended' && audio.resume(); } catch (e) {}
+      if (state) render();
+    }
+  });
+  // Any tap unlocks sound (needed after Android reloads a discarded tab mid-session).
+  document.addEventListener('pointerdown', () => { unlockAudio(); setTimeout(render, 50); }, true);
+
+  // ---------- boot ----------
+  const saved = store.get('moov.session');
+  if (saved) loadText(saved, false);
+  const savedState = store.get('moov.state');
+  if (session && savedState) {
+    try {
+      const st = JSON.parse(savedState);
+      if (st && st.session && JSON.stringify(st.session) === JSON.stringify(session)) {
+        state = st;
+        lastChange = view(state, Date.now()).changeId; // no beep burst on restore
+        showRun(true);
+        render();
+      }
+    } catch (e) { store.del('moov.state'); }
+  }
+
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  }
+})();
+
+</script>
+</body>
+</html>

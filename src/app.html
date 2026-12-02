@@ -62,6 +62,18 @@ input[type=file] { display: none; }
 .replist { list-style: none; padding: 0; margin: 12px 0 0; width: 100%; max-width: 480px; text-align: left; overflow-y: auto; }
 .replist li { display: flex; justify-content: space-between; gap: 12px; font-size: 22px; font-weight: 650; padding: 10px 4px; border-top: 1px solid var(--line); }
 .replist li span:last-child { color: var(--accent); font-variant-numeric: tabular-nums; }
+.replist li.sub { font-size: 20px; }
+.replist li.subtotal { font-size: 15px; color: var(--muted); border-top: 0; padding-top: 0; }
+.replist li.subtotal span:last-child { color: var(--muted); }
+.replist li.grp { display: block; padding: 12px 4px; }
+.ghead { display: flex; gap: 8px; align-items: baseline; font-size: 18px; }
+.ghead b { color: var(--accent); }
+.gnow { font-size: 28px; font-weight: 800; line-height: 1.15; }
+.gnow:empty, .gnext:empty { display: none; }
+.gex { font-size: 16px; color: var(--muted); font-weight: 500; }
+.gnext { font-size: 14px; color: var(--muted); font-weight: 500; margin-top: 2px; }
+.notes { white-space: pre-wrap; font-size: 18px; max-width: 480px; margin-top: 10px; padding: 12px 14px; border-radius: 12px;
+  background: var(--card); border: 1px solid var(--line); text-align: left; }
 .controls { display: grid; gap: 10px; }
 #primary { min-height: 76px; font-size: 22px; background: var(--accent); color: #fff; }
 .secondary { display: flex; gap: 10px; }
@@ -101,6 +113,7 @@ input[type=file] { display: none; }
     <div class="kind" id="kind"></div>
     <div class="stepname" id="stepName"></div>
     <div class="big" id="stepTime"></div>
+    <div class="notes hidden" id="notes"></div>
     <ul class="replist hidden" id="repList"></ul>
     <div class="next" id="next"></div>
   </div>
