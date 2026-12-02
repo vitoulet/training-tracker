@@ -36,11 +36,7 @@
     session.blocks.forEach((b, i) => {
       total += b.durationMs;
       const li = document.createElement('li');
-      const desc = b.type === 'reps'
-        ? b.exercises.length + ' exercises · reps'
-        : b.exercises.filter((e) => e.kind === 'exercise').length + ' exercises' +
-          (b.workMs ? ' · ' + b.workMs / 1000 + 's/' + b.restMs / 1000 + 's' : '') +
-          (b.exercises.some((e) => e.kind === 'run') ? ' · run' : '');
+      const desc = blockDesc(b);
       li.innerHTML = '<div><div></div><div class="tag"></div></div><b></b>';
       li.querySelector('div > div').textContent = (i + 1) + '. ' + b.name;
       li.querySelector('.tag').textContent = desc;
@@ -51,6 +47,24 @@
     li.innerHTML = '<span class="tag">Total</span><b></b>';
     li.querySelector('b').textContent = fmtDur(total);
     list.appendChild(li);
+  }
+
+  function blockDesc(b) {
+    const p = [];
+    if (b.type === 'reps') {
+      p.push(b.exercises.length ? b.exercises.length + ' exercises · reps' : 'free');
+    } else if (b.type === 'timed') {
+      const n = b.exercises.reduce((t, e) => t + (e.kind === 'exercise' ? 1 : e.kind === 'reps' ? e.items.length : 0), 0);
+      p.push(n + ' exercises');
+      if (b.workMs) p.push(b.workMs / 1000 + 's/' + b.restMs / 1000 + 's');
+      if (b.exercises.some((e) => e.kind === 'reps')) p.push('timed + reps');
+      if (b.exercises.some((e) => e.kind === 'run')) p.push('run');
+    } else {
+      p.push(b.stations.length + ' groups · switch every ' + fmtDur(b.switchMs));
+      p.push(b.mode === 'timed' ? b.workMs / 1000 + 's/' + b.restMs / 1000 + 's' : 'reps');
+    }
+    if (b.rounds) p.push(b.rounds + ' rounds');
+    return p.join(' · ');
   }
 
   function loadText(text, fromFile) {
@@ -86,16 +100,32 @@
       if (audio.state === 'suspended') audio.resume();
     } catch (e) {}
   }
-  function beep(freq, dur, when) {
+  // Output chain: compressor + makeup gain, so cues are as loud as the phone speaker allows without clipping.
+  let out = null;
+  function output() {
+    if (!out) {
+      const comp = audio.createDynamicsCompressor();
+      comp.threshold.value = -24; comp.knee.value = 6; comp.ratio.value = 12;
+      comp.attack.value = 0.002; comp.release.value = 0.1;
+      const makeup = audio.createGain(); makeup.gain.value = 2.5;
+      comp.connect(makeup).connect(audio.destination);
+      out = comp;
+    }
+    return out;
+  }
+  // loud: square wave, full level, held (switch / end cues). Otherwise a softer countdown tick.
+  function beep(freq, dur, when, loud) {
     if (!audio) return;
     try {
       const t = audio.currentTime + (when || 0);
       const o = audio.createOscillator(), g = audio.createGain();
-      o.frequency.value = freq; o.type = 'sine';
+      const peak = loud ? 1 : 0.6;
+      o.frequency.value = freq; o.type = loud ? 'square' : 'triangle';
       g.gain.setValueAtTime(0.0001, t);
-      g.gain.exponentialRampToValueAtTime(0.5, t + 0.01);
+      g.gain.exponentialRampToValueAtTime(peak, t + 0.01);
+      g.gain.setValueAtTime(peak, t + dur * 0.7);
       g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
-      o.connect(g).connect(audio.destination);
+      o.connect(g).connect(output());
       o.start(t); o.stop(t + dur + 0.02);
     } catch (e) {}
   }
@@ -142,21 +172,22 @@
     if (v.changeId !== lastChange) {
       if (lastChange !== -1) {
         if (v.status === 'blockDone' || v.status === 'finished') {
-          beep(880, .25); beep(880, .25, .35); beep(1320, .5, .7); buzz([300, 120, 300, 120, 500]);
-        } else if (v.step && v.step.kind === 'rest') {
-          beep(660, .45); buzz(250);
-        } else if (v.step) {
-          beep(1320, .45); buzz([200, 80, 200]);
+          beep(1760, .3, 0, true); beep(1760, .3, .4, true); beep(2350, .8, .8, true); buzz([300, 120, 300, 120, 500]);
+        } else if ((v.step && v.step.kind === 'rest') || (v.groups && v.groups.phase === 'rest')) {
+          beep(1320, .6, 0, true); buzz(250);
+        } else if (v.step || v.groups) {
+          beep(2350, .25, 0, true); beep(2350, .45, .3, true); buzz([200, 80, 200]);
         }
       }
       lastChange = v.changeId;
       lastBeepSec = null;
     }
-    if (v.status === 'running' && v.step && v.step.remainingMs !== undefined) {
-      const sec = Math.ceil(v.step.remainingMs / 1000);
-      if (sec >= 1 && sec <= 3 && sec !== lastBeepSec && v.step.durationMs >= 3000) {
-        lastBeepSec = sec; beep(880, .12); buzz(60);
-      }
+    let left = null;
+    if (v.status === 'running' && v.step && v.step.remainingMs !== undefined && v.step.durationMs >= 3000) left = v.step.remainingMs;
+    if (v.status === 'running' && v.groups) left = v.groups.phase ? v.groups.phaseRemainingMs : v.groups.switchRemainingMs;
+    if (left !== null) {
+      const sec = Math.ceil(left / 1000);
+      if (sec >= 1 && sec <= 3 && sec !== lastBeepSec) { lastBeepSec = sec; beep(1760, .15); buzz(60); }
     }
   }
 
@@ -165,38 +196,75 @@
   function previewSummary(b) {
     const parts = [fmtDur(b.durationMs)];
     if (b.type === 'reps') {
-      parts.push('reps');
+      parts.push(b.rounds ? b.rounds + ' rounds' : 'reps');
+    } else if (b.type === 'groups') {
+      parts.push('switch every ' + fmtDur(b.switchMs));
+      if (b.mode === 'timed') parts.push('work ' + secs(b.workMs) + (b.restMs ? ' · rest ' + secs(b.restMs) : ''));
     } else {
       if (b.workMs) parts.push('work ' + secs(b.workMs));
       if (b.restMs) parts.push('rest ' + secs(b.restMs));
-      const timed = b.exercises.filter((e) => e.kind === 'exercise');
-      const round = timed.reduce((t, e) => t + e.workMs + e.restMs, 0);
-      if (b.exercises.some((e) => e.kind === 'run')) parts.push('repeat until time is up');
+      const round = b.exercises.reduce((t, e) => t + (e.kind === 'run' ? 0 : e.workMs + e.restMs), 0);
+      if (b.rounds) parts.push(b.rounds + ' rounds');
+      else if (b.exercises.some((e) => e.kind === 'run')) parts.push('repeat until time is up');
       else if (round > 0) parts.push('≈ ' + Math.round(b.durationMs / round * 10) / 10 + ' rounds');
     }
     return parts.join(' · ');
   }
 
-  function renderPreview(b, list) {
-    list.innerHTML = '';
-    b.exercises.forEach((e) => {
+  function li2(list, left, right, cls) {
+    const li = document.createElement('li');
+    li.innerHTML = '<span></span><span></span>';
+    li.firstChild.textContent = left;
+    li.lastChild.textContent = right || '';
+    if (cls) li.className = cls;
+    list.appendChild(li);
+    return li;
+  }
+  const repsText = (e) => (e.reps !== undefined ? '× ' + e.reps : '');
+
+  function renderGroupsList(b, list, assignments) {
+    // assignments: from view while running; in preview, derive the first rotation.
+    const rows = assignments || b.groupNames.map((group, i) => ({
+      group, station: b.stations[i].name, exercises: b.stations[i].exercises, exercise: null,
+      nextStation: null,
+    }));
+    rows.forEach((a) => {
       const li = document.createElement('li');
-      li.innerHTML = '<span></span><span></span>';
-      if (b.type === 'reps') {
-        li.firstChild.textContent = e.name;
-        li.lastChild.textContent = e.reps !== undefined ? '× ' + e.reps : '';
-      } else if (e.kind === 'run') {
-        li.firstChild.textContent = '🏃 Run: ' + e.label;
-        li.lastChild.textContent = 'until back';
-      } else {
-        li.firstChild.textContent = e.name;
-        let t = secs(e.workMs);
-        if (e.restMs !== b.restMs || !b.workMs) t += e.restMs ? ' + ' + secs(e.restMs) + ' rest' : '';
-        li.lastChild.textContent = t;
-      }
+      li.className = 'grp';
+      li.innerHTML = '<div class="ghead"><b></b><span></span></div><div class="gnow"></div><div class="gex"></div><div class="gnext"></div>';
+      li.querySelector('b').textContent = a.group;
+      li.querySelector('.ghead span').textContent = '→ ' + a.station;
+      li.querySelector('.gnow').textContent = a.exercise || '';
+      li.querySelector('.gex').textContent = a.exercises.map((e) => e.name + (e.reps !== undefined ? ' ×' + e.reps : '')).join(' · ');
+      li.querySelector('.gnext').textContent = a.nextStation ? 'Then → ' + a.nextStation : '';
       list.appendChild(li);
     });
-    list.classList.remove('hidden');
+  }
+
+  function renderPreview(b, list) {
+    list.innerHTML = '';
+    if (b.type === 'groups') {
+      renderGroupsList(b, list, null);
+    } else {
+      b.exercises.forEach((e) => {
+        if (b.type === 'reps') li2(list, e.name, repsText(e));
+        else if (e.kind === 'run') li2(list, '🏃 Run: ' + e.label, 'until back');
+        else if (e.kind === 'reps') {
+          e.items.forEach((it) => li2(list, it.name, repsText(it), 'sub'));
+          li2(list, '↳ reps above', '≈ ' + secs(e.workMs) + (e.restMs ? ' + ' + secs(e.restMs) + ' rest' : ''), 'subtotal');
+        } else {
+          let t = secs(e.workMs);
+          if (e.restMs !== b.restMs || !b.workMs) t += e.restMs ? ' + ' + secs(e.restMs) + ' rest' : '';
+          li2(list, e.name, t);
+        }
+      });
+    }
+    list.classList.toggle('hidden', !list.children.length);
+  }
+
+  function showNotes(text) {
+    $('notes').textContent = text || '';
+    $('notes').classList.toggle('hidden', !text);
   }
 
   function render() {
@@ -208,8 +276,13 @@
     cues(v);
 
     const run = $('run');
-    const kindClass = v.step ? (v.step.kind === 'run' ? 'runstep' : v.step.kind) : (v.blockType === 'reps' && (v.status === 'running' || v.status === 'paused') ? 'work' : '');
+    const active = v.status === 'running' || v.status === 'paused';
+    let kindClass = '';
+    if (v.step) kindClass = v.step.kind === 'run' ? 'runstep' : v.step.kind === 'rest' ? 'rest' : 'work';
+    else if (v.groups) kindClass = v.groups.phase === 'rest' ? 'rest' : 'work';
+    else if (v.blockType === 'reps' && active) kindClass = 'work';
     run.className = kindClass;
+    showNotes(null);
 
     $('elapsed').textContent = fmt(v.sessionElapsedMs, true);
     $('blockCounter').textContent = 'Block ' + (v.blockIndex + 1) + '/' + v.blockCount;
@@ -240,39 +313,59 @@
       name.textContent = b.name;
       time.classList.add('hidden');
       renderPreview(b, reps);
+      showNotes(b.notes);
       next.textContent = previewSummary(b);
       primary = 'Start ' + b.name;
     } else {
       const paused = v.status === 'paused';
+      const roundTag = v.step && v.step.rounds ? ' · Round ' + v.step.round + '/' + v.step.rounds : '';
       if (v.blockType === 'reps') {
-        kind.textContent = paused ? 'Paused' : 'Reps';
+        kind.textContent = (paused ? 'Paused · ' : '') + (v.rounds ? v.rounds + ' rounds' : 'Reps');
         name.textContent = '';
         time.textContent = fmt(v.blockRemainingMs);
         time.classList.add('small');
         reps.innerHTML = '';
-        v.exercises.forEach((e) => {
-          const li = document.createElement('li');
-          li.innerHTML = '<span></span><span></span>';
-          li.firstChild.textContent = e.name;
-          li.lastChild.textContent = e.reps !== undefined ? '× ' + e.reps : '';
-          reps.appendChild(li);
-        });
-        reps.classList.remove('hidden');
+        v.exercises.forEach((e) => li2(reps, e.name, repsText(e)));
+        reps.classList.toggle('hidden', !v.exercises.length);
+        showNotes(v.notes);
         next.textContent = v.next ? 'Then: ' + v.next : '';
         primary = paused ? 'Resume' : 'Pause';
+      } else if (v.groups) {
+        const g = v.groups, timedG = g.mode === 'timed';
+        kind.textContent = (paused ? 'Paused · ' : '') + (timedG ? (g.phase === 'work' ? 'Work' : 'Rest') : 'Groups') +
+          ' · Rotation ' + g.rotation + '/' + g.rotationCount;
+        name.textContent = '';
+        time.textContent = fmt(timedG ? g.phaseRemainingMs : g.switchRemainingMs);
+        time.classList.add('small');
+        reps.innerHTML = '';
+        renderGroupsList(null, reps, g.assignments);
+        reps.classList.remove('hidden');
+        showNotes(v.notes);
+        next.textContent = g.rotation < g.rotationCount ? 'Switch in ' + fmt(g.switchRemainingMs) : 'Last rotation';
+        primary = paused ? 'Resume' : 'Pause';
+      } else if (v.step.kind === 'reps') {
+        kind.textContent = (paused ? 'Paused · ' : '') + 'Reps' + roundTag;
+        name.textContent = '';
+        time.textContent = fmt(v.step.remainingMs);
+        time.classList.add('small');
+        reps.innerHTML = '';
+        v.step.items.forEach((e) => li2(reps, e.name, repsText(e)));
+        reps.classList.remove('hidden');
+        next.textContent = v.next ? 'Next: ' + v.next : 'Last one!';
+        primary = paused ? 'Resume' : 'Pause';
       } else if (v.step.kind === 'run') {
-        kind.textContent = paused ? 'Paused · Run' : 'Run';
+        kind.textContent = (paused ? 'Paused · ' : '') + 'Run' + roundTag;
         name.textContent = v.step.name;
         time.textContent = fmt(v.step.runElapsedMs, true);
         time.classList.toggle('hidden', !v.step.runStarted);
-        next.textContent = (v.step.runStarted ? '' : 'Tap Start run when you leave · ') + 'Then: ' + v.next;
+        next.textContent = (v.step.runStarted ? '' : 'Tap Start run when you leave · ') + (v.next ? 'Then: ' + v.next : 'Last one!');
         primary = paused ? 'Resume' : (v.step.runStarted ? "I'm back" : 'Start run');
         showPause = !paused;
       } else {
-        kind.textContent = (paused ? 'Paused · ' : '') + (v.step.kind === 'work' ? 'Work' : 'Rest');
+        kind.textContent = (paused ? 'Paused · ' : '') + (v.step.kind === 'work' ? 'Work' : 'Rest') + roundTag;
         name.textContent = v.step.name;
         time.textContent = fmt(v.step.remainingMs);
-        next.textContent = 'Next: ' + v.next;
+        next.textContent = v.next ? 'Next: ' + v.next : 'Last one!';
         primary = paused ? 'Resume' : 'Pause';
       }
     }
