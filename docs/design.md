@@ -50,8 +50,6 @@ Durations in seconds. Invalid JSON shows a clear error.
 ## Decided
 - **The block clock keeps counting down during a run.** The run's own duration is shown.
   When the block's time is up, the block ends.
-
-## Builder's calls (correct me)
 - The page doesn't advance between blocks on its own: when a block ends, you tap to start the next one,
   so you get a breather. (Alternative: chain automatically.)
 - No rest between a run and the next exercise; the next work interval starts when you tap "I'm back".
