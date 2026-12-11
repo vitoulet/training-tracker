@@ -1,27 +1,26 @@
-## 6. Fiches par exercice — description, sécurité et alternatives
+# Fiches par exercice — description, sécurité et alternatives
 
 **But de cette section** : lister **tous les exercices de la banque** avec, pour
 chacun, cinq colonnes :
-(1) **Description du mouvement** — comment exécuter le mouvement ;
-(2) **À surveiller (sécurité)** — les points d'attention pour ne pas se blesser ;
-(3) une **version moins intense / régression** — si la personne n'est pas encore
-à ce niveau ; (4) une **version plus intense / progression** — quand l'exercice
-devient facile ; (5) une **adaptation en cas de douleur ou d'inconfort** (genou,
+- (1) **Description du mouvement** — comment exécuter le mouvement ;
+- (2) **À surveiller (sécurité)** — les points d'attention pour ne pas se blesser ;
+- (3) une **version moins intense / régression** — si la personne n'est pas encore
+à ce niveau ;
+- (4) une **version plus intense / progression** — quand l'exercice
+devient facile ;
+- (5) une **adaptation en cas de douleur ou d'inconfort** (genou,
 poignet, épaule, bas du dos…). Utile pour générer des variantes « débutant »
 comme « avancé » d'un cours existant.
 
 Les exercices de **mobilité, d'étirement ou de jeu** qui n'ont pas de réelle
 régression/progression/adaptation portent un « — » dans les colonnes concernées.
-Sous-sections : 6.1 bas du corps · 6.2 haut du corps · 6.3 tronc · 6.4 cardio,
-pliométrie & locomotion · 6.5 spécifique TRX · 6.6 mobilité & étirements ·
-6.7 exercices avec ballon lesté.
 
 > ⚠️ **Avertissement** : ces alternatives sont des repères généraux d'entraînement,
 > pas un avis médical. En cas de **douleur vive, aiguë ou qui persiste**, arrêter
 > l'exercice ; consulter un professionnel de santé si nécessaire. Régresser plutôt
 > que forcer : baisser l'amplitude, la charge, la vitesse ou le nombre de reps.
 
-### Principes de régression (à appliquer partout)
+## Principes de régression (à appliquer partout)
 
 - **Moins de reps / moins de temps** : réduire le nombre ou la durée, augmenter le repos.
 - **Ralentir** : enlever le saut / l'explosivité → version au sol, contrôlée.
@@ -30,7 +29,7 @@ pliométrie & locomotion · 6.5 spécifique TRX · 6.6 mobilité & étirements �
 - **Réduire la charge/tension** : élastique plus souple, sans lest, TRX plus vertical (moins incliné).
 - **Stabiliser** : appui sur un mur/banc/chaise pour l'équilibre.
 
-### 6.1 Bas du corps — squats, fentes, fessiers
+## Bas du corps
 
 | Exercice | Description du mouvement | À surveiller (sécurité) | Version moins intense (régression) | Version plus intense (progression) | En cas de douleur / inconfort |
 |---|---|---|---|---|---|
@@ -65,7 +64,7 @@ pliométrie & locomotion · 6.5 spécifique TRX · 6.6 mobilité & étirements �
 | Back Lunge + Front kick | Depuis une fente arrière, revenir en montant le genou puis en donnant un coup de pied vers l'avant. | • Contrôler l'équilibre, ne pas verrouiller le genou du coup de pied<br>• gainer.| Genou levé sans le coup de pied | Plus rapide/plus haut ; ajouter la fente sautée | **Genou/ischio** : réduire l'amplitude du kick |
 | Couché -> Debout | Passer de la position couchée sur le dos à debout le plus efficacement possible, technique libre. | • Éviter les torsions brusques du dos/cou<br>• se relever progressivement (par le côté au besoin).| Aide des mains / d'un appui | Sans appui ; plus rapide | **Dos** : se relever par le côté, sans à-coup |
 
-### 6.2 Haut du corps — poussée, tirage, épaules, bras
+## Haut du corps
 
 | Exercice | Description du mouvement | À surveiller (sécurité) | Version moins intense (régression) | Version plus intense (progression) | En cas de douleur / inconfort |
 |---|---|---|---|---|---|
@@ -89,7 +88,7 @@ pliométrie & locomotion · 6.5 spécifique TRX · 6.6 mobilité & étirements �
 | Planche-tirade (planche avec tirade élastique) | En position de planche, tirer un élastique d'un bras (rowing) en gardant le bassin stable. | • Bassin stable sans rotation, gainer, épaule d'appui contrôlée.| Appui sur les genoux ; pieds plus écartés | Plus de tension ; pieds plus serrés ; tempo lent | **Épaule** : amplitude réduite, bassin stable |
 | Grand dorsal élastique (tirage grand dorsal) | Tirage de l'élastique bras tendus vers le corps/les hanches pour solliciter le grand dorsal. | • Omoplates basses, pas de balancier lombaire, gainer.| Élastique plus souple | Élastique plus fort ; 1 bras ; tempo lent | **Épaule** : amplitude réduite, omoplates basses |
 
-### 6.3 Tronc (core) et gainage
+## Tronc (core) et gainage
 
 | Exercice | Description du mouvement | À surveiller (sécurité) | Version moins intense (régression) | Version plus intense (progression) | En cas de douleur / inconfort |
 |---|---|---|---|---|---|
@@ -110,7 +109,7 @@ pliométrie & locomotion · 6.5 spécifique TRX · 6.6 mobilité & étirements �
 | Planche ouvre-ouvre, ramène-ramène | En planche, écarter/rapprocher les pieds par petits sauts, ou ramener les pieds près des mains puis repartir. | • Bassin stable, ne pas creuser le dos, poignets sous les épaules.| Ralentir ; version statique | Accélérer ; amplitude plus grande | **Poignet/épaule** : sur avant-bras, réduire les reps |
 | Planche en déplacement latéral (élastique taille) | En planche, se déplacer latéralement mains-pieds, éventuellement avec élastique à la taille. | • Bassin stable (peu de rotation), épaules au-dessus des poignets, petits pas.| Sans élastique ; distance courte | Élastique plus fort ; aller plus loin | **Poignet/épaule** : réduire la distance |
 
-### 6.4 Cardio, pliométrie et locomotion
+## Cardio, pliométrie et locomotion
 
 | Exercice | Description du mouvement | À surveiller (sécurité) | Version moins intense (régression) | Version plus intense (progression) | En cas de douleur / inconfort |
 |---|---|---|---|---|---|
@@ -146,7 +145,7 @@ pliométrie & locomotion · 6.5 spécifique TRX · 6.6 mobilité & étirements �
 | Alligator | Déplacement bas type reptation (« alligator »), poitrine proche du sol, avancer sur les mains/pieds. | • Gainer, épaules et poignets contrôlés, bassin bas.| Amplitude réduite / distance courte | Aller plus loin ; plus lent et bas | **Épaule/poignet** : réduire la distance |
 | Runners touch | Sur une jambe, charnière de hanche pour toucher le sol devant (comme un coureur), puis se redresser en montant le genou. | • Dos neutre, jambe d'appui légèrement fléchie, contrôler l'équilibre.| Appui / amplitude réduite | Sans appui ; toucher plus bas | **Dos** : amplitude réduite, dos neutre |
 
-### 6.5 Spécifique TRX
+## Spécifique TRX
 
 Principe clé : **plus le corps est vertical (proche de sous l'ancrage), plus
 c'est facile ; plus il est incliné/horizontal, plus c'est difficile.** Pour
@@ -165,7 +164,7 @@ régresser, se rapprocher de la verticale et raccourcir les temps.
 | Side to side lunge (TRX) | Face au TRX, enchaîner des fentes latérales d'un côté à l'autre en s'aidant des sangles. | • Genou dans l'axe, dos droit, transfert de poids contrôlé.| Plus d'appui / amplitude réduite | Moins d'appui / descendre plus bas | **Genou/hanche** : écart réduit, buste plus droit |
 | Assis à debout avec tirade (TRX) | Depuis la position assise (genoux fléchis, bras devant), se relever debout en tirant sur les sangles. | • Tirer avec le dos (omoplates basses), se lever avec les jambes, dos neutre.| Plus vertical / plus d'assistance | Plus horizontal / moins d'assistance | **Épaule** : amplitude réduite |
 
-### 6.6 Mobilité, étirements et jeux d'échauffement
+## Mobilité, étirements et jeux d'échauffement
 
 > Ces mouvements servent surtout à l'échauffement, à la mobilité ou au retour au
 > calme : ils n'ont en général pas de régression/progression au sens de l'effort,
@@ -193,7 +192,7 @@ régresser, se rapprocher de la verticale et raccourcir les temps.
 | Rotation du buste / rotation de tronc (± élastique overhead) | Rotations du tronc, éventuellement bras ou élastique tenus au-dessus de la tête. | • Bouger depuis le tronc, gainer, ne pas cambrer.| — | — | Amplitude réduite si le dos est sensible |
 | Corde à danser imaginaire | Simuler la corde à sauter (petits sauts sur l'avant-pied) — voir aussi §6.4. | • Rester sur l'avant-pied, genoux souples.| Sans saut / balancement de bras | Plus vite | **Cheville/impact** : version marchée |
 
-### 6.7 Exercices avec ballon lesté
+## Exercices avec ballon lesté
 
 > Rappel : peu de personnes disposent d'un ballon lesté ; ces exercices peuvent
 > être remplacés par une version poids du corps, à l'élastique ou en binôme
