@@ -1,4 +1,4 @@
-// Moov UI — uses parseSession, createState, dispatch, tick, view from engine.js (inlined before this).
+// Training Tracker UI — uses parseSession, createState, dispatch, tick, view from engine.js (inlined before this).
 (function () {
   const $ = (id) => document.getElementById(id);
   const store = {
@@ -6,6 +6,17 @@
     set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} },
     del(k) { try { localStorage.removeItem(k); } catch (e) {} },
   };
+  const SESSION_KEY = 'training-tracker.session';
+  const STATE_KEY = 'training-tracker.state';
+  // Keep a session saved under the previous name.
+  function takeLegacy(key, legacy) {
+    const current = store.get(key);
+    const old = store.get(legacy);
+    store.del(legacy);
+    if (current !== null) return current;
+    if (old !== null) store.set(key, old);
+    return old;
+  }
 
   let session = null;   // parsed session
   let state = null;     // engine state while a session is in progress
@@ -77,7 +88,7 @@
     }
     err.classList.add('hidden');
     session = r.session;
-    if (fromFile) { store.set('moov.session', text); store.del('moov.state'); }
+    if (fromFile) { store.set(SESSION_KEY, text); store.del(STATE_KEY); }
     showSession();
     return true;
   }
@@ -155,7 +166,7 @@
   }
 
   // ---------- session run ----------
-  function save() { if (state) store.set('moov.state', JSON.stringify(state)); }
+  function save() { if (state) store.set(STATE_KEY, JSON.stringify(state)); }
   function act(type) {
     unlockAudio();
     state = dispatch(state, { type }, Date.now());
@@ -411,7 +422,7 @@
   function endSession() {
     disarmSkip(); disarmEnd();
     state = null;
-    store.del('moov.state');
+    store.del(STATE_KEY);
     keepAwake(false);
     showRun(false);
     showSession();
@@ -430,9 +441,9 @@
   document.addEventListener('pointerdown', () => { unlockAudio(); setTimeout(render, 50); }, true);
 
   // ---------- boot ----------
-  const saved = store.get('moov.session');
+  const saved = takeLegacy(SESSION_KEY, 'moov.session');
   if (saved) loadText(saved, false);
-  const savedState = store.get('moov.state');
+  const savedState = takeLegacy(STATE_KEY, 'moov.state');
   if (session && savedState) {
     try {
       const st = JSON.parse(savedState);
@@ -442,7 +453,7 @@
         showRun(true);
         render();
       }
-    } catch (e) { store.del('moov.state'); }
+    } catch (e) { store.del(STATE_KEY); }
   }
 
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {

@@ -1,4 +1,4 @@
-// Moov timing engine — pure, no DOM. Times in ms. Session format: docs/session-format.md
+// Training Tracker timing engine — pure, no DOM. Times in ms. Session format: docs/session-format.md
 
 const S = 1000;
 

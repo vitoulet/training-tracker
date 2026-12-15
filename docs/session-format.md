@@ -1,4 +1,4 @@
-# Moov session file format
+# Training Tracker session file format
 
 A training session is one JSON file loaded with **Load session**. It holds a list of **blocks** that run one after another. Each block has its own countdown, and you start each block with a tap. Before each block, the app shows a preview of what's coming.
 

@@ -1,6 +1,6 @@
 {
-  "name": "Moov",
-  "short_name": "Moov",
+  "name": "Training Tracker",
+  "short_name": "Training Tracker",
   "description": "Training session timer",
   "start_url": "./",
   "scope": "./",

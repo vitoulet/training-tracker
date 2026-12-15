@@ -1,4 +1,4 @@
-const CACHE = 'moov-v1796183967654';
+const CACHE = 'training-tracker-v1797305517503';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', (e) => {
