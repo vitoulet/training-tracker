@@ -16,9 +16,28 @@ blocks.forEach((json, i) => {
   });
 });
 
-test('format page example 2c duration is 255 s', () => {
-  const r = parseSession(blocks.find((b) => b.includes('Exemple 2c')));
+test('format page timed-rounds example duration is 255 s', () => {
+  const r = parseSession(blocks.find((b) => b.includes('Exemple timed rounds')));
   assert.equal(r.session.blocks[0].durationMs, 255_000);
+});
+
+test('format page tabata default duration is 230 s', () => {
+  const r = parseSession(blocks.find((b) => b.includes('Exemple tabata')));
+  assert.equal(r.ok, true, r.error);
+  assert.equal(r.session.blocks[0].durationMs, 230_000);
+  assert.equal(r.session.blocks[0].kind, 'tabata');
+  assert.equal(r.session.blocks[0].exercises.length, 8);
+});
+
+test('format page sections flatten with repeat', () => {
+  const r = parseSession(blocks.find((b) => b.includes('Exemple sections')));
+  assert.equal(r.ok, true, r.error);
+  // repeat 2 × (amrap + tabata) => 4 runnable blocks
+  assert.equal(r.session.blocks.length, 4);
+  assert.equal(r.session.blocks[0].kind, 'amrap');
+  assert.equal(r.session.blocks[1].kind, 'tabata');
+  assert.equal(r.session.blocks[0].section.sectionPass, 1);
+  assert.equal(r.session.blocks[2].section.sectionPass, 2);
 });
 
 // app/examples, plus the training sessions kept at the repo root (if present).

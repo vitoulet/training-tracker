@@ -34,13 +34,13 @@
     list.innerHTML = '';
     let total = 0;
     session.blocks.forEach((b, i) => {
-      total += b.durationMs;
+      total += b.durationMs || 0;
       const li = document.createElement('li');
       const desc = blockDesc(b);
       li.innerHTML = '<div><div></div><div class="tag"></div></div><b></b>';
       li.querySelector('div > div').textContent = (i + 1) + '. ' + b.name;
       li.querySelector('.tag').textContent = desc;
-      li.querySelector('b').textContent = fmtDur(b.durationMs);
+      li.querySelector('b').textContent = b.type === 'run' && !b.durationMs ? 'until back' : fmtDur(b.durationMs || 0);
       list.appendChild(li);
     });
     const li = document.createElement('li');
@@ -50,20 +50,27 @@
   }
 
   function blockDesc(b) {
-    const p = [];
+    const kind = b.kind || b.type;
+    const p = [kind];
     if (b.type === 'reps') {
-      p.push(b.exercises.length ? b.exercises.length + ' exercises · reps' : 'free');
+      p.push(b.exercises.length ? b.exercises.length + ' exercises' : 'free');
+      if (b.kind === 'max') p.push('start ' + b.start + ' · +' + b.step + '/set');
+      if (b.amrap && b.ladder) p.push('ladder ' + b.ladder.join('-'));
     } else if (b.type === 'timed') {
       const n = b.exercises.reduce((t, e) => t + (e.kind === 'exercise' ? 1 : e.kind === 'reps' ? e.items.length : 0), 0);
       p.push(n + ' exercises');
-      if (b.workMs) p.push(b.workMs / 1000 + 's/' + b.restMs / 1000 + 's');
+      if (b.workMs != null) p.push(b.workMs / 1000 + 's/' + (b.restMs || 0) / 1000 + 's');
+      if (b.kind === 'tabata' && b.tabataRounds) p.push(b.tabataRounds + ' intervals');
       if (b.exercises.some((e) => e.kind === 'reps')) p.push('timed + reps');
       if (b.exercises.some((e) => e.kind === 'run')) p.push('run');
+    } else if (b.type === 'run') {
+      p.push(b.label);
     } else {
       p.push(b.stations.length + ' groups · switch every ' + fmtDur(b.switchMs));
       p.push(b.mode === 'timed' ? b.workMs / 1000 + 's/' + b.restMs / 1000 + 's' : 'reps');
     }
     if (b.rounds) p.push(b.rounds + ' rounds');
+    if (b.section) p.push(b.section.sectionName + ' ' + b.section.sectionPass + '/' + b.section.sectionRepeat);
     return p.join(' · ');
   }
 
@@ -194,20 +201,32 @@
   function secs(ms) { return fmtDur(ms); }
 
   function previewSummary(b) {
-    const parts = [fmtDur(b.durationMs)];
+    const kind = b.kind || b.type;
+    const parts = [];
+    if (b.type === 'run') {
+      parts.push('run until back');
+      if (b.durationMs) parts.push('est. ' + fmtDur(b.durationMs));
+    } else {
+      parts.push(fmtDur(b.durationMs));
+    }
+    parts.push(kind);
     if (b.type === 'reps') {
-      parts.push(b.rounds ? b.rounds + ' rounds' : 'reps');
+      if (b.kind === 'max') parts.push('start ' + b.start + ' · +' + b.step + ' each set');
+      else if (b.amrap) parts.push(b.ladder ? 'ladder ' + b.ladder.join('-') : 'tap Round done');
+      else parts.push(b.rounds ? b.rounds + ' rounds' : 'reps');
     } else if (b.type === 'groups') {
       parts.push('switch every ' + fmtDur(b.switchMs));
       if (b.mode === 'timed') parts.push('work ' + secs(b.workMs) + (b.restMs ? ' · rest ' + secs(b.restMs) : ''));
-    } else {
+    } else if (b.type === 'timed') {
       if (b.workMs) parts.push('work ' + secs(b.workMs));
       if (b.restMs) parts.push('rest ' + secs(b.restMs));
+      if (b.kind === 'tabata' && b.tabataRounds) parts.push(b.tabataRounds + ' intervals');
       const round = b.exercises.reduce((t, e) => t + (e.kind === 'run' ? 0 : e.workMs + e.restMs), 0);
       if (b.rounds) parts.push(b.rounds + ' rounds');
       else if (b.exercises.some((e) => e.kind === 'run')) parts.push('repeat until time is up');
-      else if (round > 0) parts.push('≈ ' + Math.round(b.durationMs / round * 10) / 10 + ' rounds');
+      else if (b.kind !== 'tabata' && round > 0) parts.push('≈ ' + Math.round(b.durationMs / round * 10) / 10 + ' rounds');
     }
+    if (b.section) parts.push(b.section.sectionName + ' · pass ' + b.section.sectionPass + '/' + b.section.sectionRepeat);
     return parts.join(' · ');
   }
 
@@ -245,10 +264,15 @@
     list.innerHTML = '';
     if (b.type === 'groups') {
       renderGroupsList(b, list, null);
+    } else if (b.type === 'run') {
+      li2(list, 'Run: ' + b.label, 'until back');
     } else {
-      b.exercises.forEach((e) => {
-        if (b.type === 'reps') li2(list, e.name, repsText(e));
-        else if (e.kind === 'run') li2(list, '🏃 Run: ' + e.label, 'until back');
+      (b.exercises || []).forEach((e) => {
+        if (b.type === 'reps') {
+          let right = repsText(e);
+          if (b.amrap && b.ladder) right = (right ? right + ' · ' : '') + 'ladder';
+          li2(list, e.name, right);
+        } else if (e.kind === 'run') li2(list, 'Run: ' + e.label, 'until back');
         else if (e.kind === 'reps') {
           e.items.forEach((it) => li2(list, it.name, repsText(it), 'sub'));
           li2(list, '↳ reps above', '≈ ' + secs(e.workMs) + (e.restMs ? ' + ' + secs(e.restMs) + ' rest' : ''), 'subtotal');
@@ -262,9 +286,29 @@
     list.classList.toggle('hidden', !list.children.length);
   }
 
+  function composeNotes(b, v) {
+    const bits = [];
+    const notes = (b && b.notes) || (v && v.notes);
+    if (notes) bits.push(notes);
+    const src = b || v || {};
+    if (src.equipment) bits.push('Equipment: ' + src.equipment);
+    if (src.partner) bits.push('Partner: ' + src.partner);
+    if (src.weatherAlt) bits.push('Weather alt: ' + src.weatherAlt);
+    if (v && v.maxInfo) bits.push('Max: start ' + v.maxInfo.start + ' · +' + v.maxInfo.step + ' each set');
+    if (v && v.amrap && v.amrap.ladderReps != null) bits.push('This round: ×' + v.amrap.ladderReps);
+    return bits.length ? bits.join('\n') : null;
+  }
+
   function showNotes(text) {
     $('notes').textContent = text || '';
     $('notes').classList.toggle('hidden', !text);
+  }
+
+  function sectionTag(section) {
+    if (!section) return '';
+    let t = section.sectionName;
+    if (section.sectionRepeat > 1) t += ' · ' + section.sectionPass + '/' + section.sectionRepeat;
+    return t;
   }
 
   function render() {
@@ -281,20 +325,27 @@
     if (v.step) kindClass = v.step.kind === 'run' ? 'runstep' : v.step.kind === 'rest' ? 'rest' : 'work';
     else if (v.groups) kindClass = v.groups.phase === 'rest' ? 'rest' : 'work';
     else if (v.blockType === 'reps' && active) kindClass = 'work';
+    else if (v.blockType === 'run' && active) kindClass = 'runstep';
     run.className = kindClass;
     showNotes(null);
 
     $('elapsed').textContent = fmt(v.sessionElapsedMs, true);
-    $('blockCounter').textContent = 'Block ' + (v.blockIndex + 1) + '/' + v.blockCount;
+    const sec = sectionTag(v.section);
+    $('blockCounter').textContent = 'Block ' + (v.blockIndex + 1) + '/' + v.blockCount + (sec ? ' · ' + sec : '');
     $('blockName').textContent = v.blockName;
-    $('blockRemaining').textContent = fmt(v.blockRemainingMs);
-    $('blockProgress').style.width = (100 * (1 - v.blockRemainingMs / v.blockDurationMs)) + '%';
+    if (v.blockType === 'run' && !v.blockDurationMs) {
+      $('blockRemaining').textContent = fmt(v.sessionElapsedMs, true);
+      $('blockProgress').style.width = '0%';
+    } else {
+      $('blockRemaining').textContent = fmt(v.blockRemainingMs);
+      $('blockProgress').style.width = (v.blockDurationMs ? 100 * (1 - v.blockRemainingMs / v.blockDurationMs) : 0) + '%';
+    }
 
     const kind = $('kind'), name = $('stepName'), time = $('stepTime'), reps = $('repList'), next = $('next');
     reps.classList.add('hidden');
     time.classList.remove('small');
     time.classList.remove('hidden');
-    let primary = '', showPause = false;
+    let primary = '', showPause = false, showRound = false;
 
     if (v.status === 'finished') {
       kind.textContent = 'Finished';
@@ -305,31 +356,42 @@
       $('blockRemaining').textContent = '';
     } else if (v.upcoming) {
       const b = v.upcoming, idx = v.status === 'ready' ? 0 : v.blockIndex + 1;
-      $('blockCounter').textContent = 'Block ' + (idx + 1) + '/' + v.blockCount;
+      const usec = sectionTag(b.section);
+      $('blockCounter').textContent = 'Block ' + (idx + 1) + '/' + v.blockCount + (usec ? ' · ' + usec : '');
       $('blockName').textContent = b.name;
-      $('blockRemaining').textContent = fmt(b.durationMs);
+      $('blockRemaining').textContent = b.type === 'run' && !b.durationMs ? 'until back' : fmt(b.durationMs || 0);
       $('blockProgress').style.width = '0%';
-      kind.textContent = v.status === 'ready' ? 'Coming up' : 'Block done · Coming up';
+      kind.textContent = (v.status === 'ready' ? 'Coming up' : 'Block done · Coming up') + ' · ' + (b.kind || b.type);
       name.textContent = b.name;
       time.classList.add('hidden');
       renderPreview(b, reps);
-      showNotes(b.notes);
+      showNotes(composeNotes(b, null));
       next.textContent = previewSummary(b);
       primary = 'Start ' + b.name;
     } else {
       const paused = v.status === 'paused';
       const roundTag = v.step && v.step.rounds ? ' · Round ' + v.step.round + '/' + v.step.rounds : '';
+      const bk = v.blockKind || v.blockType;
       if (v.blockType === 'reps') {
-        kind.textContent = (paused ? 'Paused · ' : '') + (v.rounds ? v.rounds + ' rounds' : 'Reps');
+        let label = bk.toUpperCase();
+        if (v.amrap) label = 'AMRAP · Rounds ' + v.amrap.rounds;
+        else if (v.maxInfo) label = 'MAX · +' + v.maxInfo.step;
+        else if (v.rounds) label = v.rounds + ' rounds';
+        kind.textContent = (paused ? 'Paused · ' : '') + label;
         name.textContent = '';
         time.textContent = fmt(v.blockRemainingMs);
         time.classList.add('small');
         reps.innerHTML = '';
-        v.exercises.forEach((e) => li2(reps, e.name, repsText(e)));
+        v.exercises.forEach((e) => {
+          let right = repsText(e);
+          if (v.amrap && v.amrap.ladderReps != null) right = '×' + v.amrap.ladderReps;
+          li2(reps, e.name, right);
+        });
         reps.classList.toggle('hidden', !v.exercises.length);
-        showNotes(v.notes);
-        next.textContent = v.next ? 'Then: ' + v.next : '';
+        showNotes(composeNotes(null, v));
+        next.textContent = v.next ? 'Then: ' + v.next : (v.amrap ? 'Tap Round done after each round' : '');
         primary = paused ? 'Resume' : 'Pause';
+        showRound = !paused && !!v.amrap;
       } else if (v.groups) {
         const g = v.groups, timedG = g.mode === 'timed';
         kind.textContent = (paused ? 'Paused · ' : '') + (timedG ? (g.phase === 'work' ? 'Work' : 'Rest') : 'Groups') +
@@ -343,7 +405,7 @@
         showNotes(v.notes);
         next.textContent = g.rotation < g.rotationCount ? 'Switch in ' + fmt(g.switchRemainingMs) : 'Last rotation';
         primary = paused ? 'Resume' : 'Pause';
-      } else if (v.step.kind === 'reps') {
+      } else if (v.step && v.step.kind === 'reps') {
         kind.textContent = (paused ? 'Paused · ' : '') + 'Reps' + roundTag;
         name.textContent = '';
         time.textContent = fmt(v.step.remainingMs);
@@ -353,16 +415,20 @@
         reps.classList.remove('hidden');
         next.textContent = v.next ? 'Next: ' + v.next : 'Last one!';
         primary = paused ? 'Resume' : 'Pause';
-      } else if (v.step.kind === 'run') {
+      } else if (v.step && v.step.kind === 'run') {
         kind.textContent = (paused ? 'Paused · ' : '') + 'Run' + roundTag;
         name.textContent = v.step.name;
         time.textContent = fmt(v.step.runElapsedMs, true);
         time.classList.toggle('hidden', !v.step.runStarted);
-        next.textContent = (v.step.runStarted ? '' : 'Tap Start run when you leave · ') + (v.next ? 'Then: ' + v.next : 'Last one!');
+        next.textContent = (v.step.runStarted ? '' : 'Tap Start run when you leave · ') + (v.next ? 'Then: ' + v.next : (v.blockType === 'run' ? '' : 'Last one!'));
         primary = paused ? 'Resume' : (v.step.runStarted ? "I'm back" : 'Start run');
         showPause = !paused;
-      } else {
-        kind.textContent = (paused ? 'Paused · ' : '') + (v.step.kind === 'work' ? 'Work' : 'Rest') + roundTag;
+      } else if (v.step) {
+        let label = (v.step.kind === 'work' ? 'Work' : 'Rest');
+        if (bk === 'tabata' && v.step.tabataIndex) label = 'Tabata ' + label + ' · ' + v.step.tabataIndex + '/' + v.step.tabataTotal;
+        else if (bk === 'emom') label = 'EMOM · ' + label;
+        else if (bk === 'hiit') label = 'HIIT · ' + label;
+        kind.textContent = (paused ? 'Paused · ' : '') + label + roundTag;
         name.textContent = v.step.name;
         time.textContent = fmt(v.step.remainingMs);
         next.textContent = v.next ? 'Next: ' + v.next : 'Last one!';
@@ -373,6 +439,7 @@
     $('soundHint').classList.toggle('hidden', !soundOff || v.status === 'finished');
     $('primary').textContent = primary;
     $('pauseBtn').classList.toggle('hidden', !showPause);
+    $('roundBtn').classList.toggle('hidden', !showRound);
     $('skipBtn').classList.toggle('hidden', !(v.status === 'running' || v.status === 'paused'));
     keepAwake(v.status !== 'finished');
   }
@@ -385,6 +452,7 @@
     act('start');
   });
   $('pauseBtn').addEventListener('click', () => act('pause'));
+  $('roundBtn').addEventListener('click', () => act('roundDone'));
   // Two-tap confirmation (native confirm() is blocked in some web views / installed apps).
   function armable(btn, label, armedLabel, run) {
     let timer = null;
