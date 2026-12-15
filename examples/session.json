@@ -2,7 +2,7 @@
   "name": "Exemple — circuit du parc",
   "blocks": [
     {
-      "type": "reps",
+      "kind": "reps",
       "name": "Échauffement",
       "duration": 480,
       "exercises": [
@@ -13,34 +13,57 @@
       ]
     },
     {
-      "type": "timed",
-      "name": "Circuit 30/20 + course",
-      "duration": 900,
-      "work": 30,
-      "rest": 20,
-      "exercises": [
-        "Burpees",
-        "Fentes + développé militaire élastique",
-        "Planche face à face",
-        { "run": "1 tour de parc" },
-        "Jump squats",
-        "Bicycle crunch"
+      "kind": "buyIn",
+      "name": "Buy-in",
+      "steps": [
+        { "kind": "run", "label": "Course jusqu'au circuit" }
       ]
     },
     {
-      "type": "timed",
-      "name": "Abdos 20/30/40/50",
-      "duration": 600,
-      "rest": 10,
-      "exercises": [
-        { "name": "Diamond push-ups", "work": 20 },
-        { "name": "Heel touch side crunch", "work": 30 },
-        { "name": "Pallof press", "work": 40 },
-        { "name": "Planche", "work": 50 }
+      "kind": "sections",
+      "name": "Corps",
+      "repeat": 1,
+      "blocks": [
+        {
+          "kind": "timed",
+          "name": "Circuit 30/20 + course",
+          "duration": 900,
+          "work": 30,
+          "rest": 20,
+          "exercises": [
+            "Burpees",
+            "Fentes + développé militaire élastique",
+            "Planche face à face",
+            { "run": "1 tour de parc" },
+            "Jump squats",
+            "Bicycle crunch"
+          ]
+        },
+        {
+          "kind": "tabata",
+          "name": "Tabata abdos",
+          "rounds": 8,
+          "exercises": ["Heel touch side crunch", "Planche"]
+        }
       ]
     },
     {
-      "type": "reps",
+      "kind": "amrap",
+      "name": "AMRAP finisher",
+      "duration": 300,
+      "ladder": [5, 10, 15],
+      "exercises": ["Burpees", "Squats"]
+    },
+    {
+      "kind": "max",
+      "name": "Défi burpees",
+      "duration": 300,
+      "start": 1,
+      "step": 1,
+      "exercises": [{ "name": "Burpees + 4 Genoux Hauts" }]
+    },
+    {
+      "kind": "reps",
       "name": "Retour au calme",
       "duration": 300,
       "exercises": [
