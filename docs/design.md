@@ -1,4 +1,4 @@
-# Moov — training session timer (design)
+# Training Tracker — training session timer (design)
 
 ## Intent
 A single HTML file, usable offline on a phone, that guides a training session in real time:

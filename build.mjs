@@ -8,7 +8,7 @@ const html = read('./src/app.html')
   .replace('/*ENGINE*/', () => engine)
   .replace('/*UI*/', () => ui);
 
-const version = 'moov-v' + Date.now();
+const version = 'training-tracker-v' + Date.now();
 mkdirSync(new URL('./dist/', import.meta.url), { recursive: true });
 writeFileSync(new URL('./dist/index.html', import.meta.url), html);
 writeFileSync(new URL('./dist/sw.js', import.meta.url), read('./src/sw.js').replace('__CACHE__', version));
