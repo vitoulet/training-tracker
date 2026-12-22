@@ -159,7 +159,7 @@ Same as `reps`: list + countdown. The app shows the rule (e.g. “Start 1 · +1 
 
 ## 3. AMRAP — as many rounds as possible
 
-List + countdown, plus a **Round done** control. Optional `ladder` sets the rep target for the current round (1st unfinished rung).
+List + countdown, plus a **Round done** control. Optional block `ladder` sets the same rep target for every exercise on the current round. When ladders differ, give each exercise its own ladder as `reps: [5, 10, 15]` (or `ladder: [...]`).
 
 ```json
 {
@@ -171,6 +171,26 @@ List + countdown, plus a **Round done** control. Optional `ladder` sets the rep 
       "duration": 480,
       "ladder": [5, 10, 15, 20],
       "exercises": ["Burpees", "Squats", "Planche"]
+    }
+  ]
+}
+```
+
+Per-exercise ladders:
+
+```json
+{
+  "name": "Exemple amrap ladders",
+  "blocks": [
+    {
+      "kind": "amrap",
+      "name": "AMRAP échelle",
+      "duration": 480,
+      "exercises": [
+        { "name": "Burpees", "reps": [5, 10, 15] },
+        { "name": "Squats", "reps": [10, 20, 30] },
+        { "name": "Mountain climbers", "reps": [20, 30, 40] }
+      ]
     }
   ]
 }
@@ -474,6 +494,13 @@ A sequence of steps (any runnable `kind`, or a bare `{ "run": "…" }`). Flatten
       ]
     },
     {
+      "kind": "buyOut",
+      "name": "Buy-out",
+      "steps": [
+        { "kind": "run", "label": "Course retour depuis la colline" }
+      ]
+    },
+    {
       "kind": "reps",
       "name": "Retour au calme",
       "duration": 300,
@@ -517,7 +544,7 @@ If a file can't be used, the app shows what's wrong and keeps the previously loa
 
 The schema is meant to be turned into a flowchart with a **single prompt** (no built-in generator). Paste the session JSON and ask:
 
-> Draw a Mermaid flowchart of this Moov training session.
+> Draw a Mermaid flowchart of this Training Tracker session.
 > - Each node with `kind` + `name` is a box.
 > - Sequence follows `blocks` / `steps` order.
 > - `sections` with `repeat` → a subgraph looped that many times.

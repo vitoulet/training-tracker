@@ -45,8 +45,8 @@ Durations in seconds. Invalid JSON shows a clear error. Legacy `"type"` is still
 ## Behaviour
 - Screen shows: session elapsed time, current block (name, countdown, n/N), current step
   (exercise or rest with its countdown), and what's next.
-- Format chrome: AMRAP round counter + Round done; max progression formula (display only);
-  Tabata/EMOM labels; section pass labels.
+- Format chrome: AMRAP round counter + Round done; per-exercise ladder rung when set;
+  max progression formula (display only); Tabata/EMOM labels; section pass labels.
 - Controls: Start/Pause, Skip to next block, Restart; Round done on AMRAP; Start run / I'm back.
 - Beeps + vibration on each switch and in the last 3 s of an interval (including Tabata rest).
 - Screen kept awake (Wake Lock) while running, where supported.
