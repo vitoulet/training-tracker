@@ -1,0 +1,123 @@
+{
+  "name": "S7 — 22 févr. Stations force et navette",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "equipment": "cônes · parcours",
+      "weatherAlt": "Neige : navette plus courte.",
+      "exercises": [
+        {
+          "name": "Genoux Hauts",
+          "reps": "20 m"
+        },
+        {
+          "name": "Talons-Fesses",
+          "reps": "20 m"
+        },
+        {
+          "name": "Mobilité hanche (toe touch to squat)",
+          "reps": 8
+        },
+        {
+          "name": "Mobilité épaule",
+          "reps": "30 s"
+        },
+        {
+          "name": "navette",
+          "reps": "2×20 m"
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "3 stations",
+      "duration": 1560,
+      "switch": 260,
+      "equipment": "banc · élastique · tapis · cônes",
+      "notes": "Rotation ×2. Chaque station 4 min.",
+      "weatherAlt": "Glace : Saut de haies → pas par-dessus une ligne.",
+      "stations": [
+        {
+          "name": "Bas",
+          "exercises": [
+            {
+              "name": "Squats",
+              "reps": 15
+            },
+            {
+              "name": "Bulgarian lunges",
+              "reps": "8d/8g"
+            },
+            {
+              "name": "Chaise",
+              "reps": "30 s"
+            }
+          ]
+        },
+        {
+          "name": "Haut",
+          "exercises": [
+            {
+              "name": "Push-up sur banc",
+              "reps": 10
+            },
+            {
+              "name": "Tirade large",
+              "reps": 12
+            },
+            {
+              "name": "Dips",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "name": "Cardio",
+          "exercises": [
+            {
+              "name": "Saut de haies",
+              "reps": 8
+            },
+            {
+              "name": "Course",
+              "reps": "navette 20 m"
+            },
+            {
+              "name": "Burpees",
+              "reps": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "HIIT 40/20 core",
+      "duration": 960,
+      "work": 40,
+      "rest": 20,
+      "equipment": "tapis",
+      "exercises": [
+        "Crunch",
+        "Superman",
+        "Planche latérale",
+        "Heel touch (side crunch)"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements debout si froid, 20–30 s par position. Respirer lentement.",
+      "weatherAlt": "Froid : étirements debout uniquement, rester en mouvement léger.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "rotation de tronc",
+        "Montée pointe des pieds",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

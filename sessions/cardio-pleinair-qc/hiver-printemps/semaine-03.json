@@ -1,0 +1,112 @@
+{
+  "name": "S3 — 25 janv. Circuits jambes / tirage / gainage",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 540,
+      "rounds": 2,
+      "equipment": "parcours",
+      "notes": "2 tours puis un jog facile si le sentier est dégagé.",
+      "weatherAlt": "Neige tassée : jog court ; glace : marche rapide.",
+      "exercises": [
+        {
+          "name": "Chassé",
+          "reps": "20 m"
+        },
+        {
+          "name": "Walking Side Lunge",
+          "reps": "8/côté"
+        },
+        {
+          "name": "Good morning",
+          "reps": 10
+        },
+        {
+          "name": "Pull-apart élastique",
+          "reps": 12
+        },
+        "Course"
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Circuit A — jambes",
+      "duration": 840,
+      "rounds": 3,
+      "equipment": "banc",
+      "weatherAlt": "Glace : Jump Sumo sans saut.",
+      "exercises": [
+        {
+          "name": "Prisonnier",
+          "reps": 15
+        },
+        {
+          "name": "Bulgarian lunges",
+          "reps": "8d/8g"
+        },
+        {
+          "name": "Jump Sumo",
+          "reps": 12
+        },
+        {
+          "name": "Montée pointe des pieds",
+          "reps": 15
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Circuit B — tirage et poussée",
+      "duration": 840,
+      "rounds": 3,
+      "equipment": "élastique · arbre · tapis",
+      "exercises": [
+        {
+          "name": "Grand dorsal élastique (tirage grand dorsal)",
+          "reps": 12
+        },
+        {
+          "name": "Push-ups",
+          "reps": 8
+        },
+        {
+          "name": "Élévation latérale",
+          "reps": "10d/10g"
+        },
+        {
+          "name": "Triceps extensions",
+          "reps": 12
+        }
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "Gainage 40/20",
+      "duration": 780,
+      "work": 40,
+      "rest": 20,
+      "equipment": "tapis · élastique · arbre",
+      "weatherAlt": "Froid : limiter le temps couché, Superman plus court.",
+      "exercises": [
+        "Planche",
+        "Pallof press",
+        "Superman",
+        "Planche latérale"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements debout si froid, 20–30 s par position. Respirer lentement.",
+      "weatherAlt": "Froid : étirements debout uniquement, rester en mouvement léger.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "rotation de tronc",
+        "Montée pointe des pieds",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "name": "S4 — 1er févr. Tabata et AMRAP, pic de froid",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "notes": "Février : on s’échauffe plus longtemps avant tout saut.",
+      "weatherAlt": "Glace : aucun saut à l’échauffement, versions marchées.",
+      "exercises": [
+        {
+          "name": "Rotation de chevilles",
+          "reps": "30 s"
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "30 s"
+        },
+        {
+          "name": "Squats",
+          "reps": 15
+        },
+        {
+          "name": "Lunge rotation",
+          "reps": 10
+        },
+        {
+          "name": "Jumping Jacks",
+          "reps": "40 s"
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": "40 s"
+        }
+      ]
+    },
+    {
+      "kind": "tabata",
+      "name": "Tabata bas",
+      "weatherAlt": "Glace : Jump Squat et Squat jack sans saut.",
+      "exercises": [
+        "Jump Squat",
+        "Squat jack"
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "HIIT 30/15 haut + cardio",
+      "duration": 960,
+      "work": 30,
+      "rest": 15,
+      "equipment": "élastique · tapis",
+      "weatherAlt": "Glace : skater jump → pas latéraux.",
+      "exercises": [
+        "Push-ups",
+        "skater jump",
+        "Tirade large",
+        "Mountain climbers"
+      ]
+    },
+    {
+      "kind": "amrap",
+      "name": "AMRAP 18 min",
+      "duration": 1080,
+      "equipment": "banc · élastique · tapis",
+      "exercises": [
+        {
+          "name": "Step-up",
+          "reps": "8/jambe"
+        },
+        {
+          "name": "Dips",
+          "reps": 10
+        },
+        {
+          "name": "bicycle crunch",
+          "reps": 16
+        },
+        {
+          "name": "Burpees",
+          "reps": 6
+        }
+      ]
+    },
+    {
+      "kind": "tabata",
+      "name": "Tabata cardio",
+      "weatherAlt": "Glace : Jumping Jacks → step jack.",
+      "exercises": [
+        "Genoux Hauts",
+        "Jumping Jacks"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements debout si froid, 20–30 s par position. Respirer lentement.",
+      "weatherAlt": "Froid : étirements debout uniquement, rester en mouvement léger.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "rotation de tronc",
+        "Montée pointe des pieds",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "name": "S21 — 31 mai. Colline, dernière montée de volume",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 540,
+      "weatherAlt": "Chaleur : échauffement à l’ombre.",
+      "exercises": [
+        {
+          "name": "Genoux Hauts",
+          "reps": "20 m"
+        },
+        {
+          "name": "Talons-Fesses",
+          "reps": "20 m"
+        },
+        {
+          "name": "Squats",
+          "reps": 12
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "30 s"
+        },
+        {
+          "name": "Jumping Jacks",
+          "reps": "30 s"
+        }
+      ]
+    },
+    {
+      "kind": "buyIn",
+      "name": "Buy-in colline",
+      "steps": [
+        {
+          "kind": "run",
+          "name": "Parc → colline",
+          "label": "Course jusqu’à la colline",
+          "duration": 120
+        },
+        {
+          "kind": "reps",
+          "name": "Montées",
+          "duration": 180,
+          "weatherAlt": "Chaleur : montées en marche rapide.",
+          "exercises": [
+            {
+              "name": "sprint colline",
+              "reps": "5 montées"
+            }
+          ]
+        },
+        {
+          "kind": "run",
+          "name": "Retour parc",
+          "label": "Course retour au parc",
+          "duration": 90
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Stations colline / force",
+      "duration": 1320,
+      "switch": 330,
+      "equipment": "colline · élastique · tapis · banc",
+      "stations": [
+        {
+          "name": "Colline",
+          "exercises": [
+            {
+              "name": "sprint colline",
+              "reps": "montées continues"
+            },
+            {
+              "name": "Montée pointe des pieds",
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "name": "Force",
+          "exercises": [
+            {
+              "name": "Push-ups",
+              "reps": 10
+            },
+            {
+              "name": "Tirade large",
+              "reps": 12
+            },
+            {
+              "name": "Bulgarian lunges",
+              "reps": "8d/8g"
+            },
+            {
+              "name": "Planche",
+              "reps": "30 s"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "HIIT 30/15",
+      "duration": 720,
+      "work": 30,
+      "rest": 15,
+      "weatherAlt": "Chaleur : Burpees → Demi-burpees.",
+      "exercises": [
+        "Burpees",
+        "Skater",
+        "Boxer"
+      ]
+    },
+    {
+      "kind": "buyOut",
+      "name": "Buy-out",
+      "steps": [
+        {
+          "kind": "run",
+          "name": "Tour de parc",
+          "label": "1 tour de parc",
+          "duration": 180
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

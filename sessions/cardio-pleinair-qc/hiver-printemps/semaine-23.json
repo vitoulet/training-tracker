@@ -1,0 +1,104 @@
+{
+  "name": "S23 — 14 juin. Défis, avant la dernière",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 540,
+      "notes": "Avant-dernière séance. On garde de l’énergie pour le 21 juin.",
+      "exercises": [
+        {
+          "name": "Talons-Fesses",
+          "reps": "30 s"
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": "30 s"
+        },
+        {
+          "name": "Squats",
+          "reps": 12
+        },
+        {
+          "name": "Lunge rotation",
+          "reps": 10
+        },
+        {
+          "name": "Jumping Jacks",
+          "reps": "40 s"
+        }
+      ]
+    },
+    {
+      "kind": "max",
+      "name": "MAX Burpees",
+      "duration": 600,
+      "start": 1,
+      "step": 1,
+      "equipment": "tapis",
+      "partner": "L’un fait les Burpees, l’autre tient la Planche.",
+      "weatherAlt": "Chaleur : Demi-burpees.",
+      "exercises": [
+        "Burpees",
+        "Planche"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Échelle 10-20-30",
+      "duration": 1020,
+      "equipment": "élastique · parcours",
+      "notes": "3 paliers : 10, puis 20, puis 30. Course 100 m entre les paliers.",
+      "exercises": [
+        {
+          "name": "Squats",
+          "reps": "10-20-30"
+        },
+        {
+          "name": "Tirade large",
+          "reps": "10-20-30"
+        },
+        {
+          "name": "Push-ups",
+          "reps": "10-20-30"
+        },
+        {
+          "name": "Course",
+          "reps": "100 m entre les paliers"
+        }
+      ]
+    },
+    {
+      "kind": "emom",
+      "name": "EMOM 13 min",
+      "duration": 780,
+      "interval": 60,
+      "exercises": [
+        "Jump Squat",
+        "Boxer",
+        "Sit-up",
+        "Chaise"
+      ]
+    },
+    {
+      "kind": "tabata",
+      "name": "Tabata finisher",
+      "exercises": [
+        "Mountain climbers",
+        "Jumping Jacks"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "name": "S1 — 11 janv. Reprise hivernale, rester en mouvement",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "equipment": "parcours",
+      "notes": "Reprise après les Fêtes. Montée cardio progressive, on reste couvert. 11 janvier.",
+      "weatherAlt": "Glace : Jumping Jacks → step jack ; Gambade latérale au pas.",
+      "exercises": [
+        {
+          "name": "Genoux Hauts",
+          "reps": "20 m"
+        },
+        {
+          "name": "Talons-Fesses",
+          "reps": "20 m"
+        },
+        {
+          "name": "Rotations des articulations",
+          "reps": "1 min"
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "10 avant / 10 arrière"
+        },
+        {
+          "name": "Squats",
+          "reps": 12
+        },
+        "Jumping Jacks",
+        "Gambade latérale"
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Bloc A — Force debout",
+      "duration": 900,
+      "rounds": 3,
+      "equipment": "élastique · banc · arbre",
+      "notes": "Peu de temps au sol. 3 tours, rythme contrôlé.",
+      "exercises": [
+        {
+          "name": "Goblet squat élastique",
+          "reps": 12
+        },
+        {
+          "name": "Tirade large",
+          "reps": 15
+        },
+        {
+          "name": "Dips",
+          "reps": 10
+        },
+        {
+          "name": "Pallof press",
+          "reps": "10d/10g"
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Stations TRX / banc",
+      "duration": 1080,
+      "switch": 180,
+      "work": 45,
+      "rest": 15,
+      "equipment": "TRX · arbre · banc · élastique",
+      "partner": "Moitié du groupe au TRX, on échange. Les autres restent debout pour ne pas refroidir.",
+      "weatherAlt": "Froid : Push-up sur banc plutôt qu’au sol.",
+      "stations": [
+        {
+          "name": "TRX",
+          "exercises": [
+            "Squat TRX",
+            "Tirade large TRX",
+            "Chest press"
+          ]
+        },
+        {
+          "name": "Banc / debout",
+          "exercises": [
+            "Back lunges",
+            "Push-up sur banc",
+            "Biceps curls"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "HIIT 30/30 rester chaud",
+      "duration": 600,
+      "work": 30,
+      "rest": 30,
+      "weatherAlt": "Glace : Lunge alterné sans fente profonde.",
+      "exercises": [
+        "Pas de foot",
+        "Boxer",
+        "Lunge alterné"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements debout si froid, 20–30 s par position. Respirer lentement.",
+      "weatherAlt": "Froid : étirements debout uniquement, rester en mouvement léger.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "rotation de tronc",
+        "Montée pointe des pieds",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

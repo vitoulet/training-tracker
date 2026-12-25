@@ -1,0 +1,90 @@
+{
+  "name": "S13 — 5 avr. Reprise de printemps, volume course",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "equipment": "parcours",
+      "notes": "Avril : pluie fréquente, sentiers mous. Relancer le volume de course.",
+      "weatherAlt": "Boue : rester sur le sentier compact, pas de sauts latéraux.",
+      "exercises": [
+        {
+          "name": "Genoux Hauts",
+          "reps": "20 m"
+        },
+        {
+          "name": "Talons-Fesses",
+          "reps": "20 m"
+        },
+        {
+          "name": "Walking Lunges",
+          "reps": 10
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "30 s"
+        },
+        {
+          "name": "Squats",
+          "reps": 12
+        },
+        "Course"
+      ]
+    },
+    {
+      "kind": "timed",
+      "name": "Intervalles course + force",
+      "duration": 1260,
+      "work": 40,
+      "rest": 20,
+      "equipment": "parcours · élastique · tapis",
+      "weatherAlt": "Pluie : Course en aisance, pas de sprint.",
+      "exercises": [
+        {
+          "run": "1 min aisance"
+        },
+        "Squats",
+        "Push-ups",
+        "Tirade large"
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Circuit printemps",
+      "duration": 1200,
+      "rounds": 3,
+      "equipment": "banc · élastique · tapis",
+      "exercises": [
+        {
+          "name": "Step-up",
+          "reps": "10/jambe"
+        },
+        {
+          "name": "Dips",
+          "reps": 10
+        },
+        {
+          "name": "Pallof press",
+          "reps": "10d/10g"
+        },
+        {
+          "name": "Jumping Jacks",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

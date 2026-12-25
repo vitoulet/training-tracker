@@ -1,0 +1,146 @@
+{
+  "name": "S16 — 26 avr. Colline de printemps",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 540,
+      "weatherAlt": "Colline boueuse : échauffement au parc seulement.",
+      "exercises": [
+        {
+          "name": "Rotations des articulations",
+          "reps": "1 min"
+        },
+        {
+          "name": "Squats",
+          "reps": 12
+        },
+        {
+          "name": "Walking Lunges",
+          "reps": 10
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "30 s"
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": "30 s"
+        }
+      ]
+    },
+    {
+      "kind": "buyIn",
+      "name": "Buy-in colline",
+      "steps": [
+        {
+          "kind": "run",
+          "name": "Parc → colline",
+          "label": "Course jusqu’à la colline",
+          "duration": 120
+        },
+        {
+          "kind": "reps",
+          "name": "Montées",
+          "duration": 180,
+          "weatherAlt": "Boue : montée marchée.",
+          "exercises": [
+            {
+              "name": "sprint colline",
+              "reps": "4 montées"
+            }
+          ]
+        },
+        {
+          "kind": "run",
+          "name": "Retour parc",
+          "label": "Course retour au parc",
+          "duration": 90
+        }
+      ]
+    },
+    {
+      "kind": "amrap",
+      "name": "AMRAP 16 min",
+      "duration": 960,
+      "equipment": "élastique · tapis · banc",
+      "exercises": [
+        {
+          "name": "Jump Squat",
+          "reps": 10
+        },
+        {
+          "name": "Push-ups",
+          "reps": 8
+        },
+        {
+          "name": "Tirade large",
+          "reps": 12
+        },
+        {
+          "name": "Sit-up",
+          "reps": 12
+        },
+        {
+          "name": "Step-up",
+          "reps": "6/jambe"
+        }
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "HIIT 40/20",
+      "duration": 780,
+      "work": 40,
+      "rest": 20,
+      "weatherAlt": "Sol mou : Jumping lunges sans saut.",
+      "exercises": [
+        "Jumping lunges",
+        "Mountain climbers",
+        "Développé militaire",
+        "Planche"
+      ]
+    },
+    {
+      "kind": "buyOut",
+      "name": "Buy-out colline",
+      "steps": [
+        {
+          "kind": "run",
+          "name": "Parc → colline",
+          "label": "Course jusqu’à la colline",
+          "duration": 90
+        },
+        {
+          "kind": "reps",
+          "name": "Montée-descente",
+          "duration": 150,
+          "exercises": [
+            {
+              "name": "sprint colline",
+              "reps": "3 montée-descente"
+            }
+          ]
+        },
+        {
+          "kind": "run",
+          "name": "Retour parc",
+          "label": "Course retour au parc",
+          "duration": 90
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

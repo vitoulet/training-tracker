@@ -1,0 +1,123 @@
+{
+  "name": "S12 — 29 mars. Pâques, séance autonome possible",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "notes": "Lundi de Pâques : la rencontre peut être annulée. Séance faisable en autonomie au parc.",
+      "weatherAlt": "Pluie froide : raccourcir les pauses, rester en mouvement.",
+      "exercises": [
+        {
+          "name": "Rotations des articulations",
+          "reps": "1 min"
+        },
+        {
+          "name": "Squats",
+          "reps": 12
+        },
+        {
+          "name": "Walking Lunges",
+          "reps": 10
+        },
+        {
+          "name": "Pull-apart élastique",
+          "reps": 12
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": "40 s"
+        },
+        {
+          "name": "Talons-Fesses",
+          "reps": "40 s"
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Circuit complet",
+      "duration": 1200,
+      "rounds": 4,
+      "equipment": "élastique · banc · tapis",
+      "exercises": [
+        {
+          "name": "Prisonnier",
+          "reps": 12
+        },
+        {
+          "name": "Push-ups",
+          "reps": 8
+        },
+        {
+          "name": "Tirade large",
+          "reps": 12
+        },
+        {
+          "name": "Demi-pont",
+          "reps": 12
+        },
+        {
+          "name": "Mountain climbers",
+          "reps": 16
+        }
+      ]
+    },
+    {
+      "kind": "max",
+      "name": "MAX Jump Squat",
+      "duration": 480,
+      "start": 1,
+      "step": 1,
+      "weatherAlt": "Glace : Squats sur la pointe des pieds.",
+      "exercises": [
+        {
+          "name": "Jump Squat",
+          "reps": "+ 4 Genoux Hauts"
+        },
+        {
+          "name": "Chaise",
+          "reps": "20 s"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Course + gainage",
+      "duration": 720,
+      "equipment": "parcours · tapis",
+      "weatherAlt": "Neige fondante : marche rapide.",
+      "exercises": [
+        {
+          "name": "Course",
+          "reps": "1 tour de parc"
+        },
+        {
+          "name": "Planche",
+          "reps": "40 s"
+        },
+        {
+          "name": "Course",
+          "reps": "1 tour de parc"
+        },
+        {
+          "name": "Planche latérale",
+          "reps": "20 s/côté"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements debout si froid, 20–30 s par position. Respirer lentement.",
+      "weatherAlt": "Froid : étirements debout uniquement, rester en mouvement léger.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "rotation de tronc",
+        "Montée pointe des pieds",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

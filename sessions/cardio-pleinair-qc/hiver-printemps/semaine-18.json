@@ -1,0 +1,101 @@
+{
+  "name": "S18 — 10 mai. Tabata et HIIT, chaleur possible",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 540,
+      "weatherAlt": "Chaleur : échauffement plus lent, boire avant le corps de séance.",
+      "exercises": [
+        {
+          "name": "Cercles de bras",
+          "reps": "30 s"
+        },
+        {
+          "name": "Squats",
+          "reps": 12
+        },
+        {
+          "name": "Walking Side Lunge",
+          "reps": "8/côté"
+        },
+        {
+          "name": "Jumping Jacks",
+          "reps": "40 s"
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": "40 s"
+        }
+      ]
+    },
+    {
+      "kind": "tabata",
+      "name": "Tabata 1",
+      "weatherAlt": "Chaleur : réduire l’amplitude des sauts.",
+      "exercises": [
+        "Jump Squat",
+        "Mountain climbers"
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "HIIT 30/15",
+      "duration": 1020,
+      "work": 30,
+      "rest": 15,
+      "equipment": "tapis · élastique",
+      "weatherAlt": "Chaleur : allonger le repos à 20 s si besoin.",
+      "exercises": [
+        "Burpees",
+        "skater jump",
+        "Push-ups",
+        "Jumping Jacks"
+      ]
+    },
+    {
+      "kind": "amrap",
+      "name": "AMRAP 18 min",
+      "duration": 1080,
+      "equipment": "élastique · banc",
+      "exercises": [
+        {
+          "name": "Goblet squat élastique",
+          "reps": 12
+        },
+        {
+          "name": "Dips",
+          "reps": 10
+        },
+        {
+          "name": "Tirade large",
+          "reps": 12
+        },
+        {
+          "name": "bicycle crunch",
+          "reps": 16
+        }
+      ]
+    },
+    {
+      "kind": "tabata",
+      "name": "Tabata 2",
+      "exercises": [
+        "Genoux Hauts",
+        "Boxer"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}
