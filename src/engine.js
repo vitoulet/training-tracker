@@ -58,6 +58,13 @@ function parseLadder(v) {
   return { ladder: v };
 }
 
+/** Per-exercise ladder: `reps: [5, 10, 15]` or `ladder: [5, 10, 15]`. */
+function parseExerciseLadder(ex) {
+  if (ex.ladder !== undefined) return parseLadder(ex.ladder);
+  if (Array.isArray(ex.reps)) return parseLadder(ex.reps);
+  return { ladder: null };
+}
+
 /** Expand a node into one or more flat runnable blocks (sections / buyIn / buyOut flatten here). */
 function expandNode(b, label, sectionMeta) {
   const kind = nodeKind(b);
@@ -140,7 +147,10 @@ function parseRunnable(b, kind, label) {
       const ex = exName(e);
       if (!ex) return { error: 'each exercise needs a "name"' };
       const out = { name: ex.name };
-      if (ex.reps !== undefined) out.reps = ex.reps;
+      const exLad = parseExerciseLadder(ex);
+      if (exLad.error) return { error: `"${ex.name}": ${exLad.error}` };
+      if (exLad.ladder) out.ladder = exLad.ladder;
+      else if (ex.reps !== undefined && !Array.isArray(ex.reps)) out.reps = ex.reps;
       exercises.push(out);
     }
     const block = { type: 'reps', kind, name, durationMs: b.duration * S, exercises, ...extra };
@@ -557,12 +567,19 @@ function view(s, now) {
 
   let amrap = null;
   if (block.amrap && (s.status === 'running' || s.status === 'paused')) {
-    const roundsDone = s.amrapRounds;
+    const roundsDone = s.amrapRounds || 0;
     let ladderReps = null;
     if (block.ladder && block.ladder.length) {
       ladderReps = roundsDone < block.ladder.length ? block.ladder[roundsDone] : block.ladder[block.ladder.length - 1];
     }
-    amrap = { rounds: roundsDone, ladderReps, ladder: block.ladder || null };
+    const exerciseReps = (block.exercises || []).map((ex) => {
+      if (ex.ladder && ex.ladder.length) {
+        return roundsDone < ex.ladder.length ? ex.ladder[roundsDone] : ex.ladder[ex.ladder.length - 1];
+      }
+      if (ladderReps != null) return ladderReps;
+      return ex.reps !== undefined ? ex.reps : null;
+    });
+    amrap = { rounds: roundsDone, ladderReps, ladder: block.ladder || null, exerciseReps };
   }
 
   let maxInfo = null;

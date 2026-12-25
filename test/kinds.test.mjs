@@ -74,12 +74,18 @@ test('tabata expands rounds, drops last rest, and ends after last work', () => {
   assert.equal(b.exercises[0].restMs, 10_000);
   assert.equal(b.durationMs, 230_000); // 8×30 − 10
   const st = startAt(s);
-  // Mid rest of interval 1 (work 0-20, rest 20-30): remainingMs present for cues
-  let v = at(st, t0 + 27_000);
+  // Last 3s of work (work 0-20): remainingMs present for cues
+  let v = at(st, t0 + 17_000);
+  assert.equal(v.step.kind, 'work');
+  assert.equal(v.step.remainingMs, 3_000);
+  assert.equal(v.step.durationMs, 20_000);
+  assert.ok(v.step.durationMs >= 3000); // cues() last-3s path applies
+  // Last 3s of rest of interval 1 (work 0-20, rest 20-30)
+  v = at(st, t0 + 27_000);
   assert.equal(v.step.kind, 'rest');
   assert.equal(v.step.remainingMs, 3_000);
   assert.equal(v.step.durationMs, 10_000);
-  assert.ok(v.step.durationMs >= 3000); // cues() last-3s path applies
+  assert.ok(v.step.durationMs >= 3000);
   // Last work ends the block
   v = at(st, t0 + 230_000);
   assert.equal(v.status, 'finished');
@@ -106,6 +112,24 @@ test('sections flatten with repeat and section metadata', () => {
   assert.equal(s.blocks[2].section.sectionName, 'Corps');
 });
 
+test('amrap per-exercise ladder uses current round rung', () => {
+  const s = one({
+    kind: 'amrap', duration: 300,
+    exercises: [
+      { name: 'Burpees', reps: [5, 10, 15] },
+      { name: 'Squats', ladder: [10, 20, 30] },
+    ],
+  });
+  assert.deepEqual(s.blocks[0].exercises[0].ladder, [5, 10, 15]);
+  assert.deepEqual(s.blocks[0].exercises[1].ladder, [10, 20, 30]);
+  let st = startAt(s);
+  let v = at(st, t0 + 1_000);
+  assert.deepEqual(v.amrap.exerciseReps, [5, 10]);
+  st = dispatch(st, { type: 'roundDone' }, t0 + 2_000);
+  v = view(st, t0 + 2_000);
+  assert.deepEqual(v.amrap.exerciseReps, [10, 20]);
+});
+
 test('buyIn flattens run + child block', () => {
   const s = one({
     kind: 'buyIn', name: 'Buy-in',
@@ -118,6 +142,17 @@ test('buyIn flattens run + child block', () => {
   assert.equal(s.blocks[0].type, 'run');
   assert.equal(s.blocks[0].label, 'To the hill');
   assert.equal(s.blocks[1].kind, 'reps');
+});
+
+test('buyOut flattens its steps', () => {
+  const s = one({
+    kind: 'buyOut', name: 'Buy-out',
+    steps: [{ kind: 'run', label: 'Return run' }],
+  });
+  assert.equal(s.blocks.length, 1);
+  assert.equal(s.blocks[0].type, 'run');
+  assert.equal(s.blocks[0].label, 'Return run');
+  assert.equal(s.blocks[0].section.sectionName, 'Buy-out');
 });
 
 test('top-level run ends on I am back', () => {

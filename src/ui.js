@@ -281,7 +281,8 @@
       (b.exercises || []).forEach((e) => {
         if (b.type === 'reps') {
           let right = repsText(e);
-          if (b.amrap && b.ladder) right = (right ? right + ' · ' : '') + 'ladder';
+          if (e.ladder) right = e.ladder.join('-');
+          else if (b.amrap && b.ladder) right = (right ? right + ' · ' : '') + 'ladder';
           li2(list, e.name, right);
         } else if (e.kind === 'run') li2(list, 'Run: ' + e.label, 'until back');
         else if (e.kind === 'reps') {
@@ -393,9 +394,13 @@
         time.textContent = fmt(v.blockRemainingMs);
         time.classList.add('small');
         reps.innerHTML = '';
-        v.exercises.forEach((e) => {
+        v.exercises.forEach((e, i) => {
           let right = repsText(e);
-          if (v.amrap && v.amrap.ladderReps != null) right = '×' + v.amrap.ladderReps;
+          if (v.amrap) {
+            const n = v.amrap.exerciseReps && v.amrap.exerciseReps[i];
+            if (n != null) right = '× ' + n;
+            else if (v.amrap.ladderReps != null) right = '×' + v.amrap.ladderReps;
+          }
           li2(reps, e.name, right);
         });
         reps.classList.toggle('hidden', !v.exercises.length);
