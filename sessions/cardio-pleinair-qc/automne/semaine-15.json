@@ -1,0 +1,95 @@
+{
+  "name": "S15 — Finale festive à deux",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement ludique en binôme",
+      "duration": 600,
+      "partner": "Comme en S1 : tape-mains en fente, rotation en Chaise.",
+      "exercises": [
+        { "name": "Lunge alterné", "reps": "tape-mains en binôme" },
+        { "name": "Chaise", "reps": "rotation du buste vers le partenaire" },
+        "Genoux Hauts",
+        "Talons-Fesses",
+        "Jumping Jacks"
+      ]
+    },
+    {
+      "kind": "max",
+      "name": "MAX Burpees à 2",
+      "duration": 360,
+      "start": 1,
+      "step": 1,
+      "partner": "Pendant que l'un fait les Burpees, l'autre tient la Planche. On alterne.",
+      "weatherAlt": "Glace : Demi-burpees.",
+      "exercises": [
+        "Burpees",
+        "Planche"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Circuit 200 m — tour 1",
+      "duration": 480,
+      "equipment": "parcours · élastique · tapis",
+      "weatherAlt": "Neige : marche rapide à la place de la Course.",
+      "exercises": [
+        { "name": "Course", "reps": "200 m" },
+        { "name": "Biceps curls", "reps": 10 },
+        { "name": "Pallof press", "reps": "10d/10g" },
+        { "name": "Leg raise", "reps": 10 }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Circuit 200 m — tour 2",
+      "duration": 600,
+      "equipment": "parcours · élastique · tapis",
+      "weatherAlt": "Neige : marche rapide à la place de la Course.",
+      "exercises": [
+        { "name": "Course", "reps": "2×200 m" },
+        { "name": "Biceps curls", "reps": 20 },
+        { "name": "Pallof press", "reps": "20d/20g" },
+        { "name": "Leg raise", "reps": 20 }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Circuit 200 m — tour 3",
+      "duration": 720,
+      "equipment": "parcours · élastique · tapis",
+      "weatherAlt": "Neige : marche rapide à la place de la Course.",
+      "exercises": [
+        { "name": "Course", "reps": "3×200 m" },
+        { "name": "Biceps curls", "reps": 30 },
+        { "name": "Pallof press", "reps": "30d/30g" },
+        { "name": "Leg raise", "reps": 30 }
+      ]
+    },
+    {
+      "kind": "max",
+      "name": "MAX Jump Squat à 2",
+      "duration": 360,
+      "start": 1,
+      "step": 1,
+      "partner": "Même principe qu'avec les Burpees : un travaille, l'autre récupère.",
+      "weatherAlt": "Glace : Squats sur la pointe des pieds.",
+      "exercises": [
+        "Jump Squat"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 360,
+      "notes": "Retour au calme prolongé + mot de fin de session.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "rotation de tronc",
+        "Montée pointe des pieds",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant"
+      ]
+    }
+  ]
+}

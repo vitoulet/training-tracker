@@ -1,0 +1,115 @@
+{
+  "name": "S6 — Parc + colline, « steps »",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 540,
+      "equipment": "tapis · élastique",
+      "exercises": [
+        { "name": "Rotation de chevilles", "reps": "30 s" },
+        { "name": "Cercles de bras", "reps": "30 s" },
+        { "name": "Squat overhead", "reps": "1 min" },
+        { "name": "rotation de tronc", "reps": "10, élastique overhead" },
+        "Chenille",
+        "Montagne / montagne-cobra",
+        "Cobra"
+      ]
+    },
+    {
+      "kind": "buyIn",
+      "name": "Buy-in colline",
+      "steps": [
+        { "kind": "run", "name": "Parc → colline", "label": "Course jusqu'à la colline", "duration": 120 },
+        {
+          "kind": "reps",
+          "name": "Montée-descente",
+          "duration": 150,
+          "exercises": [{ "name": "sprint colline", "reps": "3 montée-descente" }]
+        },
+        { "kind": "run", "name": "Retour parc", "label": "Course retour au parc", "duration": 90 }
+      ]
+    },
+    {
+      "kind": "amrap",
+      "name": "Attente AMRAP 5 min",
+      "duration": 300,
+      "notes": "On attend tout le monde.",
+      "exercises": [
+        { "name": "Adduction de hanche (couché)", "reps": "30d/30g" },
+        { "name": "Jumping Jacks", "reps": 30 },
+        { "name": "Side lunges", "reps": "15d/15g" }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Step 1 — Prisonnier",
+      "duration": 540,
+      "partner": "P1 travaille, P2 en Planche latérale. Objectif 100 Prisonnier à deux.",
+      "notes": "Volume plafonné par le temps. Chaque 3 min : 20 Demi-pont, pieds sur banc, chacun.",
+      "equipment": "banc · tapis",
+      "exercises": [
+        { "name": "Prisonnier", "reps": 100 },
+        { "name": "Planche latérale" },
+        { "name": "Demi-pont", "reps": "20, pieds sur banc" }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Step 2 — Burpees",
+      "duration": 540,
+      "partner": "150 Burpees à deux (75 chacun). L'autre tient la Chaise.",
+      "notes": "Volume plafonné par le temps. Chaque 3 min : 10d/10g Step-up.",
+      "equipment": "banc · tapis",
+      "weatherAlt": "Glace : Demi-burpees sans saut.",
+      "exercises": [
+        { "name": "Burpees", "reps": 150 },
+        "Chaise",
+        { "name": "Step-up", "reps": "10d/10g" }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Step 3 — Squats",
+      "duration": 540,
+      "partner": "300 Squats à deux. L'autre tient la Planche.",
+      "notes": "Volume plafonné par le temps. Chaque 3 min : 10d/10g lateral step-up.",
+      "equipment": "banc · tapis",
+      "exercises": [
+        { "name": "Squats", "reps": 300 },
+        "Planche",
+        { "name": "lateral step-up", "reps": "10d/10g" }
+      ]
+    },
+    {
+      "kind": "buyOut",
+      "name": "Buy-out colline",
+      "steps": [
+        { "kind": "run", "name": "Parc → colline", "label": "Course jusqu'à la colline", "duration": 90 },
+        {
+          "kind": "reps",
+          "name": "Montée-descente + bordure",
+          "duration": 150,
+          "notes": "Jusqu'à la fin. En attendant : Montée pointe des pieds sur la bordure de trottoir.",
+          "exercises": [
+            { "name": "sprint colline", "reps": "3 montée-descente" },
+            "Montée pointe des pieds"
+          ]
+        },
+        { "kind": "run", "name": "Retour parc", "label": "Course retour au parc", "duration": 90 }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

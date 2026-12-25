@@ -1,0 +1,82 @@
+{
+  "name": "S3 — Circuits (jambes / fessiers / abdo)",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 660,
+      "rounds": 2,
+      "equipment": "élastique · parcours",
+      "notes": "Faire 2 tours, puis un jog facile sur le parcours.",
+      "exercises": [
+        { "name": "Walking Lunges", "reps": 10 },
+        { "name": "Walking Lunges", "reps": "10 + rotation" },
+        { "name": "Chassé", "reps": "20d/20g" },
+        { "name": "Talons-Fesses", "reps": 20 },
+        { "name": "Genoux Hauts", "reps": 20 },
+        { "name": "Tirade large", "reps": "20 en étoiles" },
+        "Course"
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Circuit A — jambes",
+      "duration": 840,
+      "ladder": [5, 10, 15, 20],
+      "equipment": "élastique · parcours",
+      "partner": "Ischio debout élastique : 2 pour 1.",
+      "notes": "Échelle 5-10-15-20. Après le circuit : 2 tours de Course en petit train.",
+      "exercises": [
+        "Bicycle squat",
+        "Jump Sumo",
+        "Ischio debout élastique",
+        "Course"
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Circuit B — fessiers",
+      "duration": 840,
+      "rounds": 3,
+      "equipment": "tapis · élastique · parcours",
+      "notes": "Fire hydrant puis Donkey kick, genou fléchi qui ne redescend pas. Après le circuit : 2 tours de Course.",
+      "exercises": [
+        { "name": "Fire hydrant", "reps": "10d/10g" },
+        { "name": "Donkey kick", "reps": "10d/10g" },
+        { "name": "Pont marché", "reps": 20 },
+        { "name": "Pingouin", "reps": 20 },
+        "Course"
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "Circuit C — abdo 20/30/40/50",
+      "duration": 840,
+      "rest": 10,
+      "equipment": "tapis · élastique · arbre · parcours",
+      "notes": "Pallof press : 30 s puis 40 s à droite, 20 s puis 50 s à gauche. Après le bloc : 2 tours de Course.",
+      "exercises": [
+        { "name": "Diamond push-up", "work": 20 },
+        { "name": "Heel touch (side crunch)", "work": 30 },
+        { "name": "Pallof press", "work": 40 },
+        { "name": "Diamond push-up", "work": 50 },
+        { "name": "Heel touch (side crunch)", "work": 20 },
+        { "name": "Pallof press", "work": 30 },
+        { "name": "Diamond push-up", "work": 40 },
+        { "name": "Heel touch (side crunch)", "work": 50 }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix, 20–30 s par position.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

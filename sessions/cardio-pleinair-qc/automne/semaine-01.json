@@ -1,0 +1,87 @@
+{
+  "name": "S1 — Reprise, blocs d'exercices + jeu en binôme",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "equipment": "cônes",
+      "partner": "Jeux en binôme, face à face, sans matériel.",
+      "notes": "Marche dynamique puis activation. Terminer par marche rapide → jog → Gambade latérale.",
+      "exercises": [
+        { "name": "Genoux Hauts", "reps": "20 m" },
+        { "name": "Talons-Fesses", "reps": "20 m" },
+        { "name": "Flexions des jambes avec rotation du buste", "reps": "5/côté" },
+        { "name": "Cercles de bras", "reps": "10 avant / 10 arrière" },
+        "Gambade latérale",
+        { "name": "Lunge alterné", "reps": "tape-mains en binôme" },
+        { "name": "Chaise", "reps": "rotation du buste vers le partenaire" }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Bloc A — Force & stabilité",
+      "duration": 900,
+      "rounds": 3,
+      "equipment": "tapis · élastique · banc",
+      "exercises": [
+        { "name": "Squats", "reps": 20 },
+        { "name": "Tirade large", "reps": 20 },
+        { "name": "Bulgarian lunges", "reps": "10d/10g" },
+        { "name": "Planche latérale", "reps": "10d/10g abduction" }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Jeu de course & force",
+      "duration": 1020,
+      "switch": 510,
+      "equipment": "cônes · banc · tapis",
+      "notes": "2 groupes, on échange à mi-temps. Groupe course : slalom cônes → Course 20 m → Step-up → Burpees. Répéter le circuit jusqu'au changement.",
+      "stations": [
+        {
+          "name": "Course",
+          "exercises": [
+            { "name": "Course", "reps": "slalom cônes + 20 m" },
+            { "name": "Step-up", "reps": "8/jambe" },
+            { "name": "Burpees", "reps": 3 }
+          ]
+        },
+        {
+          "name": "Force B",
+          "exercises": [
+            { "name": "Jump Squat", "reps": 10 },
+            { "name": "Push-ups", "reps": 10 },
+            { "name": "Lunge rotation", "reps": 10 },
+            { "name": "Demi-pont", "reps": "10d/10g" }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "HIIT 30/30",
+      "duration": 660,
+      "work": 30,
+      "rest": 30,
+      "weatherAlt": "Glace : Jumping Jacks → step jack ; Lunge alterné sans saut.",
+      "exercises": [
+        "Jumping Jacks",
+        "Mountain climbers",
+        "Lunge alterné"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

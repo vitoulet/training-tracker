@@ -1,0 +1,80 @@
+{
+  "name": "S11 — Circuit « reste au chaud », debout",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "equipment": "élastique · parcours",
+      "notes": "Cardio franc pour monter la température. Boucle ×3 : 30 Talons-Fesses / 20 Genoux Hauts / 10 Squats, puis petit jog.",
+      "weatherAlt": "Froid : échauffement plus long et plus cardio.",
+      "exercises": [
+        { "name": "Talons-Fesses", "reps": 30 },
+        { "name": "Genoux Hauts", "reps": 20 },
+        { "name": "Squats", "reps": 10 },
+        { "name": "Cercles de bras", "reps": "1 min" },
+        { "name": "Walking Lunges", "reps": "10 + rotation" },
+        { "name": "Pas de foot", "reps": "1 min" },
+        { "name": "Tirade large", "reps": "20 en étoiles" },
+        "Course"
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Circuit debout 40/20",
+      "duration": 1440,
+      "rounds": 4,
+      "work": 40,
+      "rest": 20,
+      "equipment": "élastique · arbre",
+      "notes": "Peu ou pas de sol. 4 tours.",
+      "weatherAlt": "Glace : aucun saut dans ce circuit.",
+      "exercises": [
+        "Squats",
+        "Développé militaire",
+        "Lunge alterné",
+        "Tirade large",
+        "Chaise",
+        "Boxer"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Course / colline",
+      "duration": 540,
+      "equipment": "colline ou parcours · cônes",
+      "notes": "3 montée-descente OU 4× navette. Entre les tours : 15d/15g Side lunges.",
+      "weatherAlt": "Colline impraticable ou glace : navette sur portion dégagée, marche rapide si neige.",
+      "exercises": [
+        { "name": "sprint colline", "reps": "3 montée-descente" },
+        { "name": "navette", "reps": 4 },
+        { "name": "Side lunges", "reps": "15d/15g" }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Core express",
+      "duration": 600,
+      "equipment": "tapis · élastique",
+      "notes": "Pingouin jusqu'à la fin du bloc.",
+      "weatherAlt": "Froid : Russian twist sur tapis, puis Pingouin debout.",
+      "exercises": [
+        { "name": "Russian twist", "reps": 30 },
+        { "name": "Muffin top", "reps": "15d/15g" },
+        "Pingouin"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements debout.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "rotation de tronc",
+        "Montée pointe des pieds",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

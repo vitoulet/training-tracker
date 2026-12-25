@@ -1,0 +1,76 @@
+{
+  "name": "S5 — Corps complet (repère de forme)",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "equipment": "tapis",
+      "notes": "1 min Squats mini + 5 rebonds · 1 min Planche à Demi-burpees · 1 min Genoux Hauts progressifs · 1 min Talons-Fesses progressifs · 2–3 montées + 3 Chenille.",
+      "exercises": [
+        "Squats",
+        "Planche",
+        "Demi-burpees",
+        "Genoux Hauts",
+        "Talons-Fesses",
+        "Chenille"
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Brûle au complet",
+      "duration": 960,
+      "rounds": 4,
+      "equipment": "tapis · parcours",
+      "notes": "Séance test : servira de comparaison à la S14.",
+      "exercises": [
+        { "name": "Course", "reps": "1 petit tour" },
+        { "name": "Popcorn", "reps": 10 },
+        { "name": "Squats", "reps": 20 },
+        { "name": "Planche", "reps": "30 s" },
+        { "name": "Lunge alterné", "reps": 20 }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Haut à 2",
+      "duration": 780,
+      "rounds": 3,
+      "equipment": "banc · élastique · tapis",
+      "partner": "Travail à deux, même rythme.",
+      "exercises": [
+        { "name": "Dips", "reps": 15 },
+        { "name": "Push-up sur banc/table", "reps": 15 },
+        { "name": "Tirade large", "reps": 15 },
+        { "name": "Pec fly", "reps": 15 },
+        { "name": "Planche monte-descend", "reps": 10 }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Tronc tonic",
+      "duration": 840,
+      "rounds": 2,
+      "equipment": "tapis",
+      "exercises": [
+        { "name": "Crunch", "reps": 20 },
+        { "name": "Mountain climbers", "reps": 40 },
+        { "name": "Planche latérale", "reps": "30 s/côté" },
+        { "name": "Russian twist", "reps": 30 },
+        { "name": "Superman lift", "reps": 20 }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix. Noter les sensations pour le bilan S14.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}
