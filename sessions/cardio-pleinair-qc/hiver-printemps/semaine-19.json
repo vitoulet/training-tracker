@@ -1,0 +1,104 @@
+{
+  "name": "S19 — 17 mai. Course longue + force",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 540,
+      "equipment": "parcours",
+      "exercises": [
+        {
+          "name": "Talons-Fesses",
+          "reps": "30 s"
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": "30 s"
+        },
+        {
+          "name": "Squats",
+          "reps": 12
+        },
+        {
+          "name": "Walking Lunges",
+          "reps": 10
+        },
+        {
+          "name": "Course",
+          "reps": "1 tour facile"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Blocs course",
+      "duration": 1080,
+      "equipment": "parcours",
+      "notes": "3 × (1 tour + 1 min marche). Allure conversationnelle au premier tour, un peu plus vive ensuite.",
+      "weatherAlt": "Chaleur : marcher plus, ne pas viser le chrono.",
+      "exercises": [
+        {
+          "name": "Course",
+          "reps": "1 tour de parc"
+        },
+        {
+          "name": "Course",
+          "reps": "1 tour de parc"
+        },
+        {
+          "name": "Course",
+          "reps": "1 tour de parc"
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Force après course",
+      "duration": 1080,
+      "rounds": 3,
+      "equipment": "élastique · banc · tapis",
+      "exercises": [
+        {
+          "name": "Back lunges",
+          "reps": "10d/10g"
+        },
+        {
+          "name": "Push-ups",
+          "reps": 10
+        },
+        {
+          "name": "Tirade large",
+          "reps": 12
+        },
+        {
+          "name": "Planche",
+          "reps": "30 s"
+        }
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "Finisher 20/10",
+      "duration": 500,
+      "work": 20,
+      "rest": 10,
+      "exercises": [
+        "Jumping Jacks",
+        "Squats",
+        "Mountain climbers"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

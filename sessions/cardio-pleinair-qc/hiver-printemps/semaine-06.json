@@ -1,0 +1,161 @@
+{
+  "name": "S6 — 15 févr. Colline d’hiver, buy-in / buy-out",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 540,
+      "equipment": "colline",
+      "weatherAlt": "Colline glacée : rester au parc, montées sur banc.",
+      "exercises": [
+        {
+          "name": "Rotations des articulations",
+          "reps": "1 min"
+        },
+        {
+          "name": "Squats",
+          "reps": 12
+        },
+        {
+          "name": "Walking Lunges",
+          "reps": 10
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "30 s"
+        },
+        {
+          "name": "Talons-Fesses",
+          "reps": "30 s"
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": "30 s"
+        }
+      ]
+    },
+    {
+      "kind": "buyIn",
+      "name": "Buy-in colline",
+      "steps": [
+        {
+          "kind": "run",
+          "name": "Parc → colline",
+          "label": "Course jusqu’à la colline",
+          "duration": 120
+        },
+        {
+          "kind": "reps",
+          "name": "Montées",
+          "duration": 180,
+          "weatherAlt": "Glace : montée en marche, pas de sprint.",
+          "exercises": [
+            {
+              "name": "sprint colline",
+              "reps": "3 montées en marche rapide"
+            }
+          ]
+        },
+        {
+          "kind": "run",
+          "name": "Retour parc",
+          "label": "Course retour au parc",
+          "duration": 90
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Bloc force colline / parc",
+      "duration": 1080,
+      "rounds": 3,
+      "equipment": "élastique · banc · tapis",
+      "exercises": [
+        {
+          "name": "Step-up",
+          "reps": "10/jambe"
+        },
+        {
+          "name": "Tirade large",
+          "reps": 15
+        },
+        {
+          "name": "Demi-pont",
+          "reps": 12
+        },
+        {
+          "name": "Planche",
+          "reps": "30 s"
+        }
+      ]
+    },
+    {
+      "kind": "amrap",
+      "name": "AMRAP 12 min",
+      "duration": 720,
+      "equipment": "élastique",
+      "weatherAlt": "Glace : Jumping lunges sans saut.",
+      "exercises": [
+        {
+          "name": "Jumping lunges",
+          "reps": 10
+        },
+        {
+          "name": "Développé militaire",
+          "reps": 10
+        },
+        {
+          "name": "Mountain climbers",
+          "reps": 20
+        },
+        {
+          "name": "Side lunges",
+          "reps": "8d/8g"
+        }
+      ]
+    },
+    {
+      "kind": "buyOut",
+      "name": "Buy-out colline",
+      "steps": [
+        {
+          "kind": "run",
+          "name": "Parc → colline",
+          "label": "Course jusqu’à la colline",
+          "duration": 90
+        },
+        {
+          "kind": "reps",
+          "name": "Montée-descente",
+          "duration": 150,
+          "weatherAlt": "Glace : montée marchée.",
+          "exercises": [
+            {
+              "name": "sprint colline",
+              "reps": "2 montée-descente"
+            }
+          ]
+        },
+        {
+          "kind": "run",
+          "name": "Retour parc",
+          "label": "Course retour au parc",
+          "duration": 90
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements debout si froid, 20–30 s par position. Respirer lentement.",
+      "weatherAlt": "Froid : étirements debout uniquement, rester en mouvement léger.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "rotation de tronc",
+        "Montée pointe des pieds",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

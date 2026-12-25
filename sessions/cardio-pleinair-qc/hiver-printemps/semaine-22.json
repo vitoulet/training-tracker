@@ -1,0 +1,95 @@
+{
+  "name": "S22 — 7 juin. TRX et AMRAP d’été",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 540,
+      "equipment": "TRX · parcours",
+      "weatherAlt": "Chaleur : TRX à l’ombre.",
+      "exercises": [
+        "Side to side lunge (TRX)",
+        {
+          "name": "Good morning",
+          "reps": 10
+        },
+        {
+          "name": "Jumping Jacks",
+          "reps": "30 s"
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": "30 s"
+        },
+        "Course"
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Stations TRX / sol",
+      "duration": 1440,
+      "switch": 240,
+      "work": 40,
+      "rest": 20,
+      "equipment": "TRX · arbre · tapis · élastique",
+      "partner": "Moitié au TRX, on échange.",
+      "stations": [
+        {
+          "name": "TRX",
+          "exercises": [
+            "Pistol squat TRX",
+            "Tirade large TRX",
+            "Chest press",
+            "Muffin top / obliques TRX"
+          ]
+        },
+        {
+          "name": "Sol",
+          "exercises": [
+            "Squats",
+            "Push-ups",
+            "Pallof press",
+            "Mountain climbers"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "amrap",
+      "name": "AMRAP 19 min",
+      "duration": 1140,
+      "equipment": "élastique · banc",
+      "weatherAlt": "Chaleur : Jump Squat sans saut si besoin.",
+      "exercises": [
+        {
+          "name": "Jump Squat",
+          "reps": 10
+        },
+        {
+          "name": "Dips",
+          "reps": 8
+        },
+        {
+          "name": "Développé militaire",
+          "reps": 10
+        },
+        {
+          "name": "bicycle crunch",
+          "reps": 16
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

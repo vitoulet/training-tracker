@@ -1,0 +1,100 @@
+{
+  "name": "S10 — 15 mars. Intervalles et banc",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 540,
+      "equipment": "banc · parcours",
+      "weatherAlt": "Flaques / glace : Step-up sur banc plutôt que course.",
+      "exercises": [
+        {
+          "name": "Step-up",
+          "reps": "8/jambe"
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "30 s"
+        },
+        {
+          "name": "Squats",
+          "reps": 12
+        },
+        {
+          "name": "Chassé",
+          "reps": "20 m"
+        },
+        {
+          "name": "Pas de foot",
+          "reps": "40 s"
+        },
+        "Course"
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "HIIT 30/15",
+      "duration": 960,
+      "work": 30,
+      "rest": 15,
+      "equipment": "banc · tapis",
+      "weatherAlt": "Glace : Jumping Jacks → step jack ; Burpees → Demi-burpees.",
+      "exercises": [
+        "Jumping Jacks",
+        "Push-up sur banc",
+        "Mountain climbers",
+        "Burpees"
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Circuit banc + élastique",
+      "duration": 1080,
+      "rounds": 3,
+      "equipment": "banc · élastique",
+      "exercises": [
+        {
+          "name": "Bulgarian lunges",
+          "reps": "8d/8g"
+        },
+        {
+          "name": "Dips",
+          "reps": 10
+        },
+        {
+          "name": "Tirade large",
+          "reps": 15
+        },
+        {
+          "name": "lateral step-up",
+          "reps": "8/côté"
+        }
+      ]
+    },
+    {
+      "kind": "emom",
+      "name": "EMOM core",
+      "duration": 600,
+      "interval": 60,
+      "equipment": "tapis",
+      "notes": "40 s / 20 s. Alterner les deux exercices.",
+      "exercises": [
+        "Planche monte-descend",
+        "bicycle crunch"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements debout si froid, 20–30 s par position. Respirer lentement.",
+      "weatherAlt": "Froid : étirements debout uniquement, rester en mouvement léger.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "rotation de tronc",
+        "Montée pointe des pieds",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

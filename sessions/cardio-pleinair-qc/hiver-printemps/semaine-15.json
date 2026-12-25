@@ -1,0 +1,104 @@
+{
+  "name": "S15 — 19 avr. TRX et relais",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "equipment": "TRX · cônes",
+      "partner": "Relais court : tape-main, 15 m.",
+      "exercises": [
+        "Squat TRX",
+        {
+          "name": "Good morning",
+          "reps": 10
+        },
+        {
+          "name": "Chassé",
+          "reps": "20 m"
+        },
+        {
+          "name": "Jumping Jacks",
+          "reps": "30 s"
+        },
+        {
+          "name": "Course",
+          "reps": "relais 15 m"
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Stations TRX / course",
+      "duration": 1440,
+      "switch": 240,
+      "equipment": "TRX · arbre · cônes · tapis",
+      "partner": "Moitié au TRX, moitié en relais. On échange.",
+      "weatherAlt": "Pluie : relais en marche rapide, TRX sous un arbre stable.",
+      "stations": [
+        {
+          "name": "TRX",
+          "exercises": [
+            "Tirade large TRX",
+            "Chest press",
+            "Planche / roll-out (mains ou pieds dans TRX)"
+          ]
+        },
+        {
+          "name": "Course",
+          "exercises": [
+            {
+              "name": "Course",
+              "reps": "navette 20 m"
+            },
+            {
+              "name": "Burpees",
+              "reps": 4
+            },
+            {
+              "name": "Squats",
+              "reps": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Gainage et hanches",
+      "duration": 1080,
+      "rounds": 3,
+      "equipment": "tapis · élastique",
+      "exercises": [
+        {
+          "name": "Fire hydrant",
+          "reps": "10d/10g"
+        },
+        {
+          "name": "Pont unipodal",
+          "reps": "8d/8g"
+        },
+        {
+          "name": "Planche latérale",
+          "reps": "20 s/côté"
+        },
+        {
+          "name": "Pingouin",
+          "reps": 12
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "name": "S8 — 1er mars. Formule voyage, fin d’hiver",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "rounds": 2,
+      "equipment": "parcours",
+      "notes": "Mars : encore froid, sentiers parfois glacés le matin.",
+      "weatherAlt": "Glace : Course → marche rapide.",
+      "exercises": [
+        {
+          "name": "Rotations des articulations",
+          "reps": "1 min"
+        },
+        {
+          "name": "Squats",
+          "reps": "1 min"
+        },
+        {
+          "name": "Lunge rotation",
+          "reps": "1 min"
+        },
+        {
+          "name": "Walking Side Lunge",
+          "reps": "1 min"
+        },
+        "Course"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Formule voyage",
+      "duration": 1080,
+      "equipment": "tapis · élastique · parcours",
+      "notes": "Enchaîner 10-20-30-40-50. Petit tour de Course entre les paliers si besoin.",
+      "weatherAlt": "Neige : Course → marche rapide.",
+      "exercises": [
+        {
+          "name": "Burpees",
+          "reps": 10
+        },
+        {
+          "name": "Tirade large",
+          "reps": 20
+        },
+        {
+          "name": "Course",
+          "reps": "petit tour"
+        },
+        {
+          "name": "Jump Squat",
+          "reps": 30
+        },
+        {
+          "name": "bicycle crunch",
+          "reps": 40
+        },
+        {
+          "name": "Sumo squat",
+          "reps": 50
+        }
+      ]
+    },
+    {
+      "kind": "timed",
+      "name": "Haut du corps 30/20",
+      "duration": 900,
+      "work": 30,
+      "rest": 20,
+      "equipment": "élastique · banc",
+      "exercises": [
+        "Développé militaire",
+        "Dips",
+        "Pull-apart élastique",
+        "Biceps curls"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Core jusqu’à la fin",
+      "duration": 600,
+      "equipment": "tapis",
+      "weatherAlt": "Froid : Planche plus courte, rester gainé debout entre les séries (Pallof si élastique).",
+      "exercises": [
+        {
+          "name": "Planche",
+          "reps": "30 s"
+        },
+        {
+          "name": "Russian twist",
+          "reps": 20
+        },
+        {
+          "name": "Leg raise",
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements debout si froid, 20–30 s par position. Respirer lentement.",
+      "weatherAlt": "Froid : étirements debout uniquement, rester en mouvement léger.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "rotation de tronc",
+        "Montée pointe des pieds",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

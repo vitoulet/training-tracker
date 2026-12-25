@@ -1,0 +1,133 @@
+{
+  "name": "S11 — 22 mars. Colline de mars, volume",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 540,
+      "weatherAlt": "Sentier encore glacé : échauffement sur place.",
+      "exercises": [
+        {
+          "name": "Talons-Fesses",
+          "reps": "30 s"
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": "30 s"
+        },
+        {
+          "name": "Squats",
+          "reps": 12
+        },
+        {
+          "name": "Back lunges",
+          "reps": "8d/8g"
+        },
+        {
+          "name": "Jumping Jacks",
+          "reps": "30 s"
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "30 s"
+        }
+      ]
+    },
+    {
+      "kind": "buyIn",
+      "name": "Buy-in colline",
+      "steps": [
+        {
+          "kind": "run",
+          "name": "Parc → colline",
+          "label": "Jog jusqu’à la colline",
+          "duration": 120
+        },
+        {
+          "kind": "reps",
+          "name": "Montées",
+          "duration": 180,
+          "weatherAlt": "Boue : montée en marche, appuis stables.",
+          "exercises": [
+            {
+              "name": "sprint colline",
+              "reps": "4 montées"
+            }
+          ]
+        },
+        {
+          "kind": "run",
+          "name": "Retour parc",
+          "label": "Jog retour au parc",
+          "duration": 90
+        }
+      ]
+    },
+    {
+      "kind": "amrap",
+      "name": "AMRAP 20 min",
+      "duration": 1200,
+      "equipment": "élastique · tapis · banc",
+      "exercises": [
+        {
+          "name": "Goblet squat élastique",
+          "reps": 12
+        },
+        {
+          "name": "Push-ups",
+          "reps": 8
+        },
+        {
+          "name": "Step-up",
+          "reps": "8/jambe"
+        },
+        {
+          "name": "Sit-up",
+          "reps": 12
+        },
+        {
+          "name": "Tirade large",
+          "reps": 12
+        }
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "HIIT 30/20 cardio",
+      "duration": 780,
+      "work": 30,
+      "rest": 20,
+      "weatherAlt": "Glace : Skater sans saut.",
+      "exercises": [
+        "Skater",
+        "Boxer",
+        "Lunge alterné"
+      ]
+    },
+    {
+      "kind": "buyOut",
+      "name": "Buy-out",
+      "steps": [
+        {
+          "kind": "run",
+          "name": "Tour de parc",
+          "label": "1 tour de parc",
+          "duration": 180
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements debout si froid, 20–30 s par position. Respirer lentement.",
+      "weatherAlt": "Froid : étirements debout uniquement, rester en mouvement léger.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "rotation de tronc",
+        "Montée pointe des pieds",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

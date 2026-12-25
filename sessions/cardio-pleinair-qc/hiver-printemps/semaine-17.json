@@ -1,0 +1,117 @@
+{
+  "name": "S17 — 3 mai. Pic de volume, 3 blocs",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 540,
+      "equipment": "parcours",
+      "notes": "Mai : plus doux, orage = annulation.",
+      "exercises": [
+        {
+          "name": "Genoux Hauts",
+          "reps": "20 m"
+        },
+        {
+          "name": "Talons-Fesses",
+          "reps": "20 m"
+        },
+        {
+          "name": "Squats",
+          "reps": 15
+        },
+        {
+          "name": "Lunge rotation",
+          "reps": 10
+        },
+        "Course"
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Bloc A — jambes",
+      "duration": 840,
+      "rounds": 3,
+      "equipment": "banc",
+      "exercises": [
+        {
+          "name": "Jump Sumo",
+          "reps": 12
+        },
+        {
+          "name": "Bulgarian lunges",
+          "reps": "10d/10g"
+        },
+        {
+          "name": "Single leg deadlift",
+          "reps": "8d/8g"
+        },
+        {
+          "name": "Montée pointe des pieds",
+          "reps": 15
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Bloc B — haut",
+      "duration": 840,
+      "rounds": 3,
+      "equipment": "élastique · tapis · banc",
+      "exercises": [
+        {
+          "name": "Push-ups",
+          "reps": 10
+        },
+        {
+          "name": "Tirade large",
+          "reps": 15
+        },
+        {
+          "name": "Dips",
+          "reps": 10
+        },
+        {
+          "name": "Biceps curls",
+          "reps": 12
+        }
+      ]
+    },
+    {
+      "kind": "amrap",
+      "name": "Bloc C — cardio-core",
+      "duration": 840,
+      "equipment": "tapis · parcours",
+      "exercises": [
+        {
+          "name": "Burpees",
+          "reps": 8
+        },
+        {
+          "name": "Mountain climbers",
+          "reps": 20
+        },
+        {
+          "name": "Course",
+          "reps": "100 m"
+        },
+        {
+          "name": "Planche",
+          "reps": "30 s"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

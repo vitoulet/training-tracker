@@ -1,0 +1,92 @@
+{
+  "name": "S5 — 8 févr. Travail à deux, neige",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement en binôme",
+      "duration": 600,
+      "partner": "Face à face : tape-mains en fente, rotation en Chaise.",
+      "weatherAlt": "Neige : déplacements plus courts.",
+      "exercises": [
+        {
+          "name": "Lunge alterné",
+          "reps": "tape-mains en binôme"
+        },
+        {
+          "name": "Chaise",
+          "reps": "rotation du buste vers le partenaire"
+        },
+        "Talons-Fesses",
+        "Genoux Hauts",
+        "Chassé"
+      ]
+    },
+    {
+      "kind": "timed",
+      "name": "Équipe de 2 — force",
+      "duration": 1080,
+      "work": 30,
+      "rest": 20,
+      "equipment": "élastique · tapis",
+      "partner": "L’un travaille, l’autre récupère en Planche. On alterne.",
+      "exercises": [
+        "Goblet squat élastique",
+        "Push-ups",
+        "Tirade large",
+        "Planche"
+      ]
+    },
+    {
+      "kind": "max",
+      "name": "MAX Demi-burpees à 2",
+      "duration": 480,
+      "start": 1,
+      "step": 1,
+      "partner": "Pendant que l’un fait les Demi-burpees, l’autre tient la Chaise.",
+      "weatherAlt": "Glace : Demi-burpees déjà sans saut ; Chaise contre un arbre si pas de mur.",
+      "exercises": [
+        "Demi-burpees",
+        "Chaise"
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Circuit 200 m",
+      "duration": 900,
+      "rounds": 3,
+      "equipment": "parcours · élastique",
+      "weatherAlt": "Neige : marche rapide à la place de la Course.",
+      "exercises": [
+        {
+          "name": "Course",
+          "reps": "200 m"
+        },
+        {
+          "name": "Biceps curls",
+          "reps": 12
+        },
+        {
+          "name": "Back lunges",
+          "reps": "10d/10g"
+        },
+        {
+          "name": "Russian twist",
+          "reps": 16
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements debout si froid, 20–30 s par position. Respirer lentement.",
+      "weatherAlt": "Froid : étirements debout uniquement, rester en mouvement léger.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "rotation de tronc",
+        "Montée pointe des pieds",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

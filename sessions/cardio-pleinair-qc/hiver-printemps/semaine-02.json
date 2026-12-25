@@ -1,0 +1,102 @@
+{
+  "name": "S2 — 18 janv. EMOM force + cardio court",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "equipment": "élastique",
+      "notes": "Mobilité puis montée cardio. Garder les gants si besoin pour les élastiques.",
+      "weatherAlt": "Neige : Course → marche rapide.",
+      "exercises": [
+        {
+          "name": "Talon-pointe",
+          "reps": "30 s"
+        },
+        {
+          "name": "Flexions des jambes avec rotation du buste",
+          "reps": "5/côté"
+        },
+        {
+          "name": "Rotation de bras avec élastique (dislocations)",
+          "reps": 10
+        },
+        {
+          "name": "Walking Lunges",
+          "reps": 10
+        },
+        {
+          "name": "Talons-Fesses",
+          "reps": "30 s"
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": "30 s"
+        }
+      ]
+    },
+    {
+      "kind": "emom",
+      "name": "EMOM bas du corps",
+      "duration": 840,
+      "interval": 60,
+      "notes": "40 s d’effort / 20 s de pause. Minutes impaires : Sumo squat. Minutes paires : Single leg deadlift.",
+      "weatherAlt": "Glace : Single leg deadlift avec appui d’une main.",
+      "exercises": [
+        "Sumo squat",
+        "Single leg deadlift"
+      ]
+    },
+    {
+      "kind": "emom",
+      "name": "EMOM haut du corps",
+      "duration": 840,
+      "interval": 60,
+      "equipment": "élastique · banc",
+      "notes": "40 s / 20 s. Alterner tirade et poussée.",
+      "exercises": [
+        "Tir à l’arc (élastique)",
+        "Développé militaire",
+        "Dips"
+      ]
+    },
+    {
+      "kind": "amrap",
+      "name": "AMRAP 14 min cardio-core",
+      "duration": 840,
+      "equipment": "tapis",
+      "weatherAlt": "Sol gelé : Mountain climbers mains sur banc ; jumping jacks déjà faits en S1, ici Pas de football.",
+      "exercises": [
+        {
+          "name": "Pas de football",
+          "reps": "30 s"
+        },
+        {
+          "name": "Mountain climbers",
+          "reps": 20
+        },
+        {
+          "name": "Russian twist",
+          "reps": 16
+        },
+        {
+          "name": "Chaise",
+          "reps": "30 s"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements debout si froid, 20–30 s par position. Respirer lentement.",
+      "weatherAlt": "Froid : étirements debout uniquement, rester en mouvement léger.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "rotation de tronc",
+        "Montée pointe des pieds",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}
