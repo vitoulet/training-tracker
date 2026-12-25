@@ -1,0 +1,89 @@
+{
+  "name": "S13 — Défis (festif, autonome)",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "notes": "Boucle Talons-Fesses / Genoux Hauts / Squats. Jumping Jacks à commande. Séance autonome si une rencontre saute autour de Noël.",
+      "exercises": [
+        "Talons-Fesses",
+        "Genoux Hauts",
+        "Squats",
+        "Cercles de bras",
+        "Jumping Jacks",
+        "Lunge alterné",
+        "Chassé",
+        "air boxes"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Spécial haut",
+      "duration": 600,
+      "rounds": 3,
+      "equipment": "élastique · tapis",
+      "exercises": [
+        { "name": "Biceps curls", "reps": 10 },
+        { "name": "Biceps marteau", "reps": 10 },
+        { "name": "Élévation latérale", "reps": "10d/10g" },
+        { "name": "Diamond push-up", "reps": 10 }
+      ]
+    },
+    {
+      "kind": "max",
+      "name": "Défi burpees",
+      "duration": 600,
+      "start": 1,
+      "step": 1,
+      "equipment": "tapis · élastique",
+      "notes": "+1 Burpees par série.",
+      "weatherAlt": "Glace : Demi-burpees.",
+      "exercises": [
+        { "name": "Burpees", "reps": "+ 4 Genoux Hauts" },
+        { "name": "Lunge alterné", "reps": 10 },
+        { "name": "Pull-apart élastique", "reps": "12 overhead" }
+      ]
+    },
+    {
+      "kind": "max",
+      "name": "Défi popcorn",
+      "duration": 600,
+      "start": 1,
+      "step": 1,
+      "equipment": "élastique",
+      "notes": "+1 Popcorn par série.",
+      "weatherAlt": "Glace : Popcorn → Squats sans saut.",
+      "exercises": [
+        { "name": "Popcorn", "reps": "+ 4 Jumping Jacks" },
+        { "name": "Développé militaire", "reps": 10 },
+        { "name": "Jump Squat", "reps": 12 }
+      ]
+    },
+    {
+      "kind": "emom",
+      "name": "Spécial bas",
+      "duration": 780,
+      "notes": "Les 4 en ≤ 1 min, repos le reste de la minute, jusqu'à la fin. Reverse = Back lunges, ratio 2:1.",
+      "weatherAlt": "Glace : Jump Squat et Jumping lunges sans saut.",
+      "exercises": [
+        "Squats",
+        "Jump Squat",
+        "Back lunges",
+        "Jumping lunges"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements debout si froid.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "rotation de tronc",
+        "Montée pointe des pieds",
+        "Figure en 4 assis (étirement fessier)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "name": "S8 — Formule voyage + relais",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "rounds": 2,
+      "equipment": "parcours",
+      "notes": "2 séries, puis 1 petit tour de jog.",
+      "exercises": [
+        { "name": "Rotations des articulations", "reps": "1 min" },
+        { "name": "Montée pointe des pieds", "reps": "1 min" },
+        { "name": "Squats", "reps": "1 min" },
+        { "name": "Lunge rotation", "reps": "1 min" },
+        { "name": "Walking Side Lunge", "reps": "1 min cardio progressif" },
+        "Course"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Formule voyage",
+      "duration": 900,
+      "equipment": "tapis · élastique · parcours",
+      "notes": "Petit tour de Course ≈ 2 min entre les stations si besoin de souffler. 30d/30g Demi-pont unipodal. Back lunges 20d/20g, retour genou devant.",
+      "exercises": [
+        { "name": "Développé militaire", "reps": 10 },
+        { "name": "Sit-up", "reps": 20 },
+        { "name": "Course", "reps": "petit tour, 2 min" },
+        { "name": "Pont unipodal", "reps": "30d/30g monte-descend" },
+        { "name": "Back lunges", "reps": "20d/20g, retour genou devant" },
+        { "name": "Sumo squat", "reps": 50 }
+      ]
+    },
+    {
+      "kind": "timed",
+      "name": "Circuit course en équipe",
+      "duration": 540,
+      "work": 30,
+      "rest": 15,
+      "equipment": "élastique · cônes · parcours",
+      "partner": "Relais : passage par tape-main, 15 m entre les cônes.",
+      "exercises": [
+        "Tir à cheval",
+        "Petit bonhomme",
+        "Saut en longueur"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Core — jusqu'à la fin",
+      "duration": 1140,
+      "equipment": "tapis",
+      "exercises": [
+        { "name": "Chenille", "reps": "5d/5g + Push-ups, 1 jambe qui remonte" },
+        { "name": "Planche", "reps": "30 s" }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

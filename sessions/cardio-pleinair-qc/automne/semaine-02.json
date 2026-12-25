@@ -1,0 +1,82 @@
+{
+  "name": "S2 — « Voyage » à la colline",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "equipment": "colline · tapis",
+      "partner": "Sprint colline en alternance : tape-main au retour, le partenaire repart. L'autre attend en Planche.",
+      "weatherAlt": "Colline impraticable : sprint sur plat ou navette.",
+      "exercises": [
+        { "name": "Genoux Hauts", "reps": "20 m" },
+        { "name": "Talons-Fesses", "reps": "20 m" },
+        { "name": "Squats", "reps": "10 + bras au ciel" },
+        { "name": "Back lunges", "reps": "10d/10g + rotation" },
+        { "name": "Chassé", "reps": "20 m" },
+        { "name": "sprint colline", "reps": "4× chacun" }
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "Cardio-abdos",
+      "duration": 720,
+      "rounds": 3,
+      "work": 40,
+      "rest": 8,
+      "equipment": "tapis",
+      "notes": "Combo 40 s : 1 Montagne / montagne-cobra + 4 Mountain climbers croisés. Sit-up avec rotation, ou Russian twist.",
+      "exercises": [
+        "Montagne / montagne-cobra",
+        "Jumping Jacks",
+        "Sit-up",
+        "Genoux Hauts",
+        "planche tape épaule"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Formule voyage",
+      "duration": 780,
+      "equipment": "élastique · arbre · colline · tapis",
+      "notes": "Enchaîner 10-20-30-40-50. Montée colline = 1 montée. Levers de jambes : 25d/25g.",
+      "weatherAlt": "Colline impraticable : Course sur plat à la place de la montée.",
+      "exercises": [
+        { "name": "Burpees", "reps": 10 },
+        { "name": "Tirade large", "reps": 20 },
+        { "name": "sprint colline", "reps": 1 },
+        { "name": "Jump Squat", "reps": 30 },
+        { "name": "bicycle crunch", "reps": 40 },
+        { "name": "Levers de jambes latéraux", "reps": "25d/25g" }
+      ]
+    },
+    {
+      "kind": "timed",
+      "name": "Équipe de 2",
+      "duration": 1080,
+      "work": 30,
+      "rest": 20,
+      "equipment": "élastique · colline · tapis",
+      "partner": "Travail à deux jusqu'à la fin du bloc.",
+      "notes": "Tir à cheval vers le haut de la colline. Fentes + Développé militaire : pied avant sur l'élastique.",
+      "exercises": [
+        "Tir à cheval",
+        "Lunge alterné",
+        "Développé militaire",
+        "Planche"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix, 20–30 s par position.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

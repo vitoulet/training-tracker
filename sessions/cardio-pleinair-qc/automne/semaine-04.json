@@ -1,0 +1,91 @@
+{
+  "name": "S4 — EMOM & AMRAP à deux",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "notes": "Boucle ×3 : 30 Talons-Fesses / 20 Genoux Hauts / 10 Squats. Puis 1 min Cercles de bras. Jumping Jacks à commande : 1 = Lunge alterné, 2 = 2 Chassé d + 2 g, 3 = 10 air boxes.",
+      "exercises": [
+        { "name": "Talons-Fesses", "reps": 30 },
+        { "name": "Genoux Hauts", "reps": 20 },
+        { "name": "Squats", "reps": 10 },
+        { "name": "Cercles de bras", "reps": "1 min" },
+        "Ouverture des hanches accroupie (coude entre les genoux)",
+        "Jumping Jacks",
+        "Lunge alterné",
+        "Chassé",
+        "air boxes"
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "Bloc A — équipe de 2",
+      "duration": 600,
+      "rounds": 3,
+      "work": 30,
+      "rest": 30,
+      "partner": "L'un travaille, l'autre récupère en Planche.",
+      "exercises": [
+        "Genoux Hauts",
+        "Burpees",
+        "Jumping Jacks"
+      ]
+    },
+    {
+      "kind": "emom",
+      "name": "EMOM A",
+      "duration": 480,
+      "interval": 60,
+      "equipment": "tapis · élastique",
+      "notes": "45 s d'effort / 15 s de pause. 4 séries. Combo Triceps push-up + Pike (dolphin), puis combo Tirade large + Jump Squat.",
+      "weatherAlt": "Glace : Jump Squat sans saut.",
+      "exercises": [
+        "Triceps push-up",
+        "Pike (dolphin)",
+        "Tirade large",
+        "Jump Squat"
+      ]
+    },
+    {
+      "kind": "emom",
+      "name": "EMOM B",
+      "duration": 480,
+      "interval": 60,
+      "equipment": "élastique · tapis",
+      "notes": "45 s / 15 s. Biceps curls (pied avant) + 3 Lunges rebond. Séries 1-2 : Superman bras en W. Séries 3-4 : Superman (battements de jambes).",
+      "weatherAlt": "Glace : Lunges rebond sans saut.",
+      "exercises": [
+        "Biceps curls",
+        "Lunges rebond",
+        "Superman bras en W",
+        "Superman"
+      ]
+    },
+    {
+      "kind": "amrap",
+      "name": "AMRAP 17 min",
+      "duration": 1020,
+      "equipment": "tapis · élastique",
+      "exercises": [
+        { "name": "Squat overhead", "reps": 12 },
+        { "name": "Back lunges", "reps": 12 },
+        { "name": "Pont unipodal", "reps": "12d/12g" },
+        { "name": "Planche rotation thoracique", "reps": 12 },
+        { "name": "Mountain climbers", "reps": "48 croisés" }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix. Vérifier Action de grâce si la séance tombe le lundi 12 oct.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

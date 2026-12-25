@@ -1,0 +1,77 @@
+{
+  "name": "S10 — Circuit à deux (élastique)",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 540,
+      "rounds": 2,
+      "equipment": "tapis",
+      "notes": "Peut coïncider avec la 1re neige.",
+      "weatherAlt": "Sol mouillé ou gelé : garder le tapis, versions sans saut.",
+      "exercises": [
+        { "name": "Jump Squat", "reps": "10 → Planche" },
+        { "name": "Push-ups", "reps": 5 },
+        { "name": "Lunge rotation", "reps": "10 fentes basses" },
+        { "name": "Montagne / montagne-cobra", "reps": 5 },
+        { "name": "Genoux Hauts", "reps": "1 min progressif" },
+        { "name": "Talons-Fesses", "reps": "1 min progressif" }
+      ]
+    },
+    {
+      "kind": "tabata",
+      "name": "Tabata abdos",
+      "rounds": 10,
+      "notes": "Sur tapis. Court si le sol est froid.",
+      "weatherAlt": "Froid : raccourcir, rester sur le tapis.",
+      "exercises": ["Planche monte-descend", "bicycle crunch"]
+    },
+    {
+      "kind": "reps",
+      "name": "Circuit à deux",
+      "duration": 1740,
+      "equipment": "tapis · élastique · parcours",
+      "partner": "Face à face. Entre chaque station : max Burpees. Si terminé avant le partenaire : Course.",
+      "notes": "A Squats / B Planche en déplacement latéral. Puis kickback, Planche-tirade / Chaise, Back lunges.",
+      "weatherAlt": "Sol froid : limiter le temps au sol, versions debout.",
+      "exercises": [
+        { "name": "Squats", "reps": 20 },
+        "Planche en déplacement latéral (élastique taille)",
+        { "name": "kickback", "reps": 20 },
+        { "name": "Planche-tirade", "reps": 20 },
+        "Chaise",
+        { "name": "Back lunges", "reps": 20 },
+        "Burpees",
+        "Course"
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "Défi intensité",
+      "duration": 600,
+      "rounds": 4,
+      "work": 30,
+      "rest": 30,
+      "weatherAlt": "Glace : Jumping lunges sans saut.",
+      "exercises": [
+        "Squat touch",
+        "Demi-burpees",
+        "Jumping lunges",
+        "Mountain climbers"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements debout si froid.",
+      "weatherAlt": "Froid : étirements debout uniquement.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "rotation de tronc",
+        "Montée pointe des pieds",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

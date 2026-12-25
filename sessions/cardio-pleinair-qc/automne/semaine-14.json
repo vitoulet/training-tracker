@@ -1,0 +1,75 @@
+{
+  "name": "S14 — Corps complet « bilan » (vs S5)",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "equipment": "tapis",
+      "notes": "Même structure que la S5, volumes progressés.",
+      "exercises": [
+        "Squats",
+        "Planche",
+        "Demi-burpees",
+        "Genoux Hauts",
+        "Talons-Fesses",
+        "Chenille"
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Brûle au complet",
+      "duration": 960,
+      "rounds": 4,
+      "equipment": "tapis · parcours",
+      "exercises": [
+        { "name": "Course", "reps": "1 petit tour" },
+        { "name": "Popcorn", "reps": 15 },
+        { "name": "Squats", "reps": 25 },
+        { "name": "Planche", "reps": "40 s" },
+        { "name": "Lunge alterné", "reps": 25 }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Haut à 2",
+      "duration": 780,
+      "rounds": 3,
+      "equipment": "banc · élastique · tapis",
+      "partner": "Travail à deux, même rythme.",
+      "exercises": [
+        { "name": "Dips", "reps": 20 },
+        { "name": "Push-up sur banc/table", "reps": 20 },
+        { "name": "Tirade large", "reps": 20 },
+        { "name": "Pec fly", "reps": 20 },
+        { "name": "Planche monte-descend", "reps": 15 }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Tronc tonic",
+      "duration": 840,
+      "rounds": 2,
+      "equipment": "tapis",
+      "exercises": [
+        { "name": "Crunch", "reps": 25 },
+        { "name": "Mountain climbers", "reps": 50 },
+        { "name": "Planche latérale", "reps": "40 s/côté" },
+        { "name": "Russian twist", "reps": 40 },
+        { "name": "Superman lift", "reps": 25 }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix. Reconnaître les progrès depuis la S5.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

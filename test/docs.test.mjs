@@ -40,13 +40,23 @@ test('format page sections flatten with repeat', () => {
   assert.equal(r.session.blocks[2].section.sectionPass, 2);
 });
 
-// app/examples, plus the training sessions kept at the repo root (if present).
-for (const dir of ['../examples/', '../../sessions/']) {
+function jsonFiles(url, prefix = '') {
+  if (!existsSync(url)) return [];
+  const out = [];
+  for (const f of readdirSync(url, { withFileTypes: true })) {
+    const child = new URL(f.name + (f.isDirectory() ? '/' : ''), url);
+    if (f.isDirectory()) out.push(...jsonFiles(child, prefix + f.name + '/'));
+    else if (f.name.endsWith('.json')) out.push({ url: child, label: prefix + f.name });
+  }
+  return out;
+}
+
+// app/examples, plus the training sessions kept under sessions/.
+for (const dir of ['../examples/', '../sessions/']) {
   const url = new URL(dir, import.meta.url);
-  if (!existsSync(url)) continue;
-  for (const f of readdirSync(url).filter((f) => f.endsWith('.json'))) {
-    test(dir.replace(/^(\.\.\/)+/, '') + f + ' loads', () => {
-      const r = parseSession(readFileSync(new URL(f, url), 'utf8'));
+  for (const f of jsonFiles(url)) {
+    test(dir.replace(/^(\.\.\/)+/, '') + f.label + ' loads', () => {
+      const r = parseSession(readFileSync(f.url, 'utf8'));
       assert.equal(r.ok, true, r.error);
     });
   }

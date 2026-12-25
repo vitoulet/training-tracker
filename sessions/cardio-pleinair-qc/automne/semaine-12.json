@@ -1,0 +1,75 @@
+{
+  "name": "S12 — TRX partagé + poids du corps",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "equipment": "TRX · arbre",
+      "notes": "Face / dos au TRX. Fente latérale d'abord en étirement puis cardio. 2× 30 s Talons-Fesses / Genoux Hauts.",
+      "exercises": [
+        "Side to side lunge (TRX)",
+        { "name": "Good morning", "reps": 10 },
+        { "name": "Runners touch", "reps": "10d/10g" },
+        { "name": "Jumping Jacks", "reps": "30 s" },
+        { "name": "Talons-Fesses", "reps": "30 s" },
+        { "name": "Genoux Hauts", "reps": "30 s" }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Stations TRX / sol",
+      "duration": 1440,
+      "switch": 180,
+      "work": 45,
+      "rest": 15,
+      "equipment": "TRX · arbre · tapis · élastique · banc",
+      "partner": "Moitié du groupe au TRX, on échange. Les autres restent debout / au banc pour ne pas refroidir.",
+      "notes": "Rotation ×4. 45 s par station.",
+      "weatherAlt": "Froid : Push-ups mains sur banc.",
+      "stations": [
+        {
+          "name": "TRX",
+          "exercises": [
+            "Tirade large TRX",
+            "Chest press",
+            "Squat TRX"
+          ]
+        },
+        {
+          "name": "Sol / debout",
+          "exercises": [
+            "Goblet squat élastique",
+            "Push-ups",
+            "kickback"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "amrap",
+      "name": "AMRAP 19 min debout",
+      "duration": 1140,
+      "equipment": "élastique",
+      "weatherAlt": "Glace : Jump Squat → Squats sur la pointe des pieds.",
+      "exercises": [
+        { "name": "Développé militaire", "reps": 10 },
+        { "name": "Jump Squat", "reps": 15 },
+        { "name": "Tirade large", "reps": 20 },
+        { "name": "Genoux Hauts", "reps": 25 }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements debout. Période des Fêtes : séance potentiellement annulée.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "rotation de tronc",
+        "Montée pointe des pieds",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

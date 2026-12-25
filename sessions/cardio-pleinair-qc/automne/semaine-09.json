@@ -1,0 +1,74 @@
+{
+  "name": "S9 — EMOM force + AMRAP course",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "equipment": "tapis · élastique · parcours",
+      "notes": "Terminer par 1 tour de jog mollo.",
+      "exercises": [
+        { "name": "Chenille", "reps": 10 },
+        { "name": "Scorpion", "reps": 10 },
+        { "name": "Lunge rotation", "reps": "5d/5g" },
+        { "name": "Back Lunge + Front kick", "reps": "5d/5g" },
+        { "name": "air développé militaire", "reps": 10 },
+        { "name": "Développé militaire", "reps": 10 },
+        "Course"
+      ]
+    },
+    {
+      "kind": "emom",
+      "name": "EMOM force",
+      "duration": 720,
+      "interval": 60,
+      "equipment": "élastique · arbre · tapis",
+      "notes": "3 séries. Minutes : 45 s Squat overhead · 40 s Burpees sans Push-ups · 45 s Lunge alterné · 40 s Chaise bras en T.",
+      "exercises": [
+        { "name": "Squat overhead", "work": 45, "rest": 15 },
+        { "name": "Burpees", "work": 40, "rest": 20 },
+        { "name": "Lunge alterné", "work": 45, "rest": 15 },
+        { "name": "Chaise", "work": 40, "rest": 20 }
+      ]
+    },
+    {
+      "kind": "amrap",
+      "name": "AMRAP 16 min",
+      "duration": 960,
+      "equipment": "élastique · arbre · tapis · parcours",
+      "exercises": [
+        { "name": "Boxer", "reps": "60, dos à l'arbre" },
+        { "name": "Course", "reps": "1 petit tour" },
+        { "name": "Spider push-up", "reps": 16 },
+        { "name": "Course", "reps": "grand tour" }
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "HIIT core",
+      "duration": 900,
+      "rounds": 3,
+      "rest": 0,
+      "equipment": "tapis",
+      "notes": "30 s de repos entre les séries.",
+      "exercises": [
+        { "name": "Crunch", "work": 30 },
+        { "name": "v-seat", "work": 15 },
+        { "name": "Leg raise", "work": 30 },
+        { "name": "banane", "work": 15, "rest": 30 }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

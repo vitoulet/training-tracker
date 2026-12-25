@@ -1,0 +1,69 @@
+{
+  "name": "S7 — HIIT / intervalles (pic cardio)",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 600,
+      "equipment": "élastique · tapis",
+      "notes": "Le frais rend l'intensité confortable — on tape fort.",
+      "exercises": [
+        { "name": "Genoux Hauts", "reps": "20 m" },
+        { "name": "Talons-Fesses", "reps": "20 m" },
+        { "name": "Walking Lunges", "reps": "10 + rotation" },
+        { "name": "Montagne / montagne-cobra", "reps": 10 },
+        { "name": "Pas de foot", "reps": "1 min" },
+        { "name": "Tirade large", "reps": "20 en étoiles" }
+      ]
+    },
+    {
+      "kind": "tabata",
+      "name": "TABATA 1",
+      "exercises": ["Jump Squat", "Squat jack"]
+    },
+    {
+      "kind": "hiit",
+      "name": "HIIT 30/15",
+      "duration": 960,
+      "work": 30,
+      "rest": 15,
+      "notes": "3 séries de 4 exercices. 30 s de repos entre les séries.",
+      "weatherAlt": "Glace : Saut de haies et skater jump sans impact ; Demi-burpees déjà sans saut.",
+      "exercises": [
+        "Saut de haies",
+        "Mountain climbers",
+        "skater jump",
+        "Demi-burpees"
+      ]
+    },
+    {
+      "kind": "amrap",
+      "name": "AMRAP 18 min",
+      "duration": 1080,
+      "equipment": "tapis · élastique",
+      "exercises": [
+        { "name": "Push-ups", "reps": 10 },
+        { "name": "Tirade large", "reps": 15 },
+        { "name": "Jump Sumo", "reps": 20 },
+        { "name": "Mountain climbers", "reps": 25 }
+      ]
+    },
+    {
+      "kind": "tabata",
+      "name": "TABATA 2",
+      "exercises": ["Genoux Hauts", "touche épaule"]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "notes": "Étirements au choix.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}
