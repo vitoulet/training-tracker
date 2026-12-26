@@ -1,0 +1,69 @@
+{
+  "name": "S14 — Force, squat",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Mobilité hanche (toe touch to squat)",
+          "reps": 8
+        },
+        {
+          "name": "Flexions des jambes avec rotation du buste",
+          "reps": "5/côté"
+        },
+        {
+          "name": "Goblet squat haltère",
+          "reps": 8
+        },
+        {
+          "name": "Pull-apart élastique",
+          "reps": 12
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Force squat haltères",
+      "duration": 1200,
+      "rounds": 5,
+      "equipment": "haltères",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 5×6. Repos 90 s. Charge plus lourde, amplitude complète.",
+      "exercises": [
+        {
+          "name": "Squat haltères",
+          "reps": 6
+        },
+        {
+          "name": "Fentes haltères",
+          "reps": "6d/6g"
+        },
+        {
+          "name": "Goblet squat haltère",
+          "reps": 8
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Happy baby (bébé heureux)",
+        "Rotation du buste / rotation de tronc (± élastique overhead)",
+        "Étirement des pectoraux (position fly)",
+        "Position de l'enfant"
+      ]
+    }
+  ]
+}

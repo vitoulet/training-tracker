@@ -1,0 +1,99 @@
+{
+  "name": "S36 — Hypertrophie, complexes volume",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Mobilité épaule",
+          "reps": "8/côté"
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "8 avant / 8 arrière"
+        },
+        {
+          "name": "Fentes haltères",
+          "reps": "6d/6g"
+        },
+        {
+          "name": "Halo haltère",
+          "reps": "5/sens"
+        },
+        {
+          "name": "Squats",
+          "reps": 12
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Complexe volume A",
+      "duration": 600,
+      "equipment": "haltères",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 5 complexes, haltères en main tout le long. Repos 60 s.",
+      "exercises": [
+        {
+          "name": "Soulevé de terre haltères",
+          "reps": 8
+        },
+        {
+          "name": "Rowing buste penché haltères",
+          "reps": 8
+        },
+        {
+          "name": "Clean haltères",
+          "reps": 6
+        },
+        {
+          "name": "Thruster haltères",
+          "reps": 8
+        }
+      ],
+      "rounds": 5
+    },
+    {
+      "kind": "reps",
+      "name": "Complexe volume B",
+      "duration": 600,
+      "equipment": "haltères · tapis",
+      "notes": "4 tours, isolation après le complexe.",
+      "exercises": [
+        {
+          "name": "Fentes haltères",
+          "reps": "10d/10g"
+        },
+        {
+          "name": "Fly haltères",
+          "reps": 12
+        },
+        {
+          "name": "Hammer curls haltères",
+          "reps": 12
+        },
+        {
+          "name": "Halo haltère",
+          "reps": "6/sens"
+        }
+      ],
+      "rounds": 4
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Position de l'enfant",
+        "Étirement des pectoraux (position fly)",
+        "Rotation du buste / rotation de tronc (± élastique overhead)",
+        "Figure en 4 assis (étirement fessier)"
+      ]
+    }
+  ]
+}

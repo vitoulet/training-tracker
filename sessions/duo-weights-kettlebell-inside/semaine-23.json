@@ -1,0 +1,96 @@
+{
+  "name": "S23 — Force, clean and press kettlebell",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Rotation de chevilles",
+          "reps": "8/sens"
+        },
+        {
+          "name": "Ouverture des hanches accroupie",
+          "reps": "20 s"
+        },
+        {
+          "name": "Demi-pont",
+          "reps": 10
+        },
+        {
+          "name": "Rotation de bras avec élastique (dislocations)",
+          "reps": 8
+        },
+        {
+          "name": "Talons-Fesses",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Clean & press / haltères",
+      "duration": 1200,
+      "switch": 600,
+      "equipment": "kettlebell partagée · haltères",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Clean puis développé, 5/côté. Réception douce au rack.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Clean kettlebell",
+              "reps": "5d/5g"
+            },
+            {
+              "name": "Développé kettlebell",
+              "reps": "5d/5g"
+            },
+            {
+              "name": "Fente goblet kettlebell",
+              "reps": "6d/6g"
+            }
+          ]
+        },
+        {
+          "name": "Haltères",
+          "exercises": [
+            {
+              "name": "Clean haltères",
+              "reps": 5
+            },
+            {
+              "name": "Développé militaire haltères",
+              "reps": 6
+            },
+            {
+              "name": "Back lunges haltères",
+              "reps": "6d/6g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Figure en 4 assis (étirement fessier)",
+        "Cobra",
+        "Happy baby (bébé heureux)",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

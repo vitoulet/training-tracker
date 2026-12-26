@@ -1,0 +1,103 @@
+{
+  "name": "S22 — Force, complexes haltères",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Mobilité hanche (toe touch to squat)",
+          "reps": 8
+        },
+        {
+          "name": "Flexions des jambes avec rotation du buste",
+          "reps": "5/côté"
+        },
+        {
+          "name": "Goblet squat haltère",
+          "reps": 8
+        },
+        {
+          "name": "Pull-apart élastique",
+          "reps": 12
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Complexe haltères A",
+      "duration": 600,
+      "equipment": "haltères",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Complexe : enchaîner sans poser les haltères. 4 complexes, repos 90 s.",
+      "exercises": [
+        {
+          "name": "Soulevé de terre haltères",
+          "reps": 6
+        },
+        {
+          "name": "Rowing buste penché haltères",
+          "reps": 6
+        },
+        {
+          "name": "Clean haltères",
+          "reps": 4
+        },
+        {
+          "name": "Développé militaire haltères",
+          "reps": 6
+        },
+        {
+          "name": "Squat haltères",
+          "reps": 6
+        }
+      ],
+      "rounds": 4
+    },
+    {
+      "kind": "reps",
+      "name": "Complexe haltères B",
+      "duration": 600,
+      "equipment": "haltères · tapis",
+      "notes": "Deuxième complexe, charges un peu plus légères. 3 tours.",
+      "exercises": [
+        {
+          "name": "Goblet squat haltère",
+          "reps": 8
+        },
+        {
+          "name": "Fentes haltères",
+          "reps": "6d/6g"
+        },
+        {
+          "name": "Renegade row",
+          "reps": "6d/6g"
+        },
+        {
+          "name": "Push press haltères",
+          "reps": 6
+        }
+      ],
+      "rounds": 3
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Happy baby (bébé heureux)",
+        "Rotation du buste / rotation de tronc (± élastique overhead)",
+        "Étirement des pectoraux (position fly)",
+        "Position de l'enfant"
+      ]
+    }
+  ]
+}

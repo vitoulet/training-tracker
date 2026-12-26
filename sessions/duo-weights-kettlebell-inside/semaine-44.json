@@ -1,0 +1,98 @@
+{
+  "name": "S44 — Intensification, upper density",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Mobilité épaule",
+          "reps": "8/côté"
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "8 avant / 8 arrière"
+        },
+        {
+          "name": "Fentes haltères",
+          "reps": "6d/6g"
+        },
+        {
+          "name": "Halo haltère",
+          "reps": "5/sens"
+        },
+        {
+          "name": "Squats",
+          "reps": 12
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Haut densité",
+      "duration": 600,
+      "rounds": 4,
+      "equipment": "haltères · tapis",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 4 tours, peu de repos entre les exercices.",
+      "exercises": [
+        {
+          "name": "Développé haltères au sol",
+          "reps": 8
+        },
+        {
+          "name": "Renegade row",
+          "reps": "8d/8g"
+        },
+        {
+          "name": "Push press haltères",
+          "reps": 8
+        },
+        {
+          "name": "Reverse fly haltères",
+          "reps": 12
+        }
+      ]
+    },
+    {
+      "kind": "amrap",
+      "name": "AMRAP bras + gainage",
+      "duration": 600,
+      "equipment": "haltères · tapis",
+      "notes": "AMRAP 10 min : noter les tours.",
+      "exercises": [
+        {
+          "name": "Biceps curls haltères",
+          "reps": 10
+        },
+        {
+          "name": "Extension triceps haltère",
+          "reps": 10
+        },
+        {
+          "name": "Élévation latérale haltères",
+          "reps": 12
+        },
+        {
+          "name": "Planche",
+          "reps": "30 s"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Position de l'enfant",
+        "Étirement des pectoraux (position fly)",
+        "Rotation du buste / rotation de tronc (± élastique overhead)",
+        "Figure en 4 assis (étirement fessier)"
+      ]
+    }
+  ]
+}

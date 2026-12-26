@@ -1,0 +1,77 @@
+{
+  "name": "S27 — Hypertrophie, bas du corps",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Rotation de chevilles",
+          "reps": "8/sens"
+        },
+        {
+          "name": "Ouverture des hanches accroupie",
+          "reps": "20 s"
+        },
+        {
+          "name": "Demi-pont",
+          "reps": 10
+        },
+        {
+          "name": "Rotation de bras avec élastique (dislocations)",
+          "reps": 8
+        },
+        {
+          "name": "Talons-Fesses",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Volume jambes",
+      "duration": 1200,
+      "rounds": 4,
+      "equipment": "haltères · tapis",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 4×12. Repos 45–60 s. Chercher la brûlure musculaire, pas l'échec technique.",
+      "exercises": [
+        {
+          "name": "Squat haltères",
+          "reps": 12
+        },
+        {
+          "name": "Walking lunges haltères",
+          "reps": "10d/10g"
+        },
+        {
+          "name": "Soulevé de terre roumain haltères",
+          "reps": 12
+        },
+        {
+          "name": "Sumo squat haltère",
+          "reps": 12
+        },
+        {
+          "name": "Montée pointe des pieds haltères",
+          "reps": 15
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Figure en 4 assis (étirement fessier)",
+        "Cobra",
+        "Happy baby (bébé heureux)",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

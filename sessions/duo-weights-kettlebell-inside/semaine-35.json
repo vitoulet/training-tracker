@@ -1,0 +1,77 @@
+{
+  "name": "S35 — Hypertrophie, unilatéral volume",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Rotation de chevilles",
+          "reps": "8/sens"
+        },
+        {
+          "name": "Ouverture des hanches accroupie",
+          "reps": "20 s"
+        },
+        {
+          "name": "Demi-pont",
+          "reps": 10
+        },
+        {
+          "name": "Rotation de bras avec élastique (dislocations)",
+          "reps": 8
+        },
+        {
+          "name": "Talons-Fesses",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Unilatéral 10–12",
+      "duration": 1200,
+      "rounds": 4,
+      "equipment": "haltères",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 4 tours. Finir un côté avant l'autre.",
+      "exercises": [
+        {
+          "name": "Walking lunges haltères",
+          "reps": "12 pas/jambe"
+        },
+        {
+          "name": "Single leg deadlift haltère",
+          "reps": "10d/10g"
+        },
+        {
+          "name": "Rowing haltère",
+          "reps": "12d/12g"
+        },
+        {
+          "name": "Kickback triceps haltère",
+          "reps": "12d/12g"
+        },
+        {
+          "name": "Suitcase carry haltère",
+          "reps": "30 s/côté"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Figure en 4 assis (étirement fessier)",
+        "Cobra",
+        "Happy baby (bébé heureux)",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

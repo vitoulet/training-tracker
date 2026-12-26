@@ -1,0 +1,99 @@
+{
+  "name": "S05 — Adaptation, core et portés",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Rotations des articulations",
+          "reps": "1 min"
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "10 avant / 10 arrière"
+        },
+        {
+          "name": "Squats",
+          "reps": 10
+        },
+        {
+          "name": "Good morning",
+          "reps": 8
+        },
+        {
+          "name": "Halo haltère",
+          "reps": "6/sens"
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Bloc A — Portés et gainage",
+      "duration": 600,
+      "rounds": 3,
+      "equipment": "haltères · tapis",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Posture haute sur les portés.",
+      "exercises": [
+        {
+          "name": "Farmer carry haltères",
+          "reps": "40 s"
+        },
+        {
+          "name": "Suitcase carry haltère",
+          "reps": "20 s/côté"
+        },
+        {
+          "name": "Planche",
+          "reps": "30 s"
+        },
+        {
+          "name": "Crunch",
+          "reps": "8/côté"
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Bloc B — Jambes et tirage",
+      "duration": 600,
+      "rounds": 3,
+      "equipment": "haltères · élastique",
+      "notes": "Enchaîner sans précipitation.",
+      "exercises": [
+        {
+          "name": "Fente goblet haltère",
+          "reps": "8d/8g"
+        },
+        {
+          "name": "Rowing haltère",
+          "reps": "10d/10g"
+        },
+        {
+          "name": "Demi-pont haltère",
+          "reps": 12
+        },
+        {
+          "name": "Pull-apart élastique",
+          "reps": 15
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

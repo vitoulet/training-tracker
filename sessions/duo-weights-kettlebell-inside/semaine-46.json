@@ -1,0 +1,96 @@
+{
+  "name": "S46 — Intensification, swing et haltères",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Mobilité hanche (toe touch to squat)",
+          "reps": 8
+        },
+        {
+          "name": "Flexions des jambes avec rotation du buste",
+          "reps": "5/côté"
+        },
+        {
+          "name": "Goblet squat haltère",
+          "reps": 8
+        },
+        {
+          "name": "Pull-apart élastique",
+          "reps": 12
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Swing / force haltères",
+      "duration": 1200,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 4 rotations. Swing 20 reps puissantes, puis halo pour récupérer l'épaule.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Swing kettlebell",
+              "reps": 20
+            },
+            {
+              "name": "Swing un bras kettlebell",
+              "reps": "8d/8g"
+            },
+            {
+              "name": "Halo kettlebell",
+              "reps": "5/sens"
+            }
+          ]
+        },
+        {
+          "name": "Haltères",
+          "exercises": [
+            {
+              "name": "Soulevé de terre haltères",
+              "reps": 8
+            },
+            {
+              "name": "Rowing buste penché haltères",
+              "reps": 8
+            },
+            {
+              "name": "Farmer carry haltères",
+              "reps": "40 s"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Happy baby (bébé heureux)",
+        "Rotation du buste / rotation de tronc (± élastique overhead)",
+        "Étirement des pectoraux (position fly)",
+        "Position de l'enfant"
+      ]
+    }
+  ]
+}

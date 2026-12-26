@@ -1,0 +1,81 @@
+{
+  "name": "S51 — Volume contrôlé post-test",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Rotation de chevilles",
+          "reps": "8/sens"
+        },
+        {
+          "name": "Ouverture des hanches accroupie",
+          "reps": "20 s"
+        },
+        {
+          "name": "Demi-pont",
+          "reps": 10
+        },
+        {
+          "name": "Rotation de bras avec élastique (dislocations)",
+          "reps": 8
+        },
+        {
+          "name": "Talons-Fesses",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Volume contrôlé",
+      "duration": 1200,
+      "rounds": 3,
+      "equipment": "haltères · tapis · élastique",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Après le test : 3×10, charges moyennes, aucune série à l'échec.",
+      "exercises": [
+        {
+          "name": "Goblet squat haltère",
+          "reps": 10
+        },
+        {
+          "name": "Développé haltères au sol",
+          "reps": 10
+        },
+        {
+          "name": "Rowing haltère",
+          "reps": "10d/10g"
+        },
+        {
+          "name": "Soulevé de terre roumain haltères",
+          "reps": 10
+        },
+        {
+          "name": "Pull-apart élastique",
+          "reps": 12
+        },
+        {
+          "name": "Demi-pont haltère",
+          "reps": 12
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Figure en 4 assis (étirement fessier)",
+        "Cobra",
+        "Happy baby (bébé heureux)",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "name": "S06 — Adaptation, haltères et élastique",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Mobilité hanche (toe touch to squat)",
+          "reps": 8
+        },
+        {
+          "name": "Flexions des jambes avec rotation du buste",
+          "reps": "5/côté"
+        },
+        {
+          "name": "Goblet squat haltère",
+          "reps": 8
+        },
+        {
+          "name": "Pull-apart élastique",
+          "reps": 12
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Force haltères",
+      "duration": 600,
+      "rounds": 3,
+      "equipment": "haltères",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Premier bloc haltères, deuxième bloc élastique.",
+      "exercises": [
+        {
+          "name": "Goblet squat haltère",
+          "reps": 12
+        },
+        {
+          "name": "Développé haltères au sol",
+          "reps": 10
+        },
+        {
+          "name": "Soulevé de terre roumain haltères",
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Résistance élastique",
+      "duration": 600,
+      "rounds": 3,
+      "equipment": "élastique · tapis",
+      "notes": "Tension continue, retour contrôlé.",
+      "exercises": [
+        {
+          "name": "Goblet squat élastique",
+          "reps": 12
+        },
+        {
+          "name": "Tirade large",
+          "reps": 12
+        },
+        {
+          "name": "Biceps curls",
+          "reps": 12
+        },
+        {
+          "name": "Pull-apart élastique",
+          "reps": 12
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Happy baby (bébé heureux)",
+        "Rotation du buste / rotation de tronc (± élastique overhead)",
+        "Étirement des pectoraux (position fly)",
+        "Position de l'enfant"
+      ]
+    }
+  ]
+}

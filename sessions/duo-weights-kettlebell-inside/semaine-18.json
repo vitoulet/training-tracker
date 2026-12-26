@@ -1,0 +1,91 @@
+{
+  "name": "S18 — Force, full body",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Mobilité hanche (toe touch to squat)",
+          "reps": 8
+        },
+        {
+          "name": "Flexions des jambes avec rotation du buste",
+          "reps": "5/côté"
+        },
+        {
+          "name": "Goblet squat haltère",
+          "reps": 8
+        },
+        {
+          "name": "Pull-apart élastique",
+          "reps": 12
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Full body force",
+      "duration": 600,
+      "rounds": 4,
+      "equipment": "haltères",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 4×5 sur les mouvements principaux.",
+      "exercises": [
+        {
+          "name": "Squat haltères",
+          "reps": 5
+        },
+        {
+          "name": "Développé haltères au sol",
+          "reps": 5
+        },
+        {
+          "name": "Soulevé de terre haltères",
+          "reps": 5
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Accessoires force",
+      "duration": 600,
+      "rounds": 3,
+      "equipment": "haltères · tapis",
+      "notes": "3×8, contrôle total.",
+      "exercises": [
+        {
+          "name": "Rowing haltère",
+          "reps": "8d/8g"
+        },
+        {
+          "name": "Fentes haltères",
+          "reps": "6d/6g"
+        },
+        {
+          "name": "Planche",
+          "reps": "40 s"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Happy baby (bébé heureux)",
+        "Rotation du buste / rotation de tronc (± élastique overhead)",
+        "Étirement des pectoraux (position fly)",
+        "Position de l'enfant"
+      ]
+    }
+  ]
+}

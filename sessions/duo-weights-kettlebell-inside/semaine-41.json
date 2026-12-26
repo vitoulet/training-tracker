@@ -1,0 +1,104 @@
+{
+  "name": "S41 — Intensification, complexes kettlebell",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Rotations des articulations",
+          "reps": "1 min"
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "10 avant / 10 arrière"
+        },
+        {
+          "name": "Squats",
+          "reps": 10
+        },
+        {
+          "name": "Good morning",
+          "reps": 8
+        },
+        {
+          "name": "Halo haltère",
+          "reps": "6/sens"
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Complexe KB / haltères",
+      "duration": 1200,
+      "switch": 600,
+      "equipment": "kettlebell partagée · haltères",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Complexe KB : 6 swings, 6 cleans, 6 press, 6 goblet. Reposer puis recommencer.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Swing kettlebell",
+              "reps": 6
+            },
+            {
+              "name": "Clean kettlebell",
+              "reps": "6d/6g"
+            },
+            {
+              "name": "Développé kettlebell",
+              "reps": "6d/6g"
+            },
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 6
+            }
+          ]
+        },
+        {
+          "name": "Haltères",
+          "exercises": [
+            {
+              "name": "Soulevé de terre haltères",
+              "reps": 8
+            },
+            {
+              "name": "Clean haltères",
+              "reps": 6
+            },
+            {
+              "name": "Développé militaire haltères",
+              "reps": 6
+            },
+            {
+              "name": "Squat haltères",
+              "reps": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

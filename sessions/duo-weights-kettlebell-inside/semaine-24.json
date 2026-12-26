@@ -1,0 +1,77 @@
+{
+  "name": "S24 — Force, circuit lourd",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Mobilité épaule",
+          "reps": "8/côté"
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "8 avant / 8 arrière"
+        },
+        {
+          "name": "Fentes haltères",
+          "reps": "6d/6g"
+        },
+        {
+          "name": "Halo haltère",
+          "reps": "5/sens"
+        },
+        {
+          "name": "Squats",
+          "reps": 12
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Circuit force 4 tours",
+      "duration": 1200,
+      "rounds": 4,
+      "equipment": "haltères · tapis",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 4 tours, 6 reps, repos 75 s entre les tours.",
+      "exercises": [
+        {
+          "name": "Squat haltères",
+          "reps": 6
+        },
+        {
+          "name": "Rowing buste penché haltères",
+          "reps": 6
+        },
+        {
+          "name": "Développé militaire haltères",
+          "reps": 6
+        },
+        {
+          "name": "Soulevé de terre roumain haltères",
+          "reps": 6
+        },
+        {
+          "name": "Farmer carry haltères",
+          "reps": "30 s"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Position de l'enfant",
+        "Étirement des pectoraux (position fly)",
+        "Rotation du buste / rotation de tronc (± élastique overhead)",
+        "Figure en 4 assis (étirement fessier)"
+      ]
+    }
+  ]
+}

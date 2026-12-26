@@ -1,0 +1,76 @@
+{
+  "name": "S47 — Intensification, AMRAP challenge",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Rotation de chevilles",
+          "reps": "8/sens"
+        },
+        {
+          "name": "Ouverture des hanches accroupie",
+          "reps": "20 s"
+        },
+        {
+          "name": "Demi-pont",
+          "reps": 10
+        },
+        {
+          "name": "Rotation de bras avec élastique (dislocations)",
+          "reps": 8
+        },
+        {
+          "name": "Talons-Fesses",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "amrap",
+      "name": "AMRAP challenge 20 min",
+      "duration": 1200,
+      "equipment": "haltères · tapis",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Noter les tours. Comparer avec la semaine 12.",
+      "exercises": [
+        {
+          "name": "Thruster haltères",
+          "reps": 8
+        },
+        {
+          "name": "Renegade row",
+          "reps": "6d/6g"
+        },
+        {
+          "name": "Walking lunges haltères",
+          "reps": "8 pas/jambe"
+        },
+        {
+          "name": "Soulevé de terre haltères",
+          "reps": 8
+        },
+        {
+          "name": "Farmer carry haltères",
+          "reps": "30 s"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Figure en 4 assis (étirement fessier)",
+        "Cobra",
+        "Happy baby (bébé heureux)",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}
