@@ -1,0 +1,73 @@
+{
+  "name": "S15 — Force, charnière",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Rotation de chevilles",
+          "reps": "8/sens"
+        },
+        {
+          "name": "Ouverture des hanches accroupie",
+          "reps": "20 s"
+        },
+        {
+          "name": "Demi-pont",
+          "reps": 10
+        },
+        {
+          "name": "Rotation de bras avec élastique (dislocations)",
+          "reps": 8
+        },
+        {
+          "name": "Talons-Fesses",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Force charnière",
+      "duration": 1200,
+      "rounds": 5,
+      "equipment": "haltères · tapis",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 5 tours lourds. Dos neutre, haltères près des jambes.",
+      "exercises": [
+        {
+          "name": "Soulevé de terre haltères",
+          "reps": 6
+        },
+        {
+          "name": "Soulevé de terre roumain haltères",
+          "reps": 8
+        },
+        {
+          "name": "Demi-pont haltère",
+          "reps": 8
+        },
+        {
+          "name": "Good morning haltères",
+          "reps": 8
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Figure en 4 assis (étirement fessier)",
+        "Cobra",
+        "Happy baby (bébé heureux)",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

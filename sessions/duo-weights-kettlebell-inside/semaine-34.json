@@ -1,0 +1,64 @@
+{
+  "name": "S34 — Hypertrophie, HIIT musculation",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Mobilité hanche (toe touch to squat)",
+          "reps": 8
+        },
+        {
+          "name": "Flexions des jambes avec rotation du buste",
+          "reps": "5/côté"
+        },
+        {
+          "name": "Goblet squat haltère",
+          "reps": 8
+        },
+        {
+          "name": "Pull-apart élastique",
+          "reps": 12
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "HIIT 30/15 haltères",
+      "duration": 1200,
+      "work": 30,
+      "rest": 15,
+      "equipment": "haltères · tapis",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 30 s de travail, 15 s de transition. Garder une charge qui permet un mouvement propre.",
+      "exercises": [
+        "Thruster haltères",
+        "Rowing buste penché haltères",
+        "Back lunges haltères",
+        "Push press haltères",
+        "Soulevé de terre haltères",
+        "Renegade row"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Happy baby (bébé heureux)",
+        "Rotation du buste / rotation de tronc (± élastique overhead)",
+        "Étirement des pectoraux (position fly)",
+        "Position de l'enfant"
+      ]
+    }
+  ]
+}

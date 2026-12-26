@@ -1,0 +1,103 @@
+{
+  "name": "S29 — Hypertrophie, full body volume",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Rotations des articulations",
+          "reps": "1 min"
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "10 avant / 10 arrière"
+        },
+        {
+          "name": "Squats",
+          "reps": 10
+        },
+        {
+          "name": "Good morning",
+          "reps": 8
+        },
+        {
+          "name": "Halo haltère",
+          "reps": "6/sens"
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Full body 12 reps",
+      "duration": 600,
+      "rounds": 3,
+      "equipment": "haltères",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Premier bloc composés, deuxième bloc isolation.",
+      "exercises": [
+        {
+          "name": "Goblet squat haltère",
+          "reps": 12
+        },
+        {
+          "name": "Développé haltères au sol",
+          "reps": 12
+        },
+        {
+          "name": "Rowing haltère",
+          "reps": "12d/12g"
+        },
+        {
+          "name": "Soulevé de terre haltères",
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Isolation haltères",
+      "duration": 600,
+      "rounds": 3,
+      "equipment": "haltères · tapis",
+      "notes": "3×12–15, charges plus légères.",
+      "exercises": [
+        {
+          "name": "Élévation latérale haltères",
+          "reps": 15
+        },
+        {
+          "name": "Biceps curls haltères",
+          "reps": 12
+        },
+        {
+          "name": "Extension triceps haltère",
+          "reps": 12
+        },
+        {
+          "name": "Demi-pont haltère",
+          "reps": 15
+        },
+        {
+          "name": "Russian twist haltère",
+          "reps": "12/côté"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

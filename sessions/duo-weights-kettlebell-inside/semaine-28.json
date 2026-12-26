@@ -1,0 +1,81 @@
+{
+  "name": "S28 — Hypertrophie, haut du corps",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Mobilité épaule",
+          "reps": "8/côté"
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "8 avant / 8 arrière"
+        },
+        {
+          "name": "Fentes haltères",
+          "reps": "6d/6g"
+        },
+        {
+          "name": "Halo haltère",
+          "reps": "5/sens"
+        },
+        {
+          "name": "Squats",
+          "reps": 12
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Volume haut",
+      "duration": 1200,
+      "rounds": 4,
+      "equipment": "haltères · tapis",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 4×10–12. Contrôler la descente 2–3 s.",
+      "exercises": [
+        {
+          "name": "Développé haltères au sol",
+          "reps": 12
+        },
+        {
+          "name": "Rowing buste penché haltères",
+          "reps": 12
+        },
+        {
+          "name": "Arnold press haltères",
+          "reps": 10
+        },
+        {
+          "name": "Fly haltères",
+          "reps": 12
+        },
+        {
+          "name": "Hammer curls haltères",
+          "reps": 12
+        },
+        {
+          "name": "Kickback triceps haltère",
+          "reps": "12d/12g"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Position de l'enfant",
+        "Étirement des pectoraux (position fly)",
+        "Rotation du buste / rotation de tronc (± élastique overhead)",
+        "Figure en 4 assis (étirement fessier)"
+      ]
+    }
+  ]
+}

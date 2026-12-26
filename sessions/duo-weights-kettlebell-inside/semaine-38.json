@@ -1,0 +1,102 @@
+{
+  "name": "S38 — Hypertrophie, blocs jambes et haut",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Mobilité hanche (toe touch to squat)",
+          "reps": 8
+        },
+        {
+          "name": "Flexions des jambes avec rotation du buste",
+          "reps": "5/côté"
+        },
+        {
+          "name": "Goblet squat haltère",
+          "reps": 8
+        },
+        {
+          "name": "Pull-apart élastique",
+          "reps": 12
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "sections",
+      "name": "Blocs A/B ×2",
+      "repeat": 2,
+      "blocks": [
+        {
+          "kind": "circuit",
+          "name": "Bloc A — Jambes",
+          "duration": 300,
+          "rounds": 2,
+          "equipment": "haltères",
+          "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 2 passages. Chaque bloc : 2 tours.",
+          "exercises": [
+            {
+              "name": "Squat haltères",
+              "reps": 12
+            },
+            {
+              "name": "Back lunges haltères",
+              "reps": "10d/10g"
+            },
+            {
+              "name": "Soulevé de terre roumain haltères",
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "kind": "circuit",
+          "name": "Bloc B — Haut",
+          "duration": 300,
+          "rounds": 2,
+          "equipment": "haltères · tapis",
+          "notes": "Poussée, tirage, bras.",
+          "exercises": [
+            {
+              "name": "Développé haltères au sol",
+              "reps": 12
+            },
+            {
+              "name": "Rowing haltère",
+              "reps": "10d/10g"
+            },
+            {
+              "name": "Arnold press haltères",
+              "reps": 10
+            },
+            {
+              "name": "Biceps curls haltères",
+              "reps": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Happy baby (bébé heureux)",
+        "Rotation du buste / rotation de tronc (± élastique overhead)",
+        "Étirement des pectoraux (position fly)",
+        "Position de l'enfant"
+      ]
+    }
+  ]
+}

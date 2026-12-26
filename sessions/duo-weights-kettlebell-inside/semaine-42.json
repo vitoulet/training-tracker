@@ -1,0 +1,60 @@
+{
+  "name": "S42 — Intensification, full body dense",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Mobilité hanche (toe touch to squat)",
+          "reps": 8
+        },
+        {
+          "name": "Flexions des jambes avec rotation du buste",
+          "reps": "5/côté"
+        },
+        {
+          "name": "Goblet squat haltère",
+          "reps": 8
+        },
+        {
+          "name": "Pull-apart élastique",
+          "reps": 12
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "emom",
+      "name": "EMOM dense 20 min",
+      "duration": 1200,
+      "equipment": "haltères · tapis",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Minutes impaires : 8 Squat haltères + 8 Soulevé de terre roumain haltères. Minutes paires : 6 Développé haltères au sol + 6/côté Rowing haltère. Repos court.",
+      "exercises": [
+        "Squat haltères",
+        "Soulevé de terre roumain haltères",
+        "Développé haltères au sol",
+        "Rowing haltère"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Happy baby (bébé heureux)",
+        "Rotation du buste / rotation de tronc (± élastique overhead)",
+        "Étirement des pectoraux (position fly)",
+        "Position de l'enfant"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "S43 — Intensification, lower power",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Rotation de chevilles",
+          "reps": "8/sens"
+        },
+        {
+          "name": "Ouverture des hanches accroupie",
+          "reps": "20 s"
+        },
+        {
+          "name": "Demi-pont",
+          "reps": 10
+        },
+        {
+          "name": "Rotation de bras avec élastique (dislocations)",
+          "reps": 8
+        },
+        {
+          "name": "Talons-Fesses",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Bas du corps dense",
+      "duration": 600,
+      "rounds": 4,
+      "equipment": "haltères",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 4×8, repos 60 s. Intention explosive sur la montée du squat.",
+      "exercises": [
+        {
+          "name": "Squat haltères",
+          "reps": 8
+        },
+        {
+          "name": "Walking lunges haltères",
+          "reps": "8d/8g"
+        },
+        {
+          "name": "Soulevé de terre haltères",
+          "reps": 8
+        }
+      ]
+    },
+    {
+      "kind": "hiit",
+      "name": "Finisher jambes 30/15",
+      "duration": 600,
+      "work": 30,
+      "rest": 15,
+      "equipment": "haltères",
+      "notes": "Finisher : 30/15 jusqu'à la fin du bloc.",
+      "exercises": [
+        "Goblet squat haltère",
+        "Fentes haltères",
+        "Montée pointe des pieds haltères"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Figure en 4 assis (étirement fessier)",
+        "Cobra",
+        "Happy baby (bébé heureux)",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

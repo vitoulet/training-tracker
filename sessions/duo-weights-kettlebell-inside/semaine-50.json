@@ -1,0 +1,93 @@
+{
+  "name": "S50 — Test, charges et tours",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Mobilité hanche (toe touch to squat)",
+          "reps": 8
+        },
+        {
+          "name": "Flexions des jambes avec rotation du buste",
+          "reps": "5/côté"
+        },
+        {
+          "name": "Goblet squat haltère",
+          "reps": 8
+        },
+        {
+          "name": "Pull-apart élastique",
+          "reps": 12
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "max",
+      "name": "Test squat haltères",
+      "duration": 360,
+      "start": 5,
+      "step": 1,
+      "equipment": "haltères",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Test : start 5, +1 squat à chaque série. Noter la dernière série complète.",
+      "exercises": [
+        "Squat haltères"
+      ]
+    },
+    {
+      "kind": "amrap",
+      "name": "Test AMRAP 8 min",
+      "duration": 480,
+      "equipment": "haltères · tapis",
+      "notes": "AMRAP 8 min : 6 squat, 6 développé, 6/côté rowing. Noter les tours.",
+      "exercises": [
+        {
+          "name": "Squat haltères",
+          "reps": 6
+        },
+        {
+          "name": "Développé haltères au sol",
+          "reps": 6
+        },
+        {
+          "name": "Rowing haltère",
+          "reps": "6d/6g"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Farmer carry test",
+      "duration": 360,
+      "equipment": "haltères",
+      "notes": "Marcher 40 s, reposer 20 s, répéter. Charge lourde, posture haute.",
+      "exercises": [
+        {
+          "name": "Farmer carry haltères",
+          "reps": "40 s"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Happy baby (bébé heureux)",
+        "Rotation du buste / rotation de tronc (± élastique overhead)",
+        "Étirement des pectoraux (position fly)",
+        "Position de l'enfant"
+      ]
+    }
+  ]
+}

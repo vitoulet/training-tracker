@@ -1,0 +1,73 @@
+{
+  "name": "S20 — Force, unilatéral",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Mobilité épaule",
+          "reps": "8/côté"
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "8 avant / 8 arrière"
+        },
+        {
+          "name": "Fentes haltères",
+          "reps": "6d/6g"
+        },
+        {
+          "name": "Halo haltère",
+          "reps": "5/sens"
+        },
+        {
+          "name": "Squats",
+          "reps": 12
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Unilatéral force",
+      "duration": 1200,
+      "rounds": 4,
+      "equipment": "haltères",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 4 tours, charges lourdes, 6 reps par côté.",
+      "exercises": [
+        {
+          "name": "Back lunges haltères",
+          "reps": "6d/6g"
+        },
+        {
+          "name": "Single leg deadlift haltère",
+          "reps": "6d/6g"
+        },
+        {
+          "name": "Rowing haltère",
+          "reps": "6d/6g"
+        },
+        {
+          "name": "Suitcase carry haltère",
+          "reps": "30 s/côté"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Position de l'enfant",
+        "Étirement des pectoraux (position fly)",
+        "Rotation du buste / rotation de tronc (± élastique overhead)",
+        "Figure en 4 assis (étirement fessier)"
+      ]
+    }
+  ]
+}

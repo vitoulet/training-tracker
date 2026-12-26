@@ -1,0 +1,77 @@
+{
+  "name": "S30 — Hypertrophie, tempo",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Mobilité hanche (toe touch to squat)",
+          "reps": 8
+        },
+        {
+          "name": "Flexions des jambes avec rotation du buste",
+          "reps": "5/côté"
+        },
+        {
+          "name": "Goblet squat haltère",
+          "reps": 8
+        },
+        {
+          "name": "Pull-apart élastique",
+          "reps": 12
+        },
+        {
+          "name": "Genoux Hauts",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Tempo 3-1-1 haltères",
+      "duration": 1200,
+      "equipment": "haltères · tapis",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 3 s descente, 1 s pause, 1 s montée. 3 tours. Charges modérées.",
+      "exercises": [
+        {
+          "name": "Squat haltères",
+          "reps": 10
+        },
+        {
+          "name": "Développé haltères au sol",
+          "reps": 10
+        },
+        {
+          "name": "Rowing haltère",
+          "reps": "10d/10g"
+        },
+        {
+          "name": "Soulevé de terre roumain haltères",
+          "reps": 10
+        },
+        {
+          "name": "Fentes haltères",
+          "reps": "8d/8g"
+        }
+      ],
+      "rounds": 3
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Happy baby (bébé heureux)",
+        "Rotation du buste / rotation de tronc (± élastique overhead)",
+        "Étirement des pectoraux (position fly)",
+        "Position de l'enfant"
+      ]
+    }
+  ]
+}

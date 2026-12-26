@@ -1,0 +1,81 @@
+{
+  "name": "S08 — Adaptation, haut du corps",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Mobilité épaule",
+          "reps": "8/côté"
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "8 avant / 8 arrière"
+        },
+        {
+          "name": "Fentes haltères",
+          "reps": "6d/6g"
+        },
+        {
+          "name": "Halo haltère",
+          "reps": "5/sens"
+        },
+        {
+          "name": "Squats",
+          "reps": 12
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Haut du corps haltères",
+      "duration": 1200,
+      "rounds": 4,
+      "equipment": "haltères · tapis",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Omoplates stables, pas d'élan.",
+      "exercises": [
+        {
+          "name": "Développé haltères au sol",
+          "reps": 10
+        },
+        {
+          "name": "Rowing haltère",
+          "reps": "10d/10g"
+        },
+        {
+          "name": "Développé militaire haltères",
+          "reps": 10
+        },
+        {
+          "name": "Élévation latérale haltères",
+          "reps": 12
+        },
+        {
+          "name": "Biceps curls haltères",
+          "reps": 10
+        },
+        {
+          "name": "Extension triceps haltère",
+          "reps": 10
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Position de l'enfant",
+        "Étirement des pectoraux (position fly)",
+        "Rotation du buste / rotation de tronc (± élastique overhead)",
+        "Figure en 4 assis (étirement fessier)"
+      ]
+    }
+  ]
+}

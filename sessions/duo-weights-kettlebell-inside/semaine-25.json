@@ -1,0 +1,71 @@
+{
+  "name": "S25 — Force, max séries",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Rotations des articulations",
+          "reps": "1 min"
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "10 avant / 10 arrière"
+        },
+        {
+          "name": "Squats",
+          "reps": 10
+        },
+        {
+          "name": "Good morning",
+          "reps": 8
+        },
+        {
+          "name": "Halo haltère",
+          "reps": "6/sens"
+        }
+      ]
+    },
+    {
+      "kind": "max",
+      "name": "Max squat haltères",
+      "duration": 600,
+      "start": 6,
+      "step": 1,
+      "equipment": "haltères",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Start 6, +1 squat haltères à chaque série jusqu'à la fin du temps. Charge modérée-lourde.",
+      "exercises": [
+        "Squat haltères"
+      ]
+    },
+    {
+      "kind": "max",
+      "name": "Max développé au sol",
+      "duration": 600,
+      "start": 6,
+      "step": 1,
+      "equipment": "tapis · haltères",
+      "notes": "Même règle : start 6, +1 à chaque série.",
+      "exercises": [
+        "Développé haltères au sol"
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}

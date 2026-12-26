@@ -1,0 +1,96 @@
+{
+  "name": "S19 — Force, swing kettlebell",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Rotation de chevilles",
+          "reps": "8/sens"
+        },
+        {
+          "name": "Ouverture des hanches accroupie",
+          "reps": "20 s"
+        },
+        {
+          "name": "Demi-pont",
+          "reps": 10
+        },
+        {
+          "name": "Rotation de bras avec élastique (dislocations)",
+          "reps": 8
+        },
+        {
+          "name": "Talons-Fesses",
+          "reps": 20
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Swing lourd / force haltères",
+      "duration": 1200,
+      "switch": 600,
+      "equipment": "kettlebell partagée · haltères",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Swing : 5×10 puissants, repos complet entre les séries pendant que le partenaire travaille.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Swing kettlebell",
+              "reps": 10
+            },
+            {
+              "name": "Soulevé de terre kettlebell",
+              "reps": 6
+            },
+            {
+              "name": "Clean kettlebell",
+              "reps": "5d/5g"
+            }
+          ]
+        },
+        {
+          "name": "Haltères",
+          "exercises": [
+            {
+              "name": "Soulevé de terre haltères",
+              "reps": 6
+            },
+            {
+              "name": "Squat haltères",
+              "reps": 6
+            },
+            {
+              "name": "Rowing buste penché haltères",
+              "reps": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Figure en 4 assis (étirement fessier)",
+        "Cobra",
+        "Happy baby (bébé heureux)",
+        "Cercles de bras"
+      ]
+    }
+  ]
+}

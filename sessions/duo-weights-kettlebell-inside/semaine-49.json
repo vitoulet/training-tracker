@@ -1,0 +1,77 @@
+{
+  "name": "S49 — Intensification, circuit peak",
+  "blocks": [
+    {
+      "kind": "reps",
+      "name": "Échauffement",
+      "duration": 300,
+      "equipment": "tapis · élastique · haltères légères",
+      "notes": "Mobilité puis activation. Montée progressive, charges légères.",
+      "exercises": [
+        {
+          "name": "Rotations des articulations",
+          "reps": "1 min"
+        },
+        {
+          "name": "Cercles de bras",
+          "reps": "10 avant / 10 arrière"
+        },
+        {
+          "name": "Squats",
+          "reps": 10
+        },
+        {
+          "name": "Good morning",
+          "reps": 8
+        },
+        {
+          "name": "Halo haltère",
+          "reps": "6/sens"
+        }
+      ]
+    },
+    {
+      "kind": "circuit",
+      "name": "Circuit peak 5 tours",
+      "duration": 1200,
+      "rounds": 5,
+      "equipment": "haltères · tapis",
+      "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 5 tours, 8 reps. Dernière semaine lourde avant le test.",
+      "exercises": [
+        {
+          "name": "Squat haltères",
+          "reps": 8
+        },
+        {
+          "name": "Développé haltères au sol",
+          "reps": 8
+        },
+        {
+          "name": "Soulevé de terre haltères",
+          "reps": 8
+        },
+        {
+          "name": "Rowing buste penché haltères",
+          "reps": 8
+        },
+        {
+          "name": "Push press haltères",
+          "reps": 8
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "name": "Retour au calme",
+      "duration": 300,
+      "equipment": "tapis",
+      "notes": "Étirements au choix, 20–30 s par position. Respirer lentement.",
+      "exercises": [
+        "Étirement des pectoraux (position fly)",
+        "Figure en 4 assis (étirement fessier)",
+        "Position de l'enfant",
+        "Cobra"
+      ]
+    }
+  ]
+}
