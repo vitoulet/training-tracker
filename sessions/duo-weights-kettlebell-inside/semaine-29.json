@@ -57,32 +57,51 @@
       ]
     },
     {
-      "kind": "circuit",
-      "name": "Isolation haltères",
+      "kind": "groups",
+      "name": "Isolation puis kettlebell",
       "duration": 600,
-      "rounds": 3,
-      "equipment": "haltères · tapis",
-      "notes": "3×12–15, charges plus légères.",
-      "exercises": [
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Swing, goblet, rowing après le full body.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
         {
-          "name": "Élévation latérale haltères",
-          "reps": 15
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Swing kettlebell",
+              "reps": 15
+            },
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 12
+            },
+            {
+              "name": "Rowing kettlebell",
+              "reps": "10d/10g"
+            }
+          ]
         },
         {
-          "name": "Biceps curls haltères",
-          "reps": 12
-        },
-        {
-          "name": "Extension triceps haltère",
-          "reps": 12
-        },
-        {
-          "name": "Demi-pont haltère",
-          "reps": 15
-        },
-        {
-          "name": "Russian twist haltère",
-          "reps": "12/côté"
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Élévation latérale haltères",
+              "reps": 12
+            },
+            {
+              "name": "Biceps curls haltères",
+              "reps": 12
+            },
+            {
+              "name": "Demi-pont haltère",
+              "reps": 12
+            }
+          ]
         }
       ]
     },

@@ -33,7 +33,7 @@
     {
       "kind": "circuit",
       "name": "Haut du corps haltères",
-      "duration": 1200,
+      "duration": 600,
       "rounds": 4,
       "equipment": "haltères · tapis",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Omoplates stables, pas d'élan.",
@@ -61,6 +61,55 @@
         {
           "name": "Extension triceps haltère",
           "reps": 10
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Haut du corps kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Tirage, développé et halo. 2 rotations de 5 min.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Rowing kettlebell",
+              "reps": "8d/8g"
+            },
+            {
+              "name": "Développé kettlebell",
+              "reps": "6d/6g"
+            },
+            {
+              "name": "Halo kettlebell",
+              "reps": "6/sens"
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Rowing haltère",
+              "reps": "8d/8g"
+            },
+            {
+              "name": "Développé militaire haltères",
+              "reps": 8
+            },
+            {
+              "name": "Élévation latérale haltères",
+              "reps": 10
+            }
+          ]
         }
       ]
     },

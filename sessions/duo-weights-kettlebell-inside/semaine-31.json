@@ -32,8 +32,8 @@
     },
     {
       "kind": "hiit",
-      "name": "Supersets 40/20",
-      "duration": 1200,
+      "name": "Supersets 40/20 haltères",
+      "duration": 600,
       "work": 40,
       "rest": 20,
       "equipment": "haltères · tapis",
@@ -45,6 +45,55 @@
         "Soulevé de terre roumain haltères",
         "Développé militaire haltères",
         "Élévation latérale haltères"
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Supersets puis kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Après les supersets haltères : swing, goblet, développé.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Swing kettlebell",
+              "reps": 12
+            },
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 10
+            },
+            {
+              "name": "Développé kettlebell",
+              "reps": "8d/8g"
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Développé haltères au sol",
+              "reps": 10
+            },
+            {
+              "name": "Rowing buste penché haltères",
+              "reps": 10
+            },
+            {
+              "name": "Squat haltères",
+              "reps": 10
+            }
+          ]
+        }
       ]
     },
     {

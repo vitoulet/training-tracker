@@ -53,28 +53,51 @@
       ]
     },
     {
-      "kind": "circuit",
-      "name": "Résistance élastique",
+      "kind": "groups",
+      "name": "Kettlebell / élastique",
       "duration": 600,
-      "rounds": 3,
-      "equipment": "élastique · tapis",
-      "notes": "Tension continue, retour contrôlé.",
-      "exercises": [
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Une personne à la kettlebell, l'autre à l'élastique. 2 rotations de 5 min.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
         {
-          "name": "Goblet squat élastique",
-          "reps": 12
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 10
+            },
+            {
+              "name": "Swing kettlebell",
+              "reps": 12
+            },
+            {
+              "name": "Halo kettlebell",
+              "reps": "5/sens"
+            }
+          ]
         },
         {
-          "name": "Tirade large",
-          "reps": 12
-        },
-        {
-          "name": "Biceps curls",
-          "reps": 12
-        },
-        {
-          "name": "Pull-apart élastique",
-          "reps": 12
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Goblet squat élastique",
+              "reps": 12
+            },
+            {
+              "name": "Tirade large",
+              "reps": 12
+            },
+            {
+              "name": "Pull-apart élastique",
+              "reps": 12
+            }
+          ]
         }
       ]
     },

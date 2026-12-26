@@ -33,7 +33,7 @@
     {
       "kind": "circuit",
       "name": "Full body haltères",
-      "duration": 1200,
+      "duration": 600,
       "rounds": 3,
       "equipment": "haltères · tapis",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 3 tours, rythme contrôlé. Charges qui permettent 12 reps propres.",
@@ -57,6 +57,55 @@
         {
           "name": "Planche",
           "reps": "30 s"
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Stations kettlebell / haltères",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Kettlebell partagée. Swing : hanche, pas les bras. 2 rotations de 5 min.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 10
+            },
+            {
+              "name": "Swing kettlebell",
+              "reps": 12
+            },
+            {
+              "name": "Rowing kettlebell",
+              "reps": "8d/8g"
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Goblet squat haltère",
+              "reps": 10
+            },
+            {
+              "name": "Développé haltères au sol",
+              "reps": 10
+            },
+            {
+              "name": "Rowing haltère",
+              "reps": "8d/8g"
+            }
+          ]
         }
       ]
     },

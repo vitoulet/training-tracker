@@ -57,27 +57,51 @@
       ]
     },
     {
-      "kind": "amrap",
-      "name": "AMRAP bras + gainage",
+      "kind": "groups",
+      "name": "Haut kettlebell",
       "duration": 600,
-      "equipment": "haltères · tapis",
-      "notes": "AMRAP 10 min : noter les tours.",
-      "exercises": [
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Rowing, développé, high pull après le bloc densité.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
         {
-          "name": "Biceps curls haltères",
-          "reps": 10
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Rowing kettlebell",
+              "reps": "8d/8g"
+            },
+            {
+              "name": "Développé kettlebell",
+              "reps": "6d/6g"
+            },
+            {
+              "name": "High pull kettlebell",
+              "reps": 8
+            }
+          ]
         },
         {
-          "name": "Extension triceps haltère",
-          "reps": 10
-        },
-        {
-          "name": "Élévation latérale haltères",
-          "reps": 12
-        },
-        {
-          "name": "Planche",
-          "reps": "30 s"
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Biceps curls haltères",
+              "reps": 10
+            },
+            {
+              "name": "Extension triceps haltère",
+              "reps": 10
+            },
+            {
+              "name": "Élévation latérale haltères",
+              "reps": 12
+            }
+          ]
         }
       ]
     },

@@ -131,6 +131,11 @@ for (const f of files) {
     assert.deepEqual(leaked, [], f + ' kettlebell exercises outside a Kettlebell station: ' + leaked.join(', '));
   });
 
+  test(f + ' uses the kettlebell', () => {
+    const names = exerciseNames(raw);
+    assert.ok(names.some((name) => name && /kettlebell/i.test(name)), f + ' has no kettlebell exercise');
+  });
+
   test(f + ' can be run to completion', () => {
     assert.equal(parsed.ok, true, parsed.error);
     const end = runThrough(parsed.session);

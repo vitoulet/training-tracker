@@ -43,15 +43,52 @@
       ]
     },
     {
-      "kind": "max",
-      "name": "Max développé au sol",
+      "kind": "groups",
+      "name": "Max haltères puis kettlebell",
       "duration": 600,
-      "start": 6,
-      "step": 1,
-      "equipment": "tapis · haltères",
-      "notes": "Même règle : start 6, +1 à chaque série.",
-      "exercises": [
-        "Développé haltères au sol"
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Après le max squat : swing et goblet. Noter les tours de swing.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Swing kettlebell",
+              "reps": 10
+            },
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 6
+            },
+            {
+              "name": "Clean kettlebell",
+              "reps": "5d/5g"
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Développé haltères au sol",
+              "reps": 6
+            },
+            {
+              "name": "Squat haltères",
+              "reps": 6
+            },
+            {
+              "name": "Rowing haltère",
+              "reps": "6d/6g"
+            }
+          ]
+        }
       ]
     },
     {

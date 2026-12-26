@@ -53,24 +53,51 @@
       ]
     },
     {
-      "kind": "circuit",
-      "name": "Accessoires force",
+      "kind": "groups",
+      "name": "Accessoires kettlebell",
       "duration": 600,
-      "rounds": 3,
-      "equipment": "haltères · tapis",
-      "notes": "3×8, contrôle total.",
-      "exercises": [
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Après le full body haltères : swing, goblet, rowing.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
         {
-          "name": "Rowing haltère",
-          "reps": "8d/8g"
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Swing kettlebell",
+              "reps": 10
+            },
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 6
+            },
+            {
+              "name": "Rowing kettlebell",
+              "reps": "6d/6g"
+            }
+          ]
         },
         {
-          "name": "Fentes haltères",
-          "reps": "6d/6g"
-        },
-        {
-          "name": "Planche",
-          "reps": "40 s"
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Rowing haltère",
+              "reps": "8d/8g"
+            },
+            {
+              "name": "Fentes haltères",
+              "reps": "6d/6g"
+            },
+            {
+              "name": "Planche",
+              "reps": "40 s"
+            }
+          ]
         }
       ]
     },

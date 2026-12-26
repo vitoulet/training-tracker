@@ -33,7 +33,7 @@
     {
       "kind": "circuit",
       "name": "Unilatéral force",
-      "duration": 1200,
+      "duration": 600,
       "rounds": 4,
       "equipment": "haltères",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 4 tours, charges lourdes, 6 reps par côté.",
@@ -53,6 +53,55 @@
         {
           "name": "Suitcase carry haltère",
           "reps": "30 s/côté"
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Unilatéral force kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Fente, rowing, suitcase. Charges lourdes.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Fente goblet kettlebell",
+              "reps": "6d/6g"
+            },
+            {
+              "name": "Rowing kettlebell",
+              "reps": "6d/6g"
+            },
+            {
+              "name": "Suitcase carry kettlebell",
+              "reps": "30 s/côté"
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Back lunges haltères",
+              "reps": "6d/6g"
+            },
+            {
+              "name": "Single leg deadlift haltère",
+              "reps": "6d/6g"
+            },
+            {
+              "name": "Suitcase carry haltère",
+              "reps": "30 s/côté"
+            }
+          ]
         }
       ]
     },

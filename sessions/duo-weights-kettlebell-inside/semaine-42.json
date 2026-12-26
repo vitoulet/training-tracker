@@ -32,8 +32,8 @@
     },
     {
       "kind": "emom",
-      "name": "EMOM dense 20 min",
-      "duration": 1200,
+      "name": "EMOM dense 10 min",
+      "duration": 600,
       "equipment": "haltères · tapis",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Minutes impaires : 8 Squat haltères + 8 Soulevé de terre roumain haltères. Minutes paires : 6 Développé haltères au sol + 6/côté Rowing haltère. Repos court.",
       "exercises": [
@@ -41,6 +41,55 @@
         "Soulevé de terre roumain haltères",
         "Développé haltères au sol",
         "Rowing haltère"
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Densité kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Swing, goblet, rowing. Repos court entre les mouvements.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Swing kettlebell",
+              "reps": 15
+            },
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 8
+            },
+            {
+              "name": "Rowing kettlebell",
+              "reps": "6d/6g"
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Squat haltères",
+              "reps": 8
+            },
+            {
+              "name": "Développé haltères au sol",
+              "reps": 6
+            },
+            {
+              "name": "Rowing haltère",
+              "reps": "6d/6g"
+            }
+          ]
+        }
       ]
     },
     {

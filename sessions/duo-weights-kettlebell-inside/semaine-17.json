@@ -33,7 +33,7 @@
     {
       "kind": "circuit",
       "name": "Force tirage",
-      "duration": 1200,
+      "duration": 600,
       "rounds": 5,
       "equipment": "haltères · élastique",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Tirer avec le dos, pause 1 s en haut.",
@@ -57,6 +57,55 @@
         {
           "name": "Shrug haltères",
           "reps": 10
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Force tirage kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Rowing et high pull. Pause 1 s en haut.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Rowing kettlebell",
+              "reps": "6d/6g"
+            },
+            {
+              "name": "High pull kettlebell",
+              "reps": 8
+            },
+            {
+              "name": "Swing kettlebell",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Rowing haltère",
+              "reps": "6d/6g"
+            },
+            {
+              "name": "Rowing buste penché haltères",
+              "reps": 6
+            },
+            {
+              "name": "Renegade row",
+              "reps": "6d/6g"
+            }
+          ]
         }
       ]
     },

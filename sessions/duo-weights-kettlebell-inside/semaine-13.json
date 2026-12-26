@@ -33,7 +33,7 @@
     {
       "kind": "reps",
       "name": "Technique haltères, charges légères",
-      "duration": 1200,
+      "duration": 600,
       "equipment": "haltères · tapis · élastique",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Semaine de deload. 2 tours lents, 3 s en descente. Volume réduit.",
       "exercises": [
@@ -63,6 +63,55 @@
         }
       ],
       "rounds": 2
+    },
+    {
+      "kind": "groups",
+      "name": "Deload kettlebell légère",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Charges légères. Halo, goblet, deadlift. 2 rotations de 5 min.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Halo kettlebell",
+              "reps": "5/sens"
+            },
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 8
+            },
+            {
+              "name": "Soulevé de terre kettlebell",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Halo haltère",
+              "reps": "5/sens"
+            },
+            {
+              "name": "Goblet squat haltère",
+              "reps": 8
+            },
+            {
+              "name": "Soulevé de terre haltères",
+              "reps": 8
+            }
+          ]
+        }
+      ]
     },
     {
       "kind": "reps",

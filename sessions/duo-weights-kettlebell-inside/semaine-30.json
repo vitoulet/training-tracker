@@ -33,7 +33,7 @@
     {
       "kind": "reps",
       "name": "Tempo 3-1-1 haltères",
-      "duration": 1200,
+      "duration": 600,
       "equipment": "haltères · tapis",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 3 s descente, 1 s pause, 1 s montée. 3 tours. Charges modérées.",
       "exercises": [
@@ -59,6 +59,55 @@
         }
       ],
       "rounds": 3
+    },
+    {
+      "kind": "groups",
+      "name": "Tempo kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Goblet et deadlift en tempo 3-1-1. Swing plus fluide.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 10
+            },
+            {
+              "name": "Soulevé de terre kettlebell",
+              "reps": 10
+            },
+            {
+              "name": "Swing kettlebell",
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Squat haltères",
+              "reps": 10
+            },
+            {
+              "name": "Soulevé de terre roumain haltères",
+              "reps": 10
+            },
+            {
+              "name": "Rowing haltère",
+              "reps": "10d/10g"
+            }
+          ]
+        }
+      ]
     },
     {
       "kind": "reps",

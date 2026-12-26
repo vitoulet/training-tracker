@@ -32,8 +32,8 @@
     },
     {
       "kind": "amrap",
-      "name": "AMRAP challenge 20 min",
-      "duration": 1200,
+      "name": "AMRAP challenge 10 min",
+      "duration": 600,
       "equipment": "haltères · tapis",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Noter les tours. Comparer avec la semaine 12.",
       "exercises": [
@@ -56,6 +56,55 @@
         {
           "name": "Farmer carry haltères",
           "reps": "30 s"
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Challenge kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Swing 20, goblet 8, rowing 6/côté. Noter les tours.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Swing kettlebell",
+              "reps": 20
+            },
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 8
+            },
+            {
+              "name": "Rowing kettlebell",
+              "reps": "6d/6g"
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Thruster haltères",
+              "reps": 8
+            },
+            {
+              "name": "Renegade row",
+              "reps": "6d/6g"
+            },
+            {
+              "name": "Soulevé de terre haltères",
+              "reps": 8
+            }
+          ]
         }
       ]
     },

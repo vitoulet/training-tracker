@@ -32,8 +32,8 @@
     },
     {
       "kind": "emom",
-      "name": "EMOM mixte haltères",
-      "duration": 1200,
+      "name": "EMOM mixte 10 min",
+      "duration": 600,
       "equipment": "haltères",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 6 Clean haltères, 8 Thruster haltères, 6/côté Rowing haltère, 10 Soulevé de terre haltères. 5 cycles. Charge qui laisse 2 reps en réserve.",
       "exercises": [
@@ -41,6 +41,55 @@
         "Thruster haltères",
         "Rowing haltère",
         "Soulevé de terre haltères"
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "EMOM puis kettlebell mixte",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Clean, thruster, swing. 2 reps en réserve.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Clean kettlebell",
+              "reps": "6d/6g"
+            },
+            {
+              "name": "Thruster kettlebell",
+              "reps": 8
+            },
+            {
+              "name": "Swing kettlebell",
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Clean haltères",
+              "reps": 6
+            },
+            {
+              "name": "Thruster haltères",
+              "reps": 8
+            },
+            {
+              "name": "Soulevé de terre haltères",
+              "reps": 8
+            }
+          ]
+        }
       ]
     },
     {

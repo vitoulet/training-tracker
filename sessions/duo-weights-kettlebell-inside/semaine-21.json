@@ -32,8 +32,8 @@
     },
     {
       "kind": "emom",
-      "name": "EMOM force 20 min",
-      "duration": 1200,
+      "name": "EMOM force 10 min",
+      "duration": 600,
       "equipment": "haltères",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Séries courtes et lourdes : 5 Squat haltères, 5 Développé haltères au sol, 5 Soulevé de terre haltères, 4/côté Rowing haltère. Si la technique casse, baisser la charge.",
       "exercises": [
@@ -41,6 +41,55 @@
         "Développé haltères au sol",
         "Soulevé de terre haltères",
         "Rowing haltère"
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Force kettlebell après EMOM",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Clean, développé, swing. Séries courtes.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Clean kettlebell",
+              "reps": "5d/5g"
+            },
+            {
+              "name": "Développé kettlebell",
+              "reps": "5d/5g"
+            },
+            {
+              "name": "Swing kettlebell",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Squat haltères",
+              "reps": 5
+            },
+            {
+              "name": "Développé haltères au sol",
+              "reps": 5
+            },
+            {
+              "name": "Soulevé de terre haltères",
+              "reps": 5
+            }
+          ]
+        }
       ]
     },
     {

@@ -33,7 +33,7 @@
     {
       "kind": "circuit",
       "name": "Volume jambes",
-      "duration": 1200,
+      "duration": 600,
       "rounds": 4,
       "equipment": "haltères · tapis",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 4×12. Repos 45–60 s. Chercher la brûlure musculaire, pas l'échec technique.",
@@ -57,6 +57,55 @@
         {
           "name": "Montée pointe des pieds haltères",
           "reps": 15
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Volume jambes kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Goblet, fente, sumo, 10–12 reps.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 12
+            },
+            {
+              "name": "Fente goblet kettlebell",
+              "reps": "10d/10g"
+            },
+            {
+              "name": "Soulevé de terre sumo kettlebell",
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Squat haltères",
+              "reps": 12
+            },
+            {
+              "name": "Walking lunges haltères",
+              "reps": "10d/10g"
+            },
+            {
+              "name": "Sumo squat haltère",
+              "reps": 12
+            }
+          ]
         }
       ]
     },

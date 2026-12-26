@@ -33,7 +33,7 @@
     {
       "kind": "circuit",
       "name": "Charnière + tirage",
-      "duration": 1200,
+      "duration": 600,
       "rounds": 3,
       "equipment": "haltères · élastique · tapis",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Dos neutre sur chaque charnière.",
@@ -57,6 +57,55 @@
         {
           "name": "Demi-pont haltère",
           "reps": 12
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Charnière kettlebell / haltères",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Deadlift puis swing. Dos neutre. 2 rotations de 5 min.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Soulevé de terre kettlebell",
+              "reps": 10
+            },
+            {
+              "name": "Swing kettlebell",
+              "reps": 12
+            },
+            {
+              "name": "Rowing kettlebell",
+              "reps": "8d/8g"
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Soulevé de terre haltères",
+              "reps": 10
+            },
+            {
+              "name": "Soulevé de terre roumain haltères",
+              "reps": 10
+            },
+            {
+              "name": "Rowing haltère",
+              "reps": "8d/8g"
+            }
+          ]
         }
       ]
     },
