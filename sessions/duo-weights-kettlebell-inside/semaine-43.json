@@ -53,17 +53,52 @@
       ]
     },
     {
-      "kind": "hiit",
-      "name": "Finisher jambes 30/15",
+      "kind": "groups",
+      "name": "Finisher kettlebell jambes",
       "duration": 600,
-      "work": 30,
-      "rest": 15,
-      "equipment": "haltères",
-      "notes": "Finisher : 30/15 jusqu'à la fin du bloc.",
-      "exercises": [
-        "Goblet squat haltère",
-        "Fentes haltères",
-        "Montée pointe des pieds haltères"
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Goblet, fente, swing après le bloc dense.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 8
+            },
+            {
+              "name": "Fente goblet kettlebell",
+              "reps": "8d/8g"
+            },
+            {
+              "name": "Swing kettlebell",
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Goblet squat haltère",
+              "reps": 10
+            },
+            {
+              "name": "Fentes haltères",
+              "reps": "8d/8g"
+            },
+            {
+              "name": "Montée pointe des pieds haltères",
+              "reps": 12
+            }
+          ]
+        }
       ]
     },
     {

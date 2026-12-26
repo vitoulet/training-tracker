@@ -32,8 +32,8 @@
     },
     {
       "kind": "amrap",
-      "name": "AMRAP 20 min full body",
-      "duration": 1200,
+      "name": "AMRAP 10 min full body",
+      "duration": 600,
       "equipment": "haltères · tapis",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Autant de tours que possible, technique intacte. Noter le nombre de tours.",
       "exercises": [
@@ -56,6 +56,55 @@
         {
           "name": "Planche",
           "reps": "20 s"
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "AMRAP puis kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Swing et goblet après l'AMRAP. Technique intacte.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Swing kettlebell",
+              "reps": 12
+            },
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 10
+            },
+            {
+              "name": "Halo kettlebell",
+              "reps": "5/sens"
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Goblet squat haltère",
+              "reps": 8
+            },
+            {
+              "name": "Push-ups",
+              "reps": 8
+            },
+            {
+              "name": "Rowing haltère",
+              "reps": "8d/8g"
+            }
+          ]
         }
       ]
     },

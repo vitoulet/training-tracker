@@ -33,7 +33,7 @@
     {
       "kind": "circuit",
       "name": "Unilatéral haltères",
-      "duration": 1200,
+      "duration": 600,
       "rounds": 3,
       "equipment": "haltères · tapis",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Côté faible en premier. Qualité avant vitesse.",
@@ -57,6 +57,55 @@
         {
           "name": "Suitcase carry haltère",
           "reps": "20 s/côté"
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Unilatéral kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Fente goblet, rowing et suitcase. Côté faible en premier.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Fente goblet kettlebell",
+              "reps": "8d/8g"
+            },
+            {
+              "name": "Rowing kettlebell",
+              "reps": "8d/8g"
+            },
+            {
+              "name": "Suitcase carry kettlebell",
+              "reps": "20 s/côté"
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Fente goblet haltère",
+              "reps": "8d/8g"
+            },
+            {
+              "name": "Rowing haltère",
+              "reps": "8d/8g"
+            },
+            {
+              "name": "Suitcase carry haltère",
+              "reps": "20 s/côté"
+            }
+          ]
         }
       ]
     },

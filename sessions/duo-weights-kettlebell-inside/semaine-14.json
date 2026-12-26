@@ -33,7 +33,7 @@
     {
       "kind": "circuit",
       "name": "Force squat haltères",
-      "duration": 1200,
+      "duration": 600,
       "rounds": 5,
       "equipment": "haltères",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 5×6. Repos 90 s. Charge plus lourde, amplitude complète.",
@@ -49,6 +49,55 @@
         {
           "name": "Goblet squat haltère",
           "reps": 8
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Force squat kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Goblet squat lourd, 6–8 reps. 2 rotations de 5 min.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 6
+            },
+            {
+              "name": "Fente goblet kettlebell",
+              "reps": "6d/6g"
+            },
+            {
+              "name": "Swing kettlebell",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Squat haltères",
+              "reps": 6
+            },
+            {
+              "name": "Fentes haltères",
+              "reps": "6d/6g"
+            },
+            {
+              "name": "Goblet squat haltère",
+              "reps": 8
+            }
+          ]
         }
       ]
     },

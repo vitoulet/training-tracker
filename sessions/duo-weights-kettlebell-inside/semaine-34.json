@@ -33,7 +33,7 @@
     {
       "kind": "hiit",
       "name": "HIIT 30/15 haltères",
-      "duration": 1200,
+      "duration": 600,
       "work": 30,
       "rest": 15,
       "equipment": "haltères · tapis",
@@ -45,6 +45,55 @@
         "Push press haltères",
         "Soulevé de terre haltères",
         "Renegade row"
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "HIIT puis kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Swing, thruster, rowing. Charge propre.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Swing kettlebell",
+              "reps": 15
+            },
+            {
+              "name": "Thruster kettlebell",
+              "reps": 8
+            },
+            {
+              "name": "Rowing kettlebell",
+              "reps": "8d/8g"
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Thruster haltères",
+              "reps": 8
+            },
+            {
+              "name": "Rowing buste penché haltères",
+              "reps": 10
+            },
+            {
+              "name": "Back lunges haltères",
+              "reps": "8d/8g"
+            }
+          ]
+        }
       ]
     },
     {

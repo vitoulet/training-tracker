@@ -61,30 +61,61 @@
       "rounds": 4
     },
     {
-      "kind": "reps",
-      "name": "Complexe haltères B",
+      "kind": "groups",
+      "name": "Complexe kettlebell",
       "duration": 600,
-      "equipment": "haltères · tapis",
-      "notes": "Deuxième complexe, charges un peu plus légères. 3 tours.",
-      "exercises": [
-        {
-          "name": "Goblet squat haltère",
-          "reps": 8
-        },
-        {
-          "name": "Fentes haltères",
-          "reps": "6d/6g"
-        },
-        {
-          "name": "Renegade row",
-          "reps": "6d/6g"
-        },
-        {
-          "name": "Push press haltères",
-          "reps": 6
-        }
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Swing, clean, développé, goblet. Reposer puis recommencer.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
       ],
-      "rounds": 3
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Swing kettlebell",
+              "reps": 6
+            },
+            {
+              "name": "Clean kettlebell",
+              "reps": "5d/5g"
+            },
+            {
+              "name": "Développé kettlebell",
+              "reps": "5d/5g"
+            },
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 6
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Soulevé de terre haltères",
+              "reps": 6
+            },
+            {
+              "name": "Clean haltères",
+              "reps": 4
+            },
+            {
+              "name": "Développé militaire haltères",
+              "reps": 6
+            },
+            {
+              "name": "Squat haltères",
+              "reps": 6
+            }
+          ]
+        }
+      ]
     },
     {
       "kind": "reps",

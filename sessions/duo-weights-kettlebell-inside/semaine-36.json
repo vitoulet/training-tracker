@@ -57,30 +57,57 @@
       "rounds": 5
     },
     {
-      "kind": "reps",
-      "name": "Complexe volume B",
+      "kind": "groups",
+      "name": "Complexe volume kettlebell",
       "duration": 600,
-      "equipment": "haltères · tapis",
-      "notes": "4 tours, isolation après le complexe.",
-      "exercises": [
-        {
-          "name": "Fentes haltères",
-          "reps": "10d/10g"
-        },
-        {
-          "name": "Fly haltères",
-          "reps": 12
-        },
-        {
-          "name": "Hammer curls haltères",
-          "reps": 12
-        },
-        {
-          "name": "Halo haltère",
-          "reps": "6/sens"
-        }
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Swing 12, goblet 10, rowing 8/côté. Enchaîner.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
       ],
-      "rounds": 4
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Swing kettlebell",
+              "reps": 12
+            },
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 10
+            },
+            {
+              "name": "Rowing kettlebell",
+              "reps": "8d/8g"
+            },
+            {
+              "name": "Thruster kettlebell",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Fentes haltères",
+              "reps": "10d/10g"
+            },
+            {
+              "name": "Fly haltères",
+              "reps": 12
+            },
+            {
+              "name": "Hammer curls haltères",
+              "reps": 12
+            }
+          ]
+        }
+      ]
     },
     {
       "kind": "reps",

@@ -64,15 +64,43 @@
       ]
     },
     {
-      "kind": "reps",
-      "name": "Farmer carry test",
+      "kind": "groups",
+      "name": "Test kettlebell",
       "duration": 360,
-      "equipment": "haltères",
-      "notes": "Marcher 40 s, reposer 20 s, répéter. Charge lourde, posture haute.",
-      "exercises": [
+      "switch": 180,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Test swing : 3 min par personne. Noter les reps propres.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
         {
-          "name": "Farmer carry haltères",
-          "reps": "40 s"
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Swing kettlebell",
+              "reps": 15
+            },
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Farmer carry haltères",
+              "reps": "40 s"
+            },
+            {
+              "name": "Squat haltères",
+              "reps": 6
+            }
+          ]
         }
       ]
     },

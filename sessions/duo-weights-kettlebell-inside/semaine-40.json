@@ -33,7 +33,7 @@
     {
       "kind": "hiit",
       "name": "Puissance 20/40",
-      "duration": 1200,
+      "duration": 600,
       "work": 20,
       "rest": 40,
       "equipment": "haltères",
@@ -43,6 +43,55 @@
         "Thruster haltères",
         "Clean haltères",
         "Squat haltères"
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Puissance kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Swing et snatch : qualité de chaque rep. Charge moyenne.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Swing kettlebell",
+              "reps": 10
+            },
+            {
+              "name": "Snatch kettlebell",
+              "reps": "5d/5g"
+            },
+            {
+              "name": "Clean kettlebell",
+              "reps": "5d/5g"
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Push press haltères",
+              "reps": 6
+            },
+            {
+              "name": "Thruster haltères",
+              "reps": 6
+            },
+            {
+              "name": "Clean haltères",
+              "reps": 5
+            }
+          ]
+        }
       ]
     },
     {

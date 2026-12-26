@@ -32,8 +32,8 @@
     },
     {
       "kind": "amrap",
-      "name": "AMRAP échelle 20 min",
-      "duration": 1200,
+      "name": "AMRAP échelle 10 min",
+      "duration": 600,
       "equipment": "haltères · tapis",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Échelle 8-10-12-14. Si le tour n'est pas fini, reprendre au même palier.",
       "exercises": [
@@ -71,6 +71,55 @@
             10,
             12,
             14
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "AMRAP puis kettlebell volume",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Swing 15, goblet 12, rowing 10/côté.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Swing kettlebell",
+              "reps": 15
+            },
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 12
+            },
+            {
+              "name": "Rowing kettlebell",
+              "reps": "10d/10g"
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Goblet squat haltère",
+              "reps": 12
+            },
+            {
+              "name": "Développé haltères au sol",
+              "reps": 12
+            },
+            {
+              "name": "Soulevé de terre roumain haltères",
+              "reps": 12
+            }
           ]
         }
       ]

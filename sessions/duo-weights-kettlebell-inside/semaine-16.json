@@ -33,7 +33,7 @@
     {
       "kind": "circuit",
       "name": "Force poussée",
-      "duration": 1200,
+      "duration": 600,
       "rounds": 5,
       "equipment": "haltères · tapis",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Charges lourdes, 5–6 reps. Coudes ~45° au développé.",
@@ -53,6 +53,55 @@
         {
           "name": "Push-ups",
           "reps": 8
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Force poussée kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Clean puis développé, 5/côté. Réception douce.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Clean kettlebell",
+              "reps": "5d/5g"
+            },
+            {
+              "name": "Développé kettlebell",
+              "reps": "5d/5g"
+            },
+            {
+              "name": "Thruster kettlebell",
+              "reps": 6
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Développé haltères au sol",
+              "reps": 6
+            },
+            {
+              "name": "Développé militaire haltères",
+              "reps": 6
+            },
+            {
+              "name": "Push press haltères",
+              "reps": 6
+            }
+          ]
         }
       ]
     },

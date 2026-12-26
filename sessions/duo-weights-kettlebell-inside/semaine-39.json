@@ -33,7 +33,7 @@
     {
       "kind": "circuit",
       "name": "Deload volume",
-      "duration": 1200,
+      "duration": 600,
       "rounds": 2,
       "equipment": "haltères · élastique · tapis",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 2 tours seulement, charges légères, amplitude complète.",
@@ -61,6 +61,55 @@
         {
           "name": "Planche",
           "reps": "25 s"
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Deload kettlebell volume",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "2 rotations légères. Halo, goblet, deadlift.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Halo kettlebell",
+              "reps": "5/sens"
+            },
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 8
+            },
+            {
+              "name": "Soulevé de terre kettlebell",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Goblet squat haltère",
+              "reps": 10
+            },
+            {
+              "name": "Développé haltères au sol",
+              "reps": 10
+            },
+            {
+              "name": "Pull-apart élastique",
+              "reps": 12
+            }
+          ]
         }
       ]
     },

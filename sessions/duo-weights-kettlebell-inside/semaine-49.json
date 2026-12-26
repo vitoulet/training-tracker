@@ -33,7 +33,7 @@
     {
       "kind": "circuit",
       "name": "Circuit peak 5 tours",
-      "duration": 1200,
+      "duration": 600,
       "rounds": 5,
       "equipment": "haltères · tapis",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 5 tours, 8 reps. Dernière semaine lourde avant le test.",
@@ -57,6 +57,63 @@
         {
           "name": "Push press haltères",
           "reps": 8
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Peak kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Dernière semaine lourde : swing, clean, goblet.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Swing kettlebell",
+              "reps": 12
+            },
+            {
+              "name": "Clean kettlebell",
+              "reps": "6d/6g"
+            },
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 8
+            },
+            {
+              "name": "Développé kettlebell",
+              "reps": "6d/6g"
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Squat haltères",
+              "reps": 8
+            },
+            {
+              "name": "Développé haltères au sol",
+              "reps": 8
+            },
+            {
+              "name": "Soulevé de terre haltères",
+              "reps": 8
+            },
+            {
+              "name": "Rowing buste penché haltères",
+              "reps": 8
+            }
+          ]
         }
       ]
     },

@@ -32,8 +32,8 @@
     },
     {
       "kind": "sections",
-      "name": "Blocs A/B ×2",
-      "repeat": 2,
+      "name": "Blocs A/B",
+      "repeat": 1,
       "blocks": [
         {
           "kind": "circuit",
@@ -41,7 +41,7 @@
           "duration": 300,
           "rounds": 2,
           "equipment": "haltères",
-          "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 2 passages. Chaque bloc : 2 tours.",
+          "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Un passage A/B, puis stations kettlebell. Chaque bloc : 2 tours.",
           "exercises": [
             {
               "name": "Squat haltères",
@@ -80,6 +80,55 @@
             {
               "name": "Biceps curls haltères",
               "reps": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Blocs haltères puis kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Après un passage A/B : goblet, swing, développé.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 12
+            },
+            {
+              "name": "Swing kettlebell",
+              "reps": 15
+            },
+            {
+              "name": "Développé kettlebell",
+              "reps": "8d/8g"
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Squat haltères",
+              "reps": 12
+            },
+            {
+              "name": "Développé haltères au sol",
+              "reps": 12
+            },
+            {
+              "name": "Rowing haltère",
+              "reps": "10d/10g"
             }
           ]
         }

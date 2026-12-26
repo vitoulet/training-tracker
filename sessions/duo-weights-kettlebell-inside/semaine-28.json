@@ -33,7 +33,7 @@
     {
       "kind": "circuit",
       "name": "Volume haut",
-      "duration": 1200,
+      "duration": 600,
       "rounds": 4,
       "equipment": "haltères · tapis",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. 4×10–12. Contrôler la descente 2–3 s.",
@@ -61,6 +61,55 @@
         {
           "name": "Kickback triceps haltère",
           "reps": "12d/12g"
+        }
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "Volume haut kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Rowing, développé, halo. Descente contrôlée.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Rowing kettlebell",
+              "reps": "10d/10g"
+            },
+            {
+              "name": "Développé kettlebell",
+              "reps": "8d/8g"
+            },
+            {
+              "name": "Halo kettlebell",
+              "reps": "6/sens"
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Développé haltères au sol",
+              "reps": 12
+            },
+            {
+              "name": "Rowing haltère",
+              "reps": "10d/10g"
+            },
+            {
+              "name": "Arnold press haltères",
+              "reps": 10
+            }
+          ]
         }
       ]
     },

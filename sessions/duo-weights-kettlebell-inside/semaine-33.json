@@ -61,24 +61,51 @@
       ]
     },
     {
-      "kind": "circuit",
-      "name": "Jambes volume",
+      "kind": "groups",
+      "name": "Jambes kettlebell",
       "duration": 600,
-      "rounds": 3,
-      "equipment": "haltères",
-      "notes": "3×12 pour ne pas négliger le bas du corps.",
-      "exercises": [
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Après le core : goblet, fente, swing.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
         {
-          "name": "Fente goblet haltère",
-          "reps": "10d/10g"
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 12
+            },
+            {
+              "name": "Fente goblet kettlebell",
+              "reps": "10d/10g"
+            },
+            {
+              "name": "Swing kettlebell",
+              "reps": 15
+            }
+          ]
         },
         {
-          "name": "Sumo squat haltère",
-          "reps": 12
-        },
-        {
-          "name": "Demi-pont haltère",
-          "reps": 15
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Fente goblet haltère",
+              "reps": "10d/10g"
+            },
+            {
+              "name": "Sumo squat haltère",
+              "reps": 12
+            },
+            {
+              "name": "Demi-pont haltère",
+              "reps": 12
+            }
+          ]
         }
       ]
     },

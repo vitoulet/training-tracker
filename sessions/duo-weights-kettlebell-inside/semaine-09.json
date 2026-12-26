@@ -32,8 +32,8 @@
     },
     {
       "kind": "emom",
-      "name": "EMOM 20 min haltères",
-      "duration": 1200,
+      "name": "EMOM 10 min haltères",
+      "duration": 600,
       "equipment": "haltères · tapis",
       "notes": "Même séance 2 fois cette semaine. Intérieur, 30 min. Au top de chaque minute : 10 Goblet squat haltère, 8 Développé haltères au sol, 8/côté Rowing haltère, puis 10 Soulevé de terre roumain haltères. Repos le reste de la minute.",
       "exercises": [
@@ -41,6 +41,55 @@
         "Développé haltères au sol",
         "Rowing haltère",
         "Soulevé de terre roumain haltères"
+      ]
+    },
+    {
+      "kind": "groups",
+      "name": "EMOM puis kettlebell",
+      "duration": 600,
+      "switch": 300,
+      "equipment": "kettlebell partagée · haltères · tapis",
+      "partner": "Une seule kettlebell : une personne à la station Kettlebell, l'autre à Haltères / élastique. On échange au signal.",
+      "notes": "Après l'EMOM haltères : goblet, swing, rowing. 2 rotations de 5 min.",
+      "groupNames": [
+        "Partenaire A",
+        "Partenaire B"
+      ],
+      "stations": [
+        {
+          "name": "Kettlebell",
+          "exercises": [
+            {
+              "name": "Goblet squat kettlebell",
+              "reps": 10
+            },
+            {
+              "name": "Swing kettlebell",
+              "reps": 12
+            },
+            {
+              "name": "Rowing kettlebell",
+              "reps": "8d/8g"
+            }
+          ]
+        },
+        {
+          "name": "Haltères / élastique",
+          "exercises": [
+            {
+              "name": "Goblet squat haltère",
+              "reps": 10
+            },
+            {
+              "name": "Soulevé de terre roumain haltères",
+              "reps": 10
+            },
+            {
+              "name": "Rowing haltère",
+              "reps": "8d/8g"
+            }
+          ]
+        }
       ]
     },
     {
